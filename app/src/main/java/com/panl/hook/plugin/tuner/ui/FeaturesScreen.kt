@@ -700,7 +700,9 @@ fun SettingsScreen() {
                 PuiGroup(title = null) {
                     com.panl.pui.PuiListRow(
                         icon = null,
-                        vector = com.panl.pui.PuiInformation,
+                        vector = androidx.compose.ui.graphics.vector.ImageVector.vectorResource(
+                        com.panl.hook.plugin.tuner.R.drawable.ic_arrow_up
+                    ),
                         title = stringResource(R.string.lbl_update),
                         subtitle = stringResource(R.string.sub_update),
                         showChevron = true,
