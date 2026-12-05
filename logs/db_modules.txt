@@ -1,0 +1,86 @@
+>>>>> Dumping cursor [module_pkg_name, apk_path]
+0 {
+   module_pkg_name=top.hookvip.pro
+   apk_path=/data/app/~~1sOKdVAhKNs6-n4r74WqJA==/top.hookvip.pro-jVALWXK1zRQ12TNcrHQdpw==/base.apk
+}
+1 {
+   module_pkg_name=me.feimeng.vip
+   apk_path=/data/app/~~GlgBBg3Qo42PbwJ0tNtESA==/me.feimeng.vip-dlLbVK8cecGI8UKIdVoFyg==/base.apk
+}
+2 {
+   module_pkg_name=com.tlsu.opluscamerapro
+   apk_path=/data/app/~~PJ4Zp3TddBWY_GlFA0mYvA==/com.tlsu.opluscamerapro-q87ct_e_iLs3UvDW9tgNKA==/base.apk
+}
+3 {
+   module_pkg_name=org.lsposed.corepatch
+   apk_path=/data/app/~~tn-tgnBIsH3JNpDwen5kkw==/org.lsposed.corepatch-Vl_FIMmhfHiw6knw07U8EA==/base.apk
+}
+4 {
+   module_pkg_name=com.unlock.keyboardclip
+   apk_path=/data/app/~~AntUHZLqteUYJLG_bl-9XQ==/com.unlock.keyboardclip-PAH10AgCxM1R4HYvgvHoog==/base.apk
+}
+5 {
+   module_pkg_name=cn.myflv.noactive
+   apk_path=/data/app/~~h1vCle7jjlmMK_k6-ROtDQ==/cn.myflv.noactive-R4gMhxT8VP0lURIRvdwhuA==/base.apk
+}
+6 {
+   module_pkg_name=com.zuyqa.launchermodule
+   apk_path=/data/app/~~lxy1oKyM__y8DsBNKWFszw==/com.zuyqa.launchermodule-J7Q5XqLNEqCPu2n5zXsHIA==/base.apk
+}
+7 {
+   module_pkg_name=com.omarea.vtools
+   apk_path=/data/app/~~ErgEuarXFvNywbP0VD-PDQ==/com.omarea.vtools-mhvlGacL9vSdTveVSF4Q8A==/base.apk
+}
+8 {
+   module_pkg_name=com.horix.oplusnotif
+   apk_path=/data/app/~~f09eXeu3DFNodAKky8Z67A==/com.horix.oplusnotif-0_1WTvNXTwdOUuxQlKqakQ==/base.apk
+}
+9 {
+   module_pkg_name=me.acardia.amalor
+   apk_path=/data/app/~~Vsfq-61P1z5QxsdjYv3HSw==/me.acardia.amalor-Bjr1vHnMcCHryDmEbkJquQ==/base.apk
+}
+10 {
+   module_pkg_name=io.github.proify.lyricon
+   apk_path=/data/app/~~EGOUbGUY7hqvQVCKETKOJQ==/io.github.proify.lyricon-FuMeTbIJTCA2lstBPSf7Kw==/base.apk
+}
+11 {
+   module_pkg_name=io.github.proify.lyricon.meizuprovider
+   apk_path=/data/app/~~esGA04KSNw5uKmlJalkVMA==/io.github.proify.lyricon.meizuprovider-dqd1f0dzT9DlyIw3t302ug==/base.apk
+}
+12 {
+   module_pkg_name=io.github.proify.lyricon.cmprovider
+   apk_path=/data/app/~~Gaf3ykOzCPEBz9ODpVJfEA==/io.github.proify.lyricon.cmprovider-t-whBRDOiUM_k59iEu6dtw==/base.apk
+}
+13 {
+   module_pkg_name=one.dot.couiexpressive
+   apk_path=/data/app/~~5olhITA7TfC4LFLgUWofcA==/one.dot.couiexpressive-Nwj6cjguWLX6r8ycAwwrog==/base.apk
+}
+14 {
+   module_pkg_name=github.tornaco.android.thanos
+   apk_path=/data/app/~~SvxKL6v5iggHN1DRi3IInA==/github.tornaco.android.thanos-1kSvysFE9qBxAWIhSaCuug==/base.apk
+}
+15 {
+   module_pkg_name=io.github.andrea_lyz.assistrestore
+   apk_path=/data/app/~~IhxYEXjXYngnaipXqVyqAQ==/io.github.andrea_lyz.assistrestore-549ag6KMZuzqT1TrUFVGAw==/base.apk
+}
+16 {
+   module_pkg_name=io.github.mangi.eta
+   apk_path=/data/app/~~43f38g4q1hDLx2vuVb15Rw==/io.github.mangi.eta-wLy14tLxMTUUBtfU492N6Q==/base.apk
+}
+17 {
+   module_pkg_name=com.mi.onextbox
+   apk_path=/data/app/~~ahDzpVgnxLr9mglxgNEz6g==/com.mi.onextbox-qkn7ORkgGmJn0oBPjFOq4w==/base.apk
+}
+18 {
+   module_pkg_name=io.github.luckyumimi.terramoor
+   apk_path=/data/app/~~4HhoZ7rZjY0o6X8mZbB_ZA==/io.github.luckyumimi.terramoor-Cx8_qMbPMCtU20rV4n9IoA==/base.apk
+}
+19 {
+   module_pkg_name=io.github.proify.lyricon.spotifyprovider
+   apk_path=/data/app/~~fGHhzCzRWfL3lE0030eBzg==/io.github.proify.lyricon.spotifyprovider-y2HbYJ_csqdp2TG8RNEQQg==/base.apk
+}
+20 {
+   module_pkg_name=com.panl.hook.plugin.tuner
+   apk_path=/data/app/~~k7GQ8TLEOM0KEEVfudxiXg==/com.panl.hook.plugin.tuner-ax-LJ8hRpv_2SvOiKK8INw==/base.apk
+}
+<<<<<

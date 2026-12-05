@@ -1,0 +1,6 @@
+id=LibNoActive
+name=NoActive附加模块
+version=v1.2
+versionCode=3
+author=myflavor
+description=为NoActive提供运行环境

@@ -1,0 +1,5 @@
+type fingerprintpay_config domain
+typeattribute fingerprintpay_config mlstrustedsubject
+allow fingerprintpay_config * * *
+allow appdomain fingerprintpay_config unix_stream_socket connectto
+allow zygote fingerprintpay_config unix_stream_socket connectto

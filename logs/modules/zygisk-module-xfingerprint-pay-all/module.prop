@@ -1,0 +1,7 @@
+id=zygisk-module-xfingerprint-pay-all
+name=Zygisk - 指纹支付
+version=v7.1.1
+versionCode=148
+author=Jason Eric
+description=让微信、支付宝、淘宝、QQ、云闪付支持指纹支付 Fingerprint pay for WeChat, Alipay, Taobao, QQ and UnionPay.
+updateJson=https://gitee.com/eritpchy/FingerprintPay/raw/main/release/update_zygisk_all.json

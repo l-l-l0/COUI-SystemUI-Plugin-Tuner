@@ -1,0 +1,6 @@
+id=autodisableavb
+name=自动禁用avb2.0校检
+version=2.2
+versionCode=20260920
+author=@望月古川 && 20251019主线二进制@Bybycode &@爱好者ahh
+description=刷boot、recovery、dtbo等分区时需要关闭校检，防止忘记关闭导致变砖 [当前AVB verity状态:关闭 当前AVB verification状态:关闭]

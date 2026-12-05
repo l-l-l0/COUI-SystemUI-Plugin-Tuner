@@ -1,0 +1,622 @@
+>>>>> Dumping cursor [app_pkg_name, module_pkg_name, user_id]
+0 {
+   app_pkg_name=com.ss.android.ugc.aweme
+   module_pkg_name=top.hookvip.pro
+   user_id=0
+}
+1 {
+   app_pkg_name=tv.danmaku.bili
+   module_pkg_name=top.hookvip.pro
+   user_id=0
+}
+2 {
+   app_pkg_name=com.mfcloudcalculate.networkdisk
+   module_pkg_name=me.feimeng.vip
+   user_id=0
+}
+3 {
+   app_pkg_name=com.heytap.themestore
+   module_pkg_name=me.feimeng.vip
+   user_id=0
+}
+4 {
+   app_pkg_name=com.oplus.games
+   module_pkg_name=me.feimeng.vip
+   user_id=0
+}
+5 {
+   app_pkg_name=org.telegram.messenger.web
+   module_pkg_name=me.feimeng.vip
+   user_id=0
+}
+6 {
+   app_pkg_name=com.finshell.wallet
+   module_pkg_name=me.feimeng.vip
+   user_id=0
+}
+7 {
+   app_pkg_name=tv.danmaku.bili
+   module_pkg_name=me.feimeng.vip
+   user_id=0
+}
+8 {
+   app_pkg_name=com.android.externalstorage
+   module_pkg_name=me.feimeng.vip
+   user_id=0
+}
+9 {
+   app_pkg_name=com.sohu.inputmethod.sogouoem
+   module_pkg_name=me.feimeng.vip
+   user_id=0
+}
+10 {
+   app_pkg_name=system
+   module_pkg_name=org.lsposed.corepatch
+   user_id=0
+}
+11 {
+   app_pkg_name=com.coloros.gallery3d
+   module_pkg_name=com.tlsu.opluscamerapro
+   user_id=0
+}
+12 {
+   app_pkg_name=com.heytap.mydevices
+   module_pkg_name=com.tlsu.opluscamerapro
+   user_id=0
+}
+13 {
+   app_pkg_name=com.oplus.camera
+   module_pkg_name=com.tlsu.opluscamerapro
+   user_id=0
+}
+14 {
+   app_pkg_name=com.oplus.keyboard
+   module_pkg_name=com.unlock.keyboardclip
+   user_id=0
+}
+15 {
+   app_pkg_name=com.android.launcher
+   module_pkg_name=com.zuyqa.launchermodule
+   user_id=0
+}
+16 {
+   app_pkg_name=system
+   module_pkg_name=cn.myflv.noactive
+   user_id=0
+}
+17 {
+   app_pkg_name=com.android.systemui
+   module_pkg_name=cn.myflv.noactive
+   user_id=0
+}
+18 {
+   app_pkg_name=com.android.providers.downloads
+   module_pkg_name=cn.myflv.noactive
+   user_id=0
+}
+19 {
+   app_pkg_name=system
+   module_pkg_name=com.zuyqa.launchermodule
+   user_id=0
+}
+20 {
+   app_pkg_name=com.oplus.uxdesign
+   module_pkg_name=com.zuyqa.launchermodule
+   user_id=0
+}
+21 {
+   app_pkg_name=com.android.settings
+   module_pkg_name=com.omarea.vtools
+   user_id=0
+}
+22 {
+   app_pkg_name=system
+   module_pkg_name=com.omarea.vtools
+   user_id=0
+}
+23 {
+   app_pkg_name=com.android.launcher
+   module_pkg_name=com.omarea.vtools
+   user_id=0
+}
+24 {
+   app_pkg_name=com.coloros.smartsidebar
+   module_pkg_name=com.horix.oplusnotif
+   user_id=0
+}
+25 {
+   app_pkg_name=com.coloros.weather2
+   module_pkg_name=com.horix.oplusnotif
+   user_id=0
+}
+26 {
+   app_pkg_name=system
+   module_pkg_name=com.horix.oplusnotif
+   user_id=0
+}
+27 {
+   app_pkg_name=com.android.launcher
+   module_pkg_name=com.horix.oplusnotif
+   user_id=0
+}
+28 {
+   app_pkg_name=com.oplus.pantanal.ums
+   module_pkg_name=com.horix.oplusnotif
+   user_id=0
+}
+29 {
+   app_pkg_name=com.android.systemui
+   module_pkg_name=com.horix.oplusnotif
+   user_id=0
+}
+30 {
+   app_pkg_name=com.android.incallui
+   module_pkg_name=com.horix.oplusnotif
+   user_id=0
+}
+31 {
+   app_pkg_name=android
+   module_pkg_name=com.horix.oplusnotif
+   user_id=0
+}
+32 {
+   app_pkg_name=com.coloros.assistantscreen
+   module_pkg_name=com.horix.oplusnotif
+   user_id=0
+}
+33 {
+   app_pkg_name=com.oplus.keyboard
+   module_pkg_name=com.horix.oplusnotif
+   user_id=0
+}
+34 {
+   app_pkg_name=com.android.systemui
+   module_pkg_name=me.acardia.amalor
+   user_id=0
+}
+35 {
+   app_pkg_name=com.android.systemui
+   module_pkg_name=io.github.proify.lyricon
+   user_id=0
+}
+36 {
+   app_pkg_name=system
+   module_pkg_name=io.github.proify.lyricon.meizuprovider
+   user_id=0
+}
+37 {
+   app_pkg_name=com.MobileTicket
+   module_pkg_name=me.feimeng.vip
+   user_id=0
+}
+38 {
+   app_pkg_name=com.ss.android.ugc.aweme
+   module_pkg_name=me.feimeng.vip
+   user_id=0
+}
+39 {
+   app_pkg_name=com.heytap.quicksearchbox
+   module_pkg_name=me.feimeng.vip
+   user_id=0
+}
+40 {
+   app_pkg_name=com.coolapk.market
+   module_pkg_name=me.feimeng.vip
+   user_id=0
+}
+41 {
+   app_pkg_name=com.larus.nova
+   module_pkg_name=me.feimeng.vip
+   user_id=0
+}
+42 {
+   app_pkg_name=com.android.settings
+   module_pkg_name=one.dot.couiexpressive
+   user_id=0
+}
+43 {
+   app_pkg_name=com.android.launcher
+   module_pkg_name=one.dot.couiexpressive
+   user_id=0
+}
+44 {
+   app_pkg_name=com.oplus.wirelesssettings
+   module_pkg_name=one.dot.couiexpressive
+   user_id=0
+}
+45 {
+   app_pkg_name=com.oplus.notificationmanager
+   module_pkg_name=one.dot.couiexpressive
+   user_id=0
+}
+46 {
+   app_pkg_name=com.android.systemui
+   module_pkg_name=one.dot.couiexpressive
+   user_id=0
+}
+47 {
+   app_pkg_name=com.netease.cloudmusic
+   module_pkg_name=io.github.proify.lyricon.cmprovider
+   user_id=0
+}
+48 {
+   app_pkg_name=system
+   module_pkg_name=github.tornaco.android.thanos
+   user_id=0
+}
+49 {
+   app_pkg_name=com.netease.cloudmusic
+   module_pkg_name=me.feimeng.vip
+   user_id=0
+}
+50 {
+   app_pkg_name=github.tornaco.android.thanos
+   module_pkg_name=me.feimeng.vip
+   user_id=0
+}
+51 {
+   app_pkg_name=com.mfcloudcalculate.networkdisk
+   module_pkg_name=top.hookvip.pro
+   user_id=0
+}
+52 {
+   app_pkg_name=com.netease.cloudmusic
+   module_pkg_name=top.hookvip.pro
+   user_id=0
+}
+53 {
+   app_pkg_name=com.MobileTicket
+   module_pkg_name=top.hookvip.pro
+   user_id=0
+}
+54 {
+   app_pkg_name=github.tornaco.android.thanos
+   module_pkg_name=top.hookvip.pro
+   user_id=0
+}
+55 {
+   app_pkg_name=com.larus.nova
+   module_pkg_name=top.hookvip.pro
+   user_id=0
+}
+56 {
+   app_pkg_name=com.google.android.googlequicksearchbox
+   module_pkg_name=io.github.andrea_lyz.assistrestore
+   user_id=0
+}
+57 {
+   app_pkg_name=system
+   module_pkg_name=io.github.andrea_lyz.assistrestore
+   user_id=0
+}
+58 {
+   app_pkg_name=com.android.launcher
+   module_pkg_name=io.github.andrea_lyz.assistrestore
+   user_id=0
+}
+59 {
+   app_pkg_name=com.android.systemui
+   module_pkg_name=io.github.andrea_lyz.assistrestore
+   user_id=0
+}
+60 {
+   app_pkg_name=com.google.android.googlequicksearchbox
+   module_pkg_name=io.github.mangi.eta
+   user_id=0
+}
+61 {
+   app_pkg_name=system
+   module_pkg_name=io.github.mangi.eta
+   user_id=0
+}
+62 {
+   app_pkg_name=com.android.systemui
+   module_pkg_name=io.github.mangi.eta
+   user_id=0
+}
+63 {
+   app_pkg_name=com.coloros.colordirectservice
+   module_pkg_name=io.github.mangi.eta
+   user_id=0
+}
+64 {
+   app_pkg_name=com.oplus.aimemory
+   module_pkg_name=io.github.mangi.eta
+   user_id=0
+}
+65 {
+   app_pkg_name=com.oplus.sau
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+66 {
+   app_pkg_name=com.coloros.oshare
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+67 {
+   app_pkg_name=com.oplus.games
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+68 {
+   app_pkg_name=com.coloros.smartsidebar
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+69 {
+   app_pkg_name=com.oplus.wallpapers
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+70 {
+   app_pkg_name=system
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+71 {
+   app_pkg_name=com.finshell.wallet
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+72 {
+   app_pkg_name=com.heytap.browser
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+73 {
+   app_pkg_name=com.android.phone
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+74 {
+   app_pkg_name=com.android.packageinstaller
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+75 {
+   app_pkg_name=com.heytap.mcs
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+76 {
+   app_pkg_name=com.coloros.assistantscreen
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+77 {
+   app_pkg_name=com.oplus.screenshot
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+78 {
+   app_pkg_name=com.google.android.googlequicksearchbox
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+79 {
+   app_pkg_name=com.heytap.themestore
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+80 {
+   app_pkg_name=com.heytap.market
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+81 {
+   app_pkg_name=com.oplus.engineermode
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+82 {
+   app_pkg_name=com.oplus.securitypermission
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+83 {
+   app_pkg_name=com.oplus.camera
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+84 {
+   app_pkg_name=com.oplus.aod
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+85 {
+   app_pkg_name=com.oplus.safecenter
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+86 {
+   app_pkg_name=com.coloros.phonemanager
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+87 {
+   app_pkg_name=com.heytap.pictorial
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+88 {
+   app_pkg_name=com.oplus.stdsp
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+89 {
+   app_pkg_name=com.coloros.translate
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+90 {
+   app_pkg_name=com.coloros.weather2
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+91 {
+   app_pkg_name=com.android.launcher
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+92 {
+   app_pkg_name=com.oplus.metis
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+93 {
+   app_pkg_name=com.oplus.notificationmanager
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+94 {
+   app_pkg_name=com.android.systemui
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+95 {
+   app_pkg_name=com.android.photopicker
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+96 {
+   app_pkg_name=com.oplus.battery
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+97 {
+   app_pkg_name=com.coloros.colordirectservice
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+98 {
+   app_pkg_name=com.coloros.gallery3d
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+99 {
+   app_pkg_name=com.oplus.keyboard
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+100 {
+   app_pkg_name=com.android.settings
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+101 {
+   app_pkg_name=com.oplus.appdetail
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+102 {
+   app_pkg_name=com.oplus.multiapp
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+103 {
+   app_pkg_name=com.oplus.themestore
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+104 {
+   app_pkg_name=com.nearme.instant.platform
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+105 {
+   app_pkg_name=com.android.permissioncontroller
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+106 {
+   app_pkg_name=com.heytap.quicksearchbox
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+107 {
+   app_pkg_name=com.coloros.securepay
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+108 {
+   app_pkg_name=com.oplus.athena
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+109 {
+   app_pkg_name=com.oplus.screenrecorder
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+110 {
+   app_pkg_name=com.oplus.ota
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+111 {
+   app_pkg_name=com.heytap.colorfulengine
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+112 {
+   app_pkg_name=com.oplus.trafficmonitor
+   module_pkg_name=com.mi.onextbox
+   user_id=0
+}
+113 {
+   app_pkg_name=com.heytap.colorfulengine
+   module_pkg_name=me.feimeng.vip
+   user_id=0
+}
+114 {
+   app_pkg_name=com.spotify.music
+   module_pkg_name=io.github.luckyumimi.terramoor
+   user_id=0
+}
+115 {
+   app_pkg_name=com.salt.music
+   module_pkg_name=io.github.luckyumimi.terramoor
+   user_id=0
+}
+116 {
+   app_pkg_name=com.netease.cloudmusic
+   module_pkg_name=io.github.luckyumimi.terramoor
+   user_id=0
+}
+117 {
+   app_pkg_name=system
+   module_pkg_name=io.github.luckyumimi.terramoor
+   user_id=0
+}
+118 {
+   app_pkg_name=com.android.systemui
+   module_pkg_name=io.github.luckyumimi.terramoor
+   user_id=0
+}
+119 {
+   app_pkg_name=com.spotify.music
+   module_pkg_name=io.github.proify.lyricon.spotifyprovider
+   user_id=0
+}
+120 {
+   app_pkg_name=com.oplus.systemui.plugins
+   module_pkg_name=com.panl.hook.plugin.tuner
+   user_id=0
+}
+121 {
+   app_pkg_name=com.oplus.camera
+   module_pkg_name=com.panl.hook.plugin.tuner
+   user_id=0
+}
+122 {
+   app_pkg_name=com.android.systemui
+   module_pkg_name=com.panl.hook.plugin.tuner
+   user_id=0
+}
+123 {
+   app_pkg_name=com.coloros.gallery3d
+   module_pkg_name=com.panl.hook.plugin.tuner
+   user_id=0
+}
+<<<<<

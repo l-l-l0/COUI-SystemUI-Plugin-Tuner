@@ -1,0 +1,2311 @@
+com.heytap.browser:megapp/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:media/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.screenrecorder/10171
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:sandboxed_process1/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.notificationmanager:mcs/1000
+	one.dot.couiexpressive
+		one.dot.couiexpressive.modern.ModernEntry
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:sandboxed_process0/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:sandboxed_process5/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.coloros.assistantscreen:watch/10205
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.phonemanager:utfs/10174
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:sandboxed_process4/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:sandboxed_process3/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.finshell.wallet/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:sandboxed_process2/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.pantanal.ums:uiSetting/10183
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+com.ss.android.ugc.aweme:sandboxed_process9/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:sandboxed_process8/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:sandboxed_process7/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:sandboxed_process6/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.mydevices:cards/10163
+	com.tlsu.opluscamerapro
+		com.tlsu.opluscamerapro.ModernHookEntry
+com.google.android.googlequicksearchbox:assistant/10434
+	io.github.andrea_lyz.assistrestore
+		io.github.andrea_lyz.assistrestore.AssistRestoreModule
+	io.github.mangi.eta
+		cv3
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.market:track/10154
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.nearme.instant.platform/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.omarea.vtools/10452
+	com.omarea.vtools
+		com.omarea.xposed.XposedInterface
+com.oplus.wirelesssettings/1000
+	one.dot.couiexpressive
+		one.dot.couiexpressive.modern.ModernEntry
+com.oplus.metis/10161
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coolapk.market:pushservice/10402
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.pantanal.ums:track/10183
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+com.oplus.battery:remote/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.gallery3d:media/10173
+	com.tlsu.opluscamerapro
+		com.tlsu.opluscamerapro.ModernHookEntry
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+	com.panl.hook.plugin.tuner
+		com.panl.hook.plugin.tuner.MainHook
+com.oplus.stdsp:hlog/10250
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:FinApp0/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:FinApp1/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:FinApp2/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.trafficmonitor:network_control/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:FinApp3/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:FinApp4/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.mcs.biz.message/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.securitypermission/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.gallery3d:hlog/10173
+	com.tlsu.opluscamerapro
+		com.tlsu.opluscamerapro.ModernHookEntry
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+	com.panl.hook.plugin.tuner
+		com.panl.hook.plugin.tuner.MainHook
+com.oplus.securitypermission:ui/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.sohu.inputmethod.sogouoem:p0/10195
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.coloros.gallery3d:memories/10173
+	com.tlsu.opluscamerapro
+		com.tlsu.opluscamerapro.ModernHookEntry
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+	com.panl.hook.plugin.tuner
+		com.panl.hook.plugin.tuner.MainHook
+com.oplus.safecenter/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:lelinkps/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.wirelesssettings:seed/1000
+	one.dot.couiexpressive
+		one.dot.couiexpressive.modern.ModernEntry
+com.coloros.phonemanager:overlay_tip/10174
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.assistantscreen:iflows_main/10205
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.securitypermission:security_service/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.mydevices:feedback/10163
+	com.tlsu.opluscamerapro
+		com.tlsu.opluscamerapro.ModernHookEntry
+com.coloros.assistantscreen:umsPlugin/10205
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.pantanal.ums:ui/10183
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+com.netease.cloudmusic/10488
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	io.github.proify.lyricon.cmprovider
+		io.github.proify.lyricon.cmprovider.xposed.HookEntry_YukiHookXposedInit
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+com.android.phone/1001
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.appdetail:hlog/10153
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.pantanal.ums:headset/10183
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+com.spotify.music/10425
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+	io.github.proify.lyricon.spotifyprovider
+		io.github.proify.lyricon.spotifyprovider.xposed.HookEntry_YukiHookXposedInit
+com.oplus.battery:ui/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:ad/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.mfcloudcalculate.networkdisk:download/10412
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.panl.hook.plugin.tuner/10424
+	com.panl.hook.plugin.tuner
+		com.panl.hook.plugin.tuner.MainHook
+com.sohu.inputmethod.sogouoem/10195
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.camera/10193
+	com.tlsu.opluscamerapro
+		com.tlsu.opluscamerapro.ModernHookEntry
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+	com.panl.hook.plugin.tuner
+		com.panl.hook.plugin.tuner.MainHook
+com.android.permissioncontroller/10345
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.larus.nova:smp/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:hamlet_scx0/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.sohu.inputmethod.sogouoem:data_clear/10195
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:downloader/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.mcs:hlog/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.colorfulengine/10139
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.weather2:search/10381
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.mfcloudcalculate.networkdisk:u_heap/10412
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:apm_memory_upload/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.nearme.instant.platform:hlog/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.larus.nova:pushservice/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.google.android.googlequicksearchbox:search/10434
+	io.github.andrea_lyz.assistrestore
+		io.github.andrea_lyz.assistrestore.AssistRestoreModule
+	io.github.mangi.eta
+		cv3
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.android.photopicker/10344
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:scx0/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:scx1/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.market:restart/10154
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.keyboard/10443
+	com.unlock.keyboardclip
+		n.۟۟۟۟۟
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.MobileTicket:pushservice/10455
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.coloros.weather2/10381
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.android.systemui:ui/10271
+	cn.myflv.noactive
+		cn.myflv.noactive.core.HandleHook
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	me.acardia.amalor
+		z31
+	io.github.proify.lyricon
+		io.github.proify.lyricon.xposed.HookEntry_YukiHookXposedInit
+	one.dot.couiexpressive
+		one.dot.couiexpressive.modern.ModernEntry
+	io.github.andrea_lyz.assistrestore
+		io.github.andrea_lyz.assistrestore.AssistRestoreModule
+	io.github.mangi.eta
+		cv3
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+	com.panl.hook.plugin.tuner
+		com.panl.hook.plugin.tuner.MainHook
+com.mfcloudcalculate.networkdisk:dldprocess/10412
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+tv.danmaku.bili:sandboxed_process4/10400
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+tv.danmaku.bili:sandboxed_process3/10400
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.finshell.wallet:pps10/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.athena:pinner/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+github.tornaco.android.thanos/10379
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+tv.danmaku.bili:sandboxed_process0/10400
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.netease.cloudmusic:pushservice/10488
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	io.github.proify.lyricon.cmprovider
+		io.github.proify.lyricon.cmprovider.xposed.HookEntry_YukiHookXposedInit
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+tv.danmaku.bili:sandboxed_process2/10400
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+tv.danmaku.bili:sandboxed_process1/10400
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.coloros.phonemanager:service/10174
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.systemui.plugins/10323
+	com.panl.hook.plugin.tuner
+		com.panl.hook.plugin.tuner.MainHook
+com.ss.android.ugc.aweme:minigame100/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.browser:hlog/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.phonemanager:card/10174
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.pantanal.ums:aiflow/10183
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+com.heytap.browser:lelinkps/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.sohu.inputmethod.sogouoem:ac_checker/10195
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.themestore:bathmos/10369
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.phonemanager:push/10174
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.finshell.wallet:icon/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.netease.cloudmusic:AlertDialogActivity/10488
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	io.github.proify.lyricon.cmprovider
+		io.github.proify.lyricon.cmprovider.xposed.HookEntry_YukiHookXposedInit
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+com.ss.android.ugc.aweme:phoenix/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.finshell.wallet:pps/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+tv.danmaku.bili:uploadLogProcess/10400
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:minigame0/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.finshell.wallet:media/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.larus.nova:sandboxed_process10/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:minigame7/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:minigame5/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:minigame6/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:minigame3/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.android.packageinstaller/10267
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.appdetail:rhea/10153
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:minigame4/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:minigame1/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:minigame2/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:depths_disable_art_image_process/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.pictorial:game0/10240
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.MobileTicket:push/10455
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.pictorial/10240
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.games/10170
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:minigame205/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.coolapk.market:u_heap/10402
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:minigame204/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:widgetProvider/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.stdsp:remote.oplus.omes.srpservice/10250
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.MobileTicket:uploadLogProcess/10455
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.metis:net/10161
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:sync/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.browser:tile/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.larus.nova:push/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.pantanal.ums:utrace_core/10183
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+com.oplus.metis:MdpService/10161
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:bottomDock/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coolapk.market:xg_vip_service/10402
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.mfcloudcalculate.networkdisk/10412
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.mfcloudcalculate.networkdisk:bytelive/10412
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+tv.danmaku.bili:safemode/10400
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:plugin1/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.nearme.instant.platform:game0/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:game2/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.trafficmonitor:push/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:game1/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:game4/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:game3/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.phonemanager:scan/10174
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.translate/10383
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.phonemanager:voicecallnc/10174
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.securepay:init/10245
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.themestore:hlog/10155
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:pushExtensionService/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.netease.cloudmusic:heap_analysis/10488
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	io.github.proify.lyricon.cmprovider
+		io.github.proify.lyricon.cmprovider.xposed.HookEntry_YukiHookXposedInit
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+com.ss.android.ugc.aweme:gamedock/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.appdetail/10153
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.sohu.inputmethod.status/10195
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:sandboxed_process8/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:sandboxed_process9/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:diskclean/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.aod:wallpaper/10204
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.larus.nova:sandboxed_process0/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:sandboxed_process1/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:sandboxed_process2/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.coloros.assistantscreen/10205
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:pushservice/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:sandboxed_process3/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:sandboxed_process4/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:sandboxed_process5/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:sandboxed_process6/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.themestore/10369
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.larus.nova:sandboxed_process7/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.aimemory/10200
+	io.github.mangi.eta
+		cv3
+com.coolapk.market:bytelive/10402
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.finshell.wallet:hlog/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.larus.nova:privacy/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.google.android.googlequicksearchbox:googleapp/10434
+	io.github.andrea_lyz.assistrestore
+		io.github.andrea_lyz.assistrestore.AssistRestoreModule
+	io.github.mangi.eta
+		cv3
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+tv.danmaku.bili:ijkservice/10400
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.screenshot:activity/10179
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.pictorial:hlog/10240
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.oshare/10167
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:push/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.google.android.googlequicksearchbox/10434
+	io.github.andrea_lyz.assistrestore
+		io.github.andrea_lyz.assistrestore.AssistRestoreModule
+	io.github.mangi.eta
+		cv3
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:safemode_track/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.sau/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.pantanal.ums:cardconfig/10183
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+com.coolapk.market:uploadLogProcess/10402
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.nearme.instant.platform:sub_process/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.finshell.wallet:remote/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.android.systemui:appclips.screenshot/10271
+	cn.myflv.noactive
+		cn.myflv.noactive.core.HandleHook
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	me.acardia.amalor
+		z31
+	io.github.proify.lyricon
+		io.github.proify.lyricon.xposed.HookEntry_YukiHookXposedInit
+	one.dot.couiexpressive
+		one.dot.couiexpressive.modern.ModernEntry
+	io.github.andrea_lyz.assistrestore
+		io.github.andrea_lyz.assistrestore.AssistRestoreModule
+	io.github.mangi.eta
+		cv3
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+	com.panl.hook.plugin.tuner
+		com.panl.hook.plugin.tuner.MainHook
+tv.danmaku.bili:web/10400
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.android.systemui:sweetsweetdesserts/10271
+	cn.myflv.noactive
+		cn.myflv.noactive.core.HandleHook
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	me.acardia.amalor
+		z31
+	io.github.proify.lyricon
+		io.github.proify.lyricon.xposed.HookEntry_YukiHookXposedInit
+	one.dot.couiexpressive
+		one.dot.couiexpressive.modern.ModernEntry
+	io.github.andrea_lyz.assistrestore
+		io.github.andrea_lyz.assistrestore.AssistRestoreModule
+	io.github.mangi.eta
+		cv3
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+	com.panl.hook.plugin.tuner
+		com.panl.hook.plugin.tuner.MainHook
+com.heytap.mcs:diagnosis/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.mfcloudcalculate.networkdisk:tools/10412
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:miniapp100/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:process_restart_recovery/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.uxdesign/10325
+	com.zuyqa.launchermodule
+		com.zuyqa.launchermodule.hook.ModernEntry
+com.sohu.inputmethod.sogouoem:heap_analysis/10195
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.netease.cloudmusic:widgetProvider/10488
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	io.github.proify.lyricon.cmprovider
+		io.github.proify.lyricon.cmprovider.xposed.HookEntry_YukiHookXposedInit
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+com.coolapk.market:downloader/10402
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.coloros.smartsidebar:setting/10249
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.market/10154
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:privileged_process3/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:privileged_process4/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.netease.cloudmusic:nim_coexist_core/10488
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	io.github.proify.lyricon.cmprovider
+		io.github.proify.lyricon.cmprovider.xposed.HookEntry_YukiHookXposedInit
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+tv.danmaku.bili:pushservice/10400
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.sohu.inputmethod.sogouoem:remote/10195
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.browser:downloads/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.netease.cloudmusic:play/10488
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	io.github.proify.lyricon.cmprovider
+		io.github.proify.lyricon.cmprovider.xposed.HookEntry_YukiHookXposedInit
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+com.ss.android.ugc.aweme:privileged_process1/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:privileged_process2/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:privileged_process0/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.colorfulengine:media/10139
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.finshell.wallet:plugin/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.mfcloudcalculate.networkdisk:lite4/10412
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.mfcloudcalculate.networkdisk:lite5/10412
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.mcs.appservice/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.android.systemui:tuner/10271
+	cn.myflv.noactive
+		cn.myflv.noactive.core.HandleHook
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	me.acardia.amalor
+		z31
+	io.github.proify.lyricon
+		io.github.proify.lyricon.xposed.HookEntry_YukiHookXposedInit
+	one.dot.couiexpressive
+		one.dot.couiexpressive.modern.ModernEntry
+	io.github.andrea_lyz.assistrestore
+		io.github.andrea_lyz.assistrestore.AssistRestoreModule
+	io.github.mangi.eta
+		cv3
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+	com.panl.hook.plugin.tuner
+		com.panl.hook.plugin.tuner.MainHook
+com.heytap.quicksearchbox/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.smartsidebar:ui/10249
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.market:background/10154
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:gamedock_p4/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:gamedock_p3/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:gamedock_p2/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:gamedock_p1/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.coloros.phonemanager:adidentify/10174
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+tv.danmaku.bili:dd_update/10400
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.mfcloudcalculate.networkdisk:lite2/10412
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.mfcloudcalculate.networkdisk:lite3/10412
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.nearme.instant.platform:res_can_worker/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.mfcloudcalculate.networkdisk:lite1/10412
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.pantanal.ums:ule/10183
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+com.oplus.aimemory:hlog/10200
+	io.github.mangi.eta
+		cv3
+com.oplus.games:tbl_privileged_process1/10170
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.games:tbl_privileged_process2/10170
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.games:tbl_privileged_process0/10170
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.games:tbl_privileged_process3/10170
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.games:tbl_privileged_process4/10170
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.assistantscreen:downloader/10205
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.metis:text_intent/10161
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.MobileTicket/10455
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.engineermode/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.larus.nova:minigame7/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.nearme.instant.platform:Launcher10/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:Launcher11/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.netease.cloudmusic:leakcanary/10488
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	io.github.proify.lyricon.cmprovider
+		io.github.proify.lyricon.cmprovider.xposed.HookEntry_YukiHookXposedInit
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+com.oplus.ota:ui/10305
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:uploadLogProcess/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:sandboxed_process10/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.pictorial:media/10240
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.games:alarm_worker/10170
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.assistantscreen:bootGuide/10205
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.smartsidebar:edgepanel/10249
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.trafficmonitor/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.themestore:engine/10369
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:miniapp100/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.market:rhea/10154
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.larus.nova:minigame6/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.nearme.instant.platform:Launcher21/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.larus.nova:minigame5/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.coloros.securepay/10245
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:Launcher22/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.larus.nova:minigame4/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.nearme.instant.platform:Launcher23/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.larus.nova:minigame3/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.coloros.assistantscreen:hlog/10205
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:Launcher24/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.larus.nova:minigame2/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:minigame1/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:minigame0/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.sau:SetupZipService/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:media/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:Launcher20/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.market:media/10154
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.wallpapers/10185
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:privileged_process11/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:privileged_process10/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.themestore:pet/10369
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:privileged_process13/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:privileged_process12/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.themestore:applyTheme/10155
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:privileged_process15/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:privileged_process14/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:privileged_process17/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:privileged_process16/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:privileged_process19/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:privileged_process18/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+io.github.proify.lyricon/10477
+	io.github.proify.lyricon
+		io.github.proify.lyricon.xposed.HookEntry_YukiHookXposedInit
+com.oplus.pantanal.ums:analyzer/10183
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+com.oplus.stdsp/10250
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.phonemanager:idleoptimize/10174
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.phonemanager:ai_voice_detect/10174
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:plugin1/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.phonemanager:remote/10174
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.uxdesign:uxCenterProvider/10325
+	com.zuyqa.launchermodule
+		com.zuyqa.launchermodule.hook.ModernEntry
+tv.danmaku.bili:x5loader/10400
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.quicksearchbox:dccdonate/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.keyboard:feedback/10443
+	com.unlock.keyboardclip
+		n.۟۟۟۟۟
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.engineermode:remote/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.multiapp/10312
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.android.launcher/10264
+	com.zuyqa.launchermodule
+		com.zuyqa.launchermodule.hook.ModernEntry
+	com.omarea.vtools
+		com.omarea.xposed.XposedInterface
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	one.dot.couiexpressive
+		one.dot.couiexpressive.modern.ModernEntry
+	io.github.andrea_lyz.assistrestore
+		io.github.andrea_lyz.assistrestore.AssistRestoreModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.mcs/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:downloader/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.MobileTicket:tools/10455
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.browser:tools/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.android.providers.downloads/10093
+	cn.myflv.noactive
+		cn.myflv.noactive.core.HandleHook
+com.MobileTicket:lite5/10455
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:push/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.android.settings/1000
+	com.omarea.vtools
+		com.omarea.xposed.XposedInterface
+	one.dot.couiexpressive
+		one.dot.couiexpressive.modern.ModernEntry
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.metis:ui/10161
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:ttplayer/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:miniappX/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.browser/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.metis:hlog/10161
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.MobileTicket:lite2/10455
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.MobileTicket:lite1/10455
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.nearme.instant.platform:provider/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.MobileTicket:lite4/10455
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.notificationmanager:ui/1000
+	one.dot.couiexpressive
+		one.dot.couiexpressive.modern.ModernEntry
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.MobileTicket:lite3/10455
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.wirelesssettings:qrscan/1000
+	one.dot.couiexpressive
+		one.dot.couiexpressive.modern.ModernEntry
+com.heytap.browser:lite1/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.screenshot/10179
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:lite4/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:lite5/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:lite2/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:lite3/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.themestore:hlog/10369
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.safecenter:ui/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.google.android.googlequicksearchbox:learning_bg/10434
+	io.github.andrea_lyz.assistrestore
+		io.github.andrea_lyz.assistrestore.AssistRestoreModule
+	io.github.mangi.eta
+		cv3
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coolapk.market/10402
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.trafficmonitor:roaming_status/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.android.systemui:screenshot/10271
+	cn.myflv.noactive
+		cn.myflv.noactive.core.HandleHook
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	me.acardia.amalor
+		z31
+	io.github.proify.lyricon
+		io.github.proify.lyricon.xposed.HookEntry_YukiHookXposedInit
+	one.dot.couiexpressive
+		one.dot.couiexpressive.modern.ModernEntry
+	io.github.andrea_lyz.assistrestore
+		io.github.andrea_lyz.assistrestore.AssistRestoreModule
+	io.github.mangi.eta
+		cv3
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+	com.panl.hook.plugin.tuner
+		com.panl.hook.plugin.tuner.MainHook
+org.telegram.messenger.web/10393
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.google.android.googlequicksearchbox:playcore_dialog_wrapper_activity/10434
+	io.github.andrea_lyz.assistrestore
+		io.github.andrea_lyz.assistrestore.AssistRestoreModule
+	io.github.mangi.eta
+		cv3
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.assistantscreen:adviceWm/10205
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:wallpaper/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+io.github.proify.lyricon.cmprovider/10480
+	io.github.proify.lyricon.cmprovider
+		io.github.proify.lyricon.cmprovider.xposed.HookEntry_YukiHookXposedInit
+com.heytap.themestore:media/10369
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:slide/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:safemode_restart_process/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.pictorial:downloader/10240
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.themestore:applyTheme/10369
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.pictorial:ui/10240
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.ota/10305
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.netease.cloudmusic:browser/10488
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	io.github.proify.lyricon.cmprovider
+		io.github.proify.lyricon.cmprovider.xposed.HookEntry_YukiHookXposedInit
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+com.ss.android.ugc.aweme:widgetProvider/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.quicksearchbox:privileged_process0/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.wirelesssettings:tzupdate/1000
+	one.dot.couiexpressive
+		one.dot.couiexpressive.modern.ModernEntry
+com.heytap.quicksearchbox:privileged_process4/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:privileged_process3/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:privileged_process2/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:privileged_process1/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.mfcloudcalculate.networkdisk:kssdk_remote/10412
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.quicksearchbox:privileged_process8/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:privileged_process7/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:privileged_process6/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:privileged_process5/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:privileged_process9/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.safecenter:seedling/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.mcs:mcs/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+tv.danmaku.bili/10400
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:downloader/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+system:ui/1000
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+com.larus.nova:minigame205/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:miniapp0/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.sohu.inputmethod.sogouoem:dialogProcess/10195
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.browser:privileged_process9/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:media/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.larus.nova:minigame204/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+tv.danmaku.bili:download/10400
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.browser:privileged_process7/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:privileged_process8/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.netease.cloudmusic:safemode/10488
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	io.github.proify.lyricon.cmprovider
+		io.github.proify.lyricon.cmprovider.xposed.HookEntry_YukiHookXposedInit
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+com.oplus.themestore/10155
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.gallery3d/10173
+	com.tlsu.opluscamerapro
+		com.tlsu.opluscamerapro.ModernHookEntry
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+	com.panl.hook.plugin.tuner
+		com.panl.hook.plugin.tuner.MainHook
+com.heytap.browser:privileged_process1/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:privileged_process2/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:privileged_process0/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:privileged_process5/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:privileged_process6/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:privileged_process3/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+sogou.mobile.explorer.hotwords/10195
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.browser:privileged_process4/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.finshell.wallet:pps4/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.finshell.wallet:pps5/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.finshell.wallet:pps2/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.finshell.wallet:pps3/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:bytelive/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:live_broadcast/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.games:excitingScreenCutVideo/10170
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:miniappX/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.finshell.wallet:nfchost/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.finshell.wallet:pps8/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.finshell.wallet:pps9/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.finshell.wallet:pps6/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.quicksearchbox:hlog/10150
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.finshell.wallet:pps7/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.android.phone:simInfo/1001
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.assistantscreen:iflows_sub/10205
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:downloader/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.colorfulengine:widget/10139
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:lelinkps/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:privileged_process11/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.netease.cloudmusic:patch/10488
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	io.github.proify.lyricon.cmprovider
+		io.github.proify.lyricon.cmprovider.xposed.HookEntry_YukiHookXposedInit
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+com.heytap.browser:privileged_process10/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.android.systemui/10271
+	cn.myflv.noactive
+		cn.myflv.noactive.core.HandleHook
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	me.acardia.amalor
+		z31
+	io.github.proify.lyricon
+		io.github.proify.lyricon.xposed.HookEntry_YukiHookXposedInit
+	one.dot.couiexpressive
+		one.dot.couiexpressive.modern.ModernEntry
+	io.github.andrea_lyz.assistrestore
+		io.github.andrea_lyz.assistrestore.AssistRestoreModule
+	io.github.mangi.eta
+		cv3
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+	com.panl.hook.plugin.tuner
+		com.panl.hook.plugin.tuner.MainHook
+com.finshell.wallet:temp/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:privileged_process19/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:privileged_process18/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:privileged_process17/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:privileged_process16/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.games:pss/10170
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:privileged_process15/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:privileged_process14/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.browser:privileged_process13/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+tv.danmaku.bili:widgetProvider/10400
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.pantanal.ums/10183
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+com.heytap.browser:privileged_process12/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.market:hlog/10154
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coolapk.market:push/10402
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.oplus.safecenter:search/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.larus.nova:minigame100/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.android.phone:satellite/1001
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.MobileTicket:lite/10455
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.google.android.googlequicksearchbox:interactor/10434
+	io.github.andrea_lyz.assistrestore
+		io.github.andrea_lyz.assistrestore.AssistRestoreModule
+	io.github.mangi.eta
+		cv3
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.finshell.wallet:syswork/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.sau:record_sau_toggle/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+android:ui/1000
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+com.google.android.googlequicksearchbox:primes_lifeboat/10434
+	io.github.andrea_lyz.assistrestore
+		io.github.andrea_lyz.assistrestore.AssistRestoreModule
+	io.github.mangi.eta
+		cv3
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.mfcloudcalculate.networkdisk:push/10412
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:privileged_process2/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:privileged_process1/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:privileged_process4/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.larus.nova:privileged_process3/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.themestore:pendant/10369
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.market:tbl_privileged_process1/10154
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.market:tbl_privileged_process0/10154
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.camera:media/10193
+	com.tlsu.opluscamerapro
+		com.tlsu.opluscamerapro.ModernHookEntry
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+	com.panl.hook.plugin.tuner
+		com.panl.hook.plugin.tuner.MainHook
+com.heytap.market:tbl_privileged_process3/10154
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.phonemanager/10174
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.market:tbl_privileged_process2/10154
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.mfcloudcalculate.networkdisk:pushservice/10412
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.market:tbl_privileged_process4/10154
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.android.incallui/1001
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+com.oplus.notificationmanager/1000
+	one.dot.couiexpressive
+		one.dot.couiexpressive.modern.ModernEntry
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.aod/10204
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.MobileTicket:sandboxed_privilege_process4/10455
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+tv.danmaku.bili:heap_analysis/10400
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.android.settings:background/1000
+	com.omarea.vtools
+		com.omarea.xposed.XposedInterface
+	one.dot.couiexpressive
+		one.dot.couiexpressive.modern.ModernEntry
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.salt.music/10489
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+com.MobileTicket:sandboxed_privilege_process3/10455
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.MobileTicket:sandboxed_privilege_process2/10455
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.MobileTicket:sandboxed_privilege_process1/10455
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:bm/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.MobileTicket:sandboxed_privilege_process5/10455
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.themestore:ad/10369
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.translate:hlog/10383
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.larus.nova:privileged_process0/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.google.android.googlequicksearchbox:playcore_missing_splits_activity/10434
+	io.github.andrea_lyz.assistrestore
+		io.github.andrea_lyz.assistrestore.AssistRestoreModule
+	io.github.mangi.eta
+		cv3
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.larus.nova:plugin1/10441
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.MobileTicket:sandboxed_privilege_process0/10455
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.nearme.instant.platform:Launcher3/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:Launcher4/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.assistantscreen:media/10205
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:Launcher1/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:loader0/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:Launcher2/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:loader1/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.wallpapers:media/10185
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.finshell.wallet:drxtemp/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:light_observe/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.ss.android.ugc.aweme:game_dock_gecko/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.finshell.wallet:fenceTsk/10366
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.market:recovery/10154
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+cn.myflv.noactive/10437
+	cn.myflv.noactive
+		cn.myflv.noactive.core.HandleHook
+com.android.externalstorage/10095
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.nearme.instant.platform:p2/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.android.systemui:fgservices/10271
+	cn.myflv.noactive
+		cn.myflv.noactive.core.HandleHook
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	me.acardia.amalor
+		z31
+	io.github.proify.lyricon
+		io.github.proify.lyricon.xposed.HookEntry_YukiHookXposedInit
+	one.dot.couiexpressive
+		one.dot.couiexpressive.modern.ModernEntry
+	io.github.andrea_lyz.assistrestore
+		io.github.andrea_lyz.assistrestore.AssistRestoreModule
+	io.github.mangi.eta
+		cv3
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+	com.panl.hook.plugin.tuner
+		com.panl.hook.plugin.tuner.MainHook
+com.nearme.instant.platform:p1/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.safecenter:accessibility/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.nearme.instant.platform:p0/10211
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.netease.cloudmusic:mp2/10488
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	io.github.proify.lyricon.cmprovider
+		io.github.proify.lyricon.cmprovider.xposed.HookEntry_YukiHookXposedInit
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+com.netease.cloudmusic:mp1/10488
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	io.github.proify.lyricon.cmprovider
+		io.github.proify.lyricon.cmprovider.xposed.HookEntry_YukiHookXposedInit
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+com.netease.cloudmusic:mp4/10488
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	io.github.proify.lyricon.cmprovider
+		io.github.proify.lyricon.cmprovider.xposed.HookEntry_YukiHookXposedInit
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+com.netease.cloudmusic:mp3/10488
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	io.github.proify.lyricon.cmprovider
+		io.github.proify.lyricon.cmprovider.xposed.HookEntry_YukiHookXposedInit
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+com.mfcloudcalculate.networkdisk:downloader/10412
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.browser:portal/10208
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+io.github.proify.lyricon.meizuprovider/10479
+	io.github.proify.lyricon.meizuprovider
+		io.github.proify.lyricon.meizuprovider.xposed.HookEntry_YukiHookXposedInit
+com.netease.cloudmusic:mp5/10488
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	io.github.proify.lyricon.cmprovider
+		io.github.proify.lyricon.cmprovider.xposed.HookEntry_YukiHookXposedInit
+	io.github.luckyumimi.terramoor
+		shop.terramoor.github.io.ColorLyricModule
+com.coloros.weather2:hlog/10381
+	com.horix.oplusnotif
+		com.horix.oplusnotif.ModernModule
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:push_jump_disable_art_image_process/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.colorfulengine:hlog/10139
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.heytap.mydevices/10163
+	com.tlsu.opluscamerapro
+		com.tlsu.opluscamerapro.ModernHookEntry
+com.android.photopicker:media/10344
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.safecenter:stealth/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.athena/1000
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.coloros.colordirectservice/10215
+	io.github.mangi.eta
+		cv3
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.metis:setting_ui/10161
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.google.android.googlequicksearchbox:train/10434
+	io.github.andrea_lyz.assistrestore
+		io.github.andrea_lyz.assistrestore.AssistRestoreModule
+	io.github.mangi.eta
+		cv3
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.oplus.wallpapers:inspiration/10185
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry
+com.ss.android.ugc.aweme:smp/10401
+	top.hookvip.pro
+		top.hookvip.pro.core.ᛱᛱᤝᲈᛷ
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+com.heytap.colorfulengine:ui/10139
+	me.feimeng.vip
+		me.feimeng.vip.loader.lsp101.ModuleApi
+	com.mi.onextbox
+		com.mi.onextbox.lsp.OosLspModuleEntry

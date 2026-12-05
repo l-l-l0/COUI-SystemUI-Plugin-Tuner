@@ -1,0 +1,81 @@
+SystemUptimeMs: 12902150
+Process: com.nebula.engine
+PID: 24726
+UID: 10364
+Frozen: false
+Flags: 0x20a9be40
+Package: com.nebula.engine v1 (1.0.0)
+PID: 24726
+Foreground: Yes
+Process-Runtime: 1059
+Build: realme/RMX6699/RE6400L1:17/CP2A.260605.016/B.37429f6-1070b72-1070b76:user/release-keys
+DefaultScreen-State: ON
+Keyguard-Locked: false
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+Process name is com.nebula.engine, uid is 10364, not key_process
+keyProcess: 0
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'realme/RMX6699/RE6400L1:17/CP2A.260605.016/B.37429f6-1070b72-1070b76:user/release-keys'
+Kernel Release: '6.6.118-android15-8-gb1422e39c313-abogki552867473-4k'
+Revision: '0'
+ABI: 'arm64'
+Timestamp: 2026-12-03 00:18:57.247561635+0800
+Process uptime: 1s
+Executable: /system/bin/app_process64
+Cmdline: com.nebula.engine
+pid: 24726, ppid: 2656, tid: 24787, name: android_main  >>> com.nebula.engine <<<
+uid: 10364
+tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+esr: 0000000092000006 (Data Abort Exception 0x24)
+signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+Abort message: 'wgpu error: Validation Error
+
+Caused by:
+  In Device::create_shader_module, label = 'post'
+    
+Shader 'post' parsing error: name `active` is a reserved keyword
+   \342\224\214\342\224\200 wgsl:75:13
+   \342\224\202
+75 \342\224\202         let active = abs(f32(i) - scene) < 0.5;
+   \342\224\202             ^^^^^^ definition of `active`
+
+
+      name `active` is a reserved keyword'
+    x0  0000000000000000  x1  00000000000060d3  x2  0000000000000006  x3  0000007a93c02da0
+    x4  202020200a0a0a60  x5  202020200a0a0a60  x6  202020200a0a0a60  x7  6020656d616e2020
+    x8  00000000000000f0  x9  cd88a146dd4ea4aa  x10 000000ff00000020  x11 000a0a64726f7779
+    x12 2061207369206065  x13 6465767265736572  x14 666f206e6f697469  x15 6576697463616020
+    x16 0000007c23120b78  x17 0000007c23106380  x18 0000007a920a8000  x19 0000000000006096
+    x20 00000000000060d3  x21 00000000ffffffff  x22 0000007a93c02f30  x23 0000007a941c9970
+    x24 0000007a941bcd30  x25 aaa10d602f0eab5d  x26 f63904afb40d0c88  x27 8000000000000001
+    x28 0000000000000000  x29 0000007a93c02e20
+    lr  0000007c230a245c  sp  0000007a93c02da0  pc  0000007c230a2480  pst 0000000000001000
+    esr 0000000092000006  vg  0000000000000000
+21 total frames
+backtrace:
+      #00 pc 00000000000a2480  /apex/com.android.runtime/lib64/bionic/libc.so (abort+160) (BuildId: 5971f98bd97f93c0837a34b40c65c96c)
+      #01 pc 0000000000230920  /data/app/~~UbLTWbVCEthZM-e2NMeDYg==/com.nebula.engine-UYNUSt8RHE7-NuUxtE5Uhg==/base.apk (offset 0x4000)
+      #02 pc 0000000000234338  /data/app/~~UbLTWbVCEthZM-e2NMeDYg==/com.nebula.engine-UYNUSt8RHE7-NuUxtE5Uhg==/base.apk (offset 0x4000)
+      #03 pc 0000000000226b8c  /data/app/~~UbLTWbVCEthZM-e2NMeDYg==/com.nebula.engine-UYNUSt8RHE7-NuUxtE5Uhg==/base.apk (offset 0x4000)
+      #04 pc 000000000021bf90  /data/app/~~UbLTWbVCEthZM-e2NMeDYg==/com.nebula.engine-UYNUSt8RHE7-NuUxtE5Uhg==/base.apk (offset 0x4000)
+      #05 pc 0000000000226b80  /data/app/~~UbLTWbVCEthZM-e2NMeDYg==/com.nebula.engine-UYNUSt8RHE7-NuUxtE5Uhg==/base.apk (offset 0x4000)
+      #06 pc 0000000000234e00  /data/app/~~UbLTWbVCEthZM-e2NMeDYg==/com.nebula.engine-UYNUSt8RHE7-NuUxtE5Uhg==/base.apk (offset 0x4000)
+      #07 pc 0000000000234a74  /data/app/~~UbLTWbVCEthZM-e2NMeDYg==/com.nebula.engine-UYNUSt8RHE7-NuUxtE5Uhg==/base.apk (offset 0x4000)
+      #08 pc 00000000002327e8  /data/app/~~UbLTWbVCEthZM-e2NMeDYg==/com.nebula.engine-UYNUSt8RHE7-NuUxtE5Uhg==/base.apk (offset 0x4000)
+      #09 pc 0000000000226bac  /data/app/~~UbLTWbVCEthZM-e2NMeDYg==/com.nebula.engine-UYNUSt8RHE7-NuUxtE5Uhg==/base.apk (offset 0x4000)
+      #10 pc 000000000011195c  /data/app/~~UbLTWbVCEthZM-e2NMeDYg==/com.nebula.engine-UYNUSt8RHE7-NuUxtE5Uhg==/base.apk (offset 0x4000)
+      #11 pc 0000000000266568  /data/app/~~UbLTWbVCEthZM-e2NMeDYg==/com.nebula.engine-UYNUSt8RHE7-NuUxtE5Uhg==/base.apk (offset 0x4000)
+      #12 pc 0000000000278b24  /data/app/~~UbLTWbVCEthZM-e2NMeDYg==/com.nebula.engine-UYNUSt8RHE7-NuUxtE5Uhg==/base.apk (offset 0x4000)
+      #13 pc 0000000000216f14  /data/app/~~UbLTWbVCEthZM-e2NMeDYg==/com.nebula.engine-UYNUSt8RHE7-NuUxtE5Uhg==/base.apk (offset 0x4000)
+      #14 pc 0000000000215448  /data/app/~~UbLTWbVCEthZM-e2NMeDYg==/com.nebula.engine-UYNUSt8RHE7-NuUxtE5Uhg==/base.apk (offset 0x4000)
+      #15 pc 000000000021b63c  /data/app/~~UbLTWbVCEthZM-e2NMeDYg==/com.nebula.engine-UYNUSt8RHE7-NuUxtE5Uhg==/base.apk (offset 0x4000) (android_main+3088)
+      #16 pc 00000000000e6384  /data/app/~~UbLTWbVCEthZM-e2NMeDYg==/com.nebula.engine-UYNUSt8RHE7-NuUxtE5Uhg==/base.apk (offset 0x4000)
+      #17 pc 00000000000e908c  /data/app/~~UbLTWbVCEthZM-e2NMeDYg==/com.nebula.engine-UYNUSt8RHE7-NuUxtE5Uhg==/base.apk (offset 0x4000)
+      #18 pc 0000000000231f64  /data/app/~~UbLTWbVCEthZM-e2NMeDYg==/com.nebula.engine-UYNUSt8RHE7-NuUxtE5Uhg==/base.apk (offset 0x4000)
+      #19 pc 00000000000b4450  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+184) (BuildId: 5971f98bd97f93c0837a34b40c65c96c)
+      #20 pc 00000000000a5988  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+68) (BuildId: 5971f98bd97f93c0837a34b40c65c96c)
+Note: To display stack pointer information, use the pbtombstone tool:
+        pbtombstone --display-sp tombstone_XX.pb

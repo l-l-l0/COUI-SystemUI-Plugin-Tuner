@@ -1,0 +1,168 @@
+package com.panl.hook.plugin.tuner
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import com.panl.pui.puiRealtimeBlur
+import com.panl.hook.plugin.tuner.ui.FeaturesScreen
+import com.panl.hook.plugin.tuner.ui.SettingsScreen
+import com.panl.pui.PuiBarMetrics
+import com.panl.pui.PuiFloatingNavBar
+import com.panl.pui.PuiHaptics
+import com.panl.pui.PuiIcon
+import com.panl.pui.PuiTheme
+import com.panl.pui.PuiTopFade
+import com.panl.pui.navBackdropSource
+import com.panl.pui.puiProgressiveTopBlur
+import com.panl.pui.rememberNavBackdrop
+import com.panl.pui.rememberNavigationBarHeight
+import com.panl.pui.rememberPuiTopBlurHeight
+
+// 走字符串资源，切语言时才能跟着变
+private val NAV_LABEL_RES = listOf(R.string.nav_features, R.string.nav_settings)
+private val NAV_ICONS = listOf(PuiIcon.Home, PuiIcon.Element)
+private val NAV_VECTORS = listOf(com.panl.pui.PuiLayer, com.panl.pui.PuiSetting2)
+
+private var appliedLangAtCreate: String? = UNSET
+
+private const val UNSET = "<unset>"
+
+class MainActivity : ComponentActivity() {
+
+    override fun onResume() {
+        super.onResume()
+        // 语言可能在子页里改过；回到这里时资源还是旧的，重建一次
+        val now = com.panl.hook.plugin.tuner.ui.currentLangTag(this)
+        if (appliedLangAtCreate != UNSET && now != appliedLangAtCreate) {
+            appliedLangAtCreate = now
+            recreate()
+        }
+    }
+
+    override fun onCreate(b: Bundle?) {
+        super.onCreate(b)
+        appliedLangAtCreate = com.panl.hook.plugin.tuner.ui.currentLangTag(this)
+        enableEdgeToEdge()
+        // 4D 振感：先探测线性马达支持的振动原语，再把 PUI 的触感接到它上面
+        Haptics.init(this)
+        PuiHaptics.engine = { type ->
+            val kind = when (type) {
+                PuiHaptics.TICK -> Haptics.Kind.TICK
+                PuiHaptics.SELECT -> Haptics.Kind.SELECT
+                PuiHaptics.TOGGLE_ON -> Haptics.Kind.TOGGLE_ON
+                PuiHaptics.TOGGLE_OFF -> Haptics.Kind.TOGGLE_OFF
+                PuiHaptics.CONFIRM -> Haptics.Kind.CONFIRM
+                PuiHaptics.HEAVY -> Haptics.Kind.HEAVY
+                else -> null
+            }
+            kind != null && Haptics.play(kind)
+        }
+        setContent {
+            PuiTheme {
+                val blur by androidx.compose.animation.core.animateFloatAsState(
+                    targetValue = if (com.panl.pui.PuiDialogBlurState.open) 1f else 0f,
+                    animationSpec = androidx.compose.animation.core.tween(180),
+                    label = "dialog-blur"
+                )
+                Box(
+                    Modifier
+                        .fillMaxSize()
+                        .puiRealtimeBlur({ blur }, 10.dp)
+                ) {
+                    App()
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun App() {
+    var page by remember { mutableIntStateOf(0) }
+    BackHandler(enabled = page != 0) { page = 0 }
+
+    val backdrop = rememberNavBackdrop()
+    val navBarH = rememberNavigationBarHeight()
+    val blurH = rememberPuiTopBlurHeight(extra = 6.dp)
+
+    BoxWithConstraints(
+        Modifier
+            .fillMaxSize()
+            .background(MaterialTheme.colorScheme.background)
+    ) {
+        val itemWidth = minOf(
+            PuiBarMetrics.itemWidth,
+            (maxWidth - 24.dp * 2 - PuiBarMetrics.padding * 2) / NAV_LABEL_RES.size
+        )
+
+        Box(
+            Modifier
+                .fillMaxSize()
+                .navBackdropSource(backdrop)
+                .puiProgressiveTopBlur(
+                    height = blurH,
+                    maxRadius = 28.dp,
+                    backdrop = backdrop
+                )
+        ) {
+            com.panl.hook.plugin.tuner.ui.SeamlessSwitch(
+                target = page,
+                depth = { 0 },
+                slide = false,
+                modifier = androidx.compose.ui.Modifier.fillMaxSize()
+            ) { p ->
+                when (p) {
+                    0 -> FeaturesScreen()
+                    else -> SettingsScreen()
+                }
+            }
+        }
+
+        PuiTopFade(blurH)
+
+        PuiFloatingNavBar(
+            items = NAV_LABEL_RES.map { stringResource(it) },
+            selectedIndex = page,
+            onSelect = { i ->
+                // 真的切页才震，点当前页不响
+                if (i != page) {
+                    PuiHaptics.fire(PuiHaptics.SELECT)
+                }
+                page = i
+            },
+            // 和 PUIDemo 一致：选中项带托盘高亮（透镜）
+            showLens = true,
+            backdrop = null,
+            iconContent = { index, tint ->
+                androidx.compose.foundation.Image(
+                    imageVector = NAV_VECTORS[index.coerceIn(0, NAV_VECTORS.lastIndex)],
+                    contentDescription = null,
+                    colorFilter = androidx.compose.ui.graphics.ColorFilter.tint(tint),
+                    modifier = Modifier.size(24.dp)
+                )
+            },
+            itemWidth = itemWidth,
+            modifier = Modifier
+                .align(Alignment.BottomCenter)
+                .padding(bottom = PuiBarMetrics.bottomMargin + navBarH)
+        )
+    }
+}

@@ -1,0 +1,208 @@
+13390 13389 254:12 / / ro,nodev,relatime master:1 - erofs /dev/block/dm-12 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+13391 13390 0:18 / /dev rw,nosuid,relatime master:2 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755
+13392 13391 0:19 / /dev/pts rw,relatime master:3 - devpts devpts rw,seclabel,mode=600,ptmxmode=000
+13393 13391 0:34 / /dev/blkio rw,nosuid,nodev,noexec,relatime master:29 - cgroup none rw,blkio
+13394 13391 0:36 / /dev/cpuctl rw,nosuid,nodev,noexec,relatime master:31 - cgroup none rw,cpu
+13395 13391 0:37 / /dev/cpuset rw,nosuid,nodev,noexec,relatime master:32 - cgroup none rw,cpuset,noprefix,cpuset_v2_mode
+13396 13391 0:39 / /dev/binderfs rw,relatime master:36 - binder binder rw,max=1048576,stats=global
+13397 13391 0:131 / /dev/freezer rw,relatime master:74 - cgroup none rw,freezer
+13398 13391 0:132 / /dev/usb-ffs/adb rw,relatime master:75 - functionfs adb rw,seclabel
+13399 13391 0:133 / /dev/ffs-diag rw,relatime master:76 - functionfs diag rw,seclabel
+13400 13391 0:134 / /dev/ffs-diag-1 rw,relatime master:77 - functionfs diag_mdm rw,seclabel
+13401 13391 0:135 / /dev/ffs-diag-2 rw,relatime master:78 - functionfs diag_mdm2 rw,seclabel
+13402 13391 0:136 / /dev/usb-ffs/mtp rw,relatime master:79 - functionfs mtp rw,seclabel
+13403 13391 0:137 / /dev/usb-ffs/ptp rw,relatime master:80 - functionfs ptp rw,seclabel
+13404 13390 0:20 / /proc rw,relatime master:4 - proc proc rw,gid=3009,hidepid=invisible
+13405 13404 0:89 / /proc/sys/fs/binfmt_misc rw,relatime master:54 - binfmt_misc none rw
+13406 13390 0:21 / /sys rw,relatime master:5 - sysfs sysfs rw,seclabel
+13407 13406 0:16 / /sys/fs/selinux rw,relatime master:6 - selinuxfs selinuxfs rw
+13408 13406 0:35 / /sys/fs/cgroup rw,nosuid,nodev,noexec,relatime master:30 - cgroup2 none rw,memory_recursiveprot
+13409 13406 0:11 / /sys/kernel/tracing rw,relatime master:33 - tracefs tracefs rw,seclabel,gid=3012
+13410 13406 0:40 / /sys/fs/fuse/connections rw,relatime master:37 - fusectl none rw
+13411 13406 0:41 / /sys/fs/bpf rw,nosuid,nodev,noexec,relatime master:38 - bpf bpf rw
+13412 13406 0:42 / /sys/fs/pstore rw,nosuid,nodev,noexec,relatime master:39 - pstore pstore rw,seclabel
+13413 13406 0:5 / /sys/kernel/security rw,relatime master:73 - securityfs securityfs rw
+13414 13406 0:18 /Aloazny/sys/devices/system/cpu/cpu0/core_ctl/need_cpus /sys/devices/system/cpu/cpu0/core_ctl/need_cpus rw,nosuid,relatime master:2 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755
+13415 13406 0:18 /Aloazny/sys/devices/system/cpu/cpu0/core_ctl/max_cpus /sys/devices/system/cpu/cpu0/core_ctl/max_cpus rw,nosuid,relatime master:2 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755
+13416 13406 0:18 /Aloazny/sys/devices/system/cpu/cpu0/core_ctl/min_cpus /sys/devices/system/cpu/cpu0/core_ctl/min_cpus rw,nosuid,relatime master:2 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755
+13417 13406 0:18 /Aloazny/sys/devices/system/cpu/cpu0/core_ctl/enable /sys/devices/system/cpu/cpu0/core_ctl/enable rw,nosuid,relatime master:2 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755
+13418 13406 0:18 /Aloazny/sys/devices/system/cpu/cpu6/core_ctl/need_cpus /sys/devices/system/cpu/cpu6/core_ctl/need_cpus rw,nosuid,relatime master:2 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755
+13419 13406 0:18 /Aloazny/sys/devices/system/cpu/cpu6/core_ctl/max_cpus /sys/devices/system/cpu/cpu6/core_ctl/max_cpus rw,nosuid,relatime master:2 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755
+13420 13406 0:18 /Aloazny/sys/devices/system/cpu/cpu6/core_ctl/min_cpus /sys/devices/system/cpu/cpu6/core_ctl/min_cpus rw,nosuid,relatime master:2 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755
+13421 13406 0:18 /Aloazny/sys/devices/system/cpu/cpu6/core_ctl/enable /sys/devices/system/cpu/cpu6/core_ctl/enable rw,nosuid,relatime master:2 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755
+13422 13406 0:18 /Aloazny/sys/devices/system/cpu/cpu0/online /sys/devices/system/cpu/cpu0/online rw,nosuid,relatime master:2 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755
+13423 13406 0:18 /Aloazny/sys/devices/system/cpu/cpu1/online /sys/devices/system/cpu/cpu1/online rw,nosuid,relatime master:2 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755
+13424 13406 0:18 /Aloazny/sys/devices/system/cpu/cpu2/online /sys/devices/system/cpu/cpu2/online rw,nosuid,relatime master:2 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755
+13425 13406 0:18 /Aloazny/sys/devices/system/cpu/cpu3/online /sys/devices/system/cpu/cpu3/online rw,nosuid,relatime master:2 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755
+13426 13406 0:18 /Aloazny/sys/devices/system/cpu/cpu4/online /sys/devices/system/cpu/cpu4/online rw,nosuid,relatime master:2 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755
+13427 13406 0:18 /Aloazny/sys/devices/system/cpu/cpu5/online /sys/devices/system/cpu/cpu5/online rw,nosuid,relatime master:2 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755
+13428 13406 0:18 /Aloazny/sys/devices/system/cpu/cpu6/online /sys/devices/system/cpu/cpu6/online rw,nosuid,relatime master:2 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755
+13429 13406 0:18 /Aloazny/sys/devices/system/cpu/cpu7/online /sys/devices/system/cpu/cpu7/online rw,nosuid,relatime master:2 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755
+13430 13390 0:22 / /mnt rw,nosuid,nodev,noexec,relatime master:7 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755,gid=1000
+13431 13430 8:83 / /mnt/vendor/oplusreserve rw,nosuid,nodev,noatime master:8 - ext4 /dev/block/sdf3 rw,seclabel
+13432 13430 0:22 /user /mnt/installer rw,nosuid,nodev,noexec,relatime master:27 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755,gid=1000
+13433 13432 0:263 / /mnt/installer/0/emulated rw,nosuid,nodev,noexec,noatime master:83 - fuse /dev/fuse rw,lazytime,user_id=0,group_id=0,allow_other
+13434 13430 0:22 /user /mnt/androidwritable rw,nosuid,nodev,noexec,relatime master:28 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755,gid=1000
+13435 13434 0:263 / /mnt/androidwritable/0/emulated rw,nosuid,nodev,noexec,noatime master:82 - fuse /dev/fuse rw,lazytime,user_id=0,group_id=0,allow_other
+13436 13430 0:43 / /mnt/vm rw,nosuid,nodev,noexec,relatime master:40 - tmpfs tmpfs rw,seclabel,size=7721124k,nr_inodes=1930281
+13437 13430 8:2 / /mnt/vendor/persist rw,nosuid,nodev,noatime master:47 - ext4 /dev/block/sda2 rw,seclabel
+13438 13430 259:10 / /mnt/vendor/qmcs rw,nosuid,nodev,noatime master:51 - vfat /dev/block/sde24 rw,context=u:object_r:vendor_qmcs_file:s0,fmask=0000,dmask=0000,allow_utime=0022,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro
+13439 13430 259:68 / /mnt/vendor/spunvm rw,nosuid,nodev,noatime master:52 - vfat /dev/block/sde82 rw,context=u:object_r:vendor_spunvm_file:s0,fmask=0000,dmask=0000,allow_utime=0022,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro
+13440 13430 8:83 / /mnt/oplus/op2 rw,nosuid,nodev,noatime master:8 - ext4 /dev/block/sdf3 rw,seclabel
+13441 13430 7:352 / /mnt/opex/com.oplus.NetworkAssistSys@17000020 ro,nodev,noatime master:55 - ext4 /dev/block/loop44 ro,dirsync,seclabel
+13442 13430 7:344 / /mnt/opex/com.oplus.Omoji@17000013 ro,nodev,noatime master:56 - ext4 /dev/block/loop43 ro,dirsync,seclabel
+13443 13430 7:368 / /mnt/opex/com.oplus.CustCore@17000017 ro,nodev,noatime master:57 - ext4 /dev/block/loop46 ro,dirsync,seclabel
+13444 13430 7:384 / /mnt/opex/com.oplus.AutoLayout@14001010 ro,nodev,noatime master:58 - ext4 /dev/block/loop48 ro,dirsync,seclabel
+13445 13430 7:376 / /mnt/opex/com.oplus.moduleservices@17000002 ro,nodev,noatime master:62 - ext4 /dev/block/loop47 ro,dirsync,seclabel
+13446 13430 7:360 / /mnt/opex/com.oplus.fancyIconLoader@1000001 ro,nodev,noatime master:65 - ext4 /dev/block/loop45 ro,dirsync,seclabel
+13447 13430 7:392 / /mnt/opex/com.oplus.odmf@17003002 ro,nodev,noatime master:69 - ext4 /dev/block/loop49 ro,dirsync,seclabel
+13448 13430 0:263 / /mnt/user/0/emulated rw,nosuid,nodev,noexec,noatime master:81 - fuse /dev/fuse rw,lazytime,user_id=0,group_id=0,allow_other
+13449 13430 254:17 /media /mnt/pass_through/0/emulated rw,nosuid,nodev,noatime master:53 - f2fs /dev/block/dm-17 rw,lazytime,seclabel,background_gc=on,nogc_merge,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,barrier,extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,reserve_node=0,resuid=0,resgid=1065,usrquota,grpquota,prjquota,inlinecrypt,alloc_mode=default,checkpoint_merge,fsync_mode=nobarrier,memory=normal,errors=panic,lookup_mode=perf
+13450 13390 8:10 / /metadata rw,nosuid,nodev,noatime master:9 - f2fs /dev/block/sda10 rw,lazytime,seclabel,background_gc=on,nogc_merge,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,barrier,extent_cache,mode=adaptive,active_logs=6,alloc_mode=reuse,checkpoint_merge,fsync_mode=posix,memory=normal,errors=continue,lookup_mode=perf
+13451 13390 254:14 / /system_ext ro,relatime master:10 - erofs /dev/block/dm-14 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+13452 13451 0:90 / /system_ext/framework/oplusex/com.oplus.NetworkAssistSys ro,noatime master:59 - overlay overlay ro,seclabel,lowerdir=/mnt/opex/com.oplus.NetworkAssistSys@17000020/javalib:/system_ext/framework/oplusex/com.oplus.NetworkAssistSys,redirect_dir=on
+13453 13451 0:94 / /system_ext/framework/oplusex/com.oplus.AutoLayout ro,noatime master:60 - overlay overlay ro,seclabel,lowerdir=/mnt/opex/com.oplus.AutoLayout@14001010/javalib:/system_ext/framework/oplusex/com.oplus.AutoLayout,redirect_dir=on
+13454 13451 0:98 / /system_ext/framework/oplusex/com.oplus.CustCore ro,noatime master:61 - overlay overlay ro,seclabel,lowerdir=/mnt/opex/com.oplus.CustCore@17000017/javalib:/system_ext/framework/oplusex/com.oplus.CustCore,redirect_dir=on
+13455 13451 0:102 / /system_ext/lib64/oplusex/com.oplus.NetworkAssistSys ro,noatime master:63 - overlay overlay ro,seclabel,lowerdir=/mnt/opex/com.oplus.NetworkAssistSys@17000020/lib64:/system_ext/lib64/oplusex/com.oplus.NetworkAssistSys,redirect_dir=on
+13456 13451 0:110 / /system_ext/framework/oplusex/com.oplus.fancyIconLoader ro,noatime master:66 - overlay overlay ro,seclabel,lowerdir=/mnt/opex/com.oplus.fancyIconLoader@1000001/javalib:/system_ext/framework/oplusex/com.oplus.fancyIconLoader,redirect_dir=on
+13457 13451 0:114 / /system_ext/framework/oplusex/com.oplus.moduleservices ro,noatime master:67 - overlay overlay ro,seclabel,lowerdir=/mnt/opex/com.oplus.moduleservices@17000002/javalib:/system_ext/framework/oplusex/com.oplus.moduleservices,redirect_dir=on
+13458 13451 0:118 / /system_ext/lib64/oplusex/com.oplus.moduleservices ro,noatime master:68 - overlay overlay ro,seclabel,lowerdir=/mnt/opex/com.oplus.moduleservices@17000002/lib64:/system_ext/lib64/oplusex/com.oplus.moduleservices,redirect_dir=on
+13459 13451 0:122 / /system_ext/framework/oplusex/com.oplus.odmf ro,noatime master:70 - overlay overlay ro,seclabel,lowerdir=/mnt/opex/com.oplus.odmf@17003002/javalib:/system_ext/framework/oplusex/com.oplus.odmf,redirect_dir=on
+13460 13451 0:126 / /system_ext/lib64/oplusex/com.oplus.odmf ro,noatime master:71 - overlay overlay ro,seclabel,lowerdir=/mnt/opex/com.oplus.odmf@17003002/lib64:/system_ext/lib64/oplusex/com.oplus.odmf,redirect_dir=on
+13461 13390 254:11 / /product ro,relatime master:11 - erofs /dev/block/dm-11 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+13462 13461 0:25 / /product/overlay ro,noatime master:12 - overlay overlay-overlay ro,seclabel,lowerdir=/my_region/overlay:/my_preload/overlay:/my_product/overlay:/my_heytap/overlay:/my_stock/overlay:/my_engineering/overlay:/product/overlay,redirect_dir=nofollow,userxattr
+13463 13461 0:44 / /product/app ro,noatime master:41 - overlay overlay-overlay ro,seclabel,lowerdir=/my_region/app:/my_preload/app:/my_product/app:/my_heytap/app:/my_stock/app:/my_engineering/app:/product/app,redirect_dir=nofollow,userxattr
+13464 13461 0:53 / /product/priv-app ro,noatime master:42 - overlay overlay-overlay ro,seclabel,lowerdir=/my_region/priv-app:/my_preload/priv-app:/my_product/priv-app:/my_heytap/priv-app:/my_stock/priv-app:/my_engineering/priv-app:/product/priv-app,redirect_dir=nofollow,userxattr
+13465 13461 0:62 / /product/lib64 ro,noatime master:43 - overlay overlay-overlay ro,seclabel,lowerdir=/my_region/lib64:/my_preload/lib64:/my_product/lib64:/my_heytap/lib64:/my_stock/lib64:/my_engineering/lib64:/product/lib64,redirect_dir=nofollow,userxattr
+13466 13461 0:71 / /product/lib ro,noatime master:44 - overlay overlay-overlay ro,seclabel,lowerdir=/my_region/lib:/my_preload/lib:/my_product/lib:/my_heytap/lib:/my_stock/lib:/my_engineering/lib:/product/lib,redirect_dir=nofollow,userxattr
+13467 13461 0:80 / /product/etc/permissions ro,relatime master:45 - overlay overlay-overlay ro,seclabel,lowerdir=/my_product/product_overlay/etc/permissions:/product/etc/permissions,redirect_dir=nofollow,userxattr
+13468 13461 0:84 / /product/framework ro,relatime master:46 - overlay overlay-overlay ro,seclabel,lowerdir=/my_product/product_overlay/framework:/product/framework,redirect_dir=nofollow,userxattr
+13469 13390 254:15 / /vendor ro,relatime master:13 - erofs /dev/block/dm-15 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+13470 13469 8:70 / /vendor/firmware_mnt ro,relatime master:48 - vfat /dev/block/sde6 ro,context=u:object_r:firmware_file:s0,uid=1000,gid=1000,fmask=0337,dmask=0227,codepage=437,iocharset=iso8859-1,shortname=lower,errors=remount-ro
+13471 13469 8:73 / /vendor/dsp ro,nosuid,nodev,relatime master:49 - ext4 /dev/block/sde9 ro,seclabel
+13472 13469 8:71 / /vendor/bt_firmware ro,relatime master:50 - vfat /dev/block/sde7 ro,context=u:object_r:bt_firmware_file:s0,uid=1002,gid=3002,fmask=0337,dmask=0227,codepage=437,iocharset=iso8859-1,shortname=lower,errors=remount-ro
+13473 13390 254:16 / /vendor_dlkm ro,relatime master:14 - ext4 /dev/block/dm-16 ro,seclabel,discard
+13474 13390 254:13 / /system_dlkm ro,relatime master:15 - erofs /dev/block/dm-13 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+13475 13390 254:10 / /odm ro,relatime master:16 - erofs /dev/block/dm-10 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+13476 13390 254:7 / /my_product ro,relatime master:17 - erofs /dev/block/dm-7 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+13477 13390 254:3 / /my_engineering ro,relatime master:18 - erofs /dev/block/dm-3 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+13478 13390 254:2 / /my_company ro,relatime master:19 - erofs /dev/block/dm-2 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+13479 13390 254:1 / /my_carrier ro,relatime master:20 - erofs /dev/block/dm-1 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+13480 13390 254:8 / /my_region ro,relatime master:21 - erofs /dev/block/dm-8 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+13481 13390 254:4 / /my_heytap ro,relatime master:22 - erofs /dev/block/dm-4 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+13482 13390 254:9 / /my_stock ro,relatime master:23 - erofs /dev/block/dm-9 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+13483 13482 0:106 / /my_stock/etc/Omoji ro,noatime master:64 - overlay overlay ro,seclabel,lowerdir=/mnt/opex/com.oplus.Omoji@17000013/etc/Omoji:/my_stock/etc/Omoji,redirect_dir=on
+13484 13390 254:6 / /my_preload ro,relatime master:24 - erofs /dev/block/dm-6 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+13485 13390 254:0 / /my_bigball ro,relatime master:25 - erofs /dev/block/dm-0 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+13486 13390 254:5 / /my_manifest ro,relatime master:26 - erofs /dev/block/dm-5 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+13487 13390 0:23 / /apex rw,nosuid,nodev,noexec,relatime - tmpfs tmpfs rw,seclabel,size=7721124k,nr_inodes=1930281,mode=755
+13488 13487 7:8 / /apex/vendor.oplus.chre.continuity@360200001 ro,nodev,noatime - erofs /dev/block/loop1 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13489 13487 7:0 / /apex/vendor.oplus.hardware.stability.aidl@1 ro,nodev,noatime - erofs /dev/block/loop0 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13490 13487 7:80 / /apex/com.android.runtime@1 ro,nodev,noatime - erofs /dev/block/loop10 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13491 13487 7:0 / /apex/vendor.oplus.hardware.stability.aidl ro,nodev,noatime - erofs /dev/block/loop0 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13492 13487 7:80 / /apex/com.android.runtime ro,nodev,noatime - erofs /dev/block/loop10 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13493 13487 7:8 / /apex/vendor.oplus.chre.continuity ro,nodev,noatime - erofs /dev/block/loop1 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13494 13487 7:16 / /apex/com.google.android.gmssystem@2632320 ro,nodev,noatime - erofs /dev/block/loop2 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13495 13487 7:16 / /apex/com.google.android.gmssystem ro,nodev,noatime - erofs /dev/block/loop2 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13496 13487 7:64 / /apex/com.android.sdkext@370399999 ro,nodev,noatime - erofs /dev/block/loop8 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13497 13487 7:64 / /apex/com.android.sdkext ro,nodev,noatime - erofs /dev/block/loop8 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13498 13487 7:336 / /apex/com.android.appsearch@370399999 ro,nodev,noatime - erofs /dev/block/loop42 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13499 13487 7:32 / /apex/vendor.oplus.hardware.engineer.aidl@1 ro,nodev,noatime - erofs /dev/block/loop4 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13500 13487 7:336 / /apex/com.android.appsearch ro,nodev,noatime - erofs /dev/block/loop42 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13501 13487 7:40 / /apex/com.android.webapp@370399999 ro,nodev,noatime - erofs /dev/block/loop5 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13502 13487 7:216 / /apex/com.android.healthfitness@370399999 ro,nodev,noatime - erofs /dev/block/loop27 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13503 13487 7:40 / /apex/com.android.webapp ro,nodev,noatime - erofs /dev/block/loop5 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13504 13487 7:304 / /apex/com.android.extservices@370399999 ro,nodev,noatime - erofs /dev/block/loop38 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13505 13487 7:304 / /apex/com.android.extservices ro,nodev,noatime - erofs /dev/block/loop38 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13506 13487 7:216 / /apex/com.android.healthfitness ro,nodev,noatime - erofs /dev/block/loop27 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13507 13487 7:208 / /apex/com.android.hardware.biometrics.fingerprint.virtual@1 ro,nodev,noatime - erofs /dev/block/loop26 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13508 13487 7:208 / /apex/com.android.hardware.biometrics.fingerprint.virtual ro,nodev,noatime - erofs /dev/block/loop26 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13509 13487 7:32 / /apex/vendor.oplus.hardware.engineer.aidl ro,nodev,noatime - erofs /dev/block/loop4 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13510 13487 7:288 / /apex/com.android.uwb@370399999 ro,nodev,noatime - erofs /dev/block/loop36 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13511 13487 7:288 / /apex/com.android.uwb ro,nodev,noatime - erofs /dev/block/loop36 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13512 13487 7:256 / /apex/com.android.hardware.cas@1 ro,nodev,noatime - erofs /dev/block/loop32 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13513 13487 7:256 / /apex/com.android.hardware.cas ro,nodev,noatime - erofs /dev/block/loop32 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13514 13487 7:272 / /apex/com.android.compos@370399999 ro,nodev,noatime - erofs /dev/block/loop34 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13515 13487 7:272 / /apex/com.android.compos ro,nodev,noatime - erofs /dev/block/loop34 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13516 13487 7:192 / /apex/com.android.npumanager@370399999 ro,nodev,noatime - erofs /dev/block/loop24 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13517 13487 7:152 / /apex/com.android.adbd@370399999 ro,nodev,noatime - erofs /dev/block/loop19 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13518 13487 7:192 / /apex/com.android.npumanager ro,nodev,noatime - erofs /dev/block/loop24 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13519 13487 7:152 / /apex/com.android.adbd ro,nodev,noatime - erofs /dev/block/loop19 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13520 13487 7:232 / /apex/com.android.devicelock@1 ro,nodev,noatime - erofs /dev/block/loop29 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13521 13487 7:232 / /apex/com.android.devicelock ro,nodev,noatime - erofs /dev/block/loop29 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13522 13487 7:120 / /apex/com.android.media@370399999 ro,nodev,noatime - erofs /dev/block/loop15 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13523 13487 7:120 / /apex/com.android.media ro,nodev,noatime - erofs /dev/block/loop15 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13524 13487 7:112 / /apex/com.android.rkpd@370399999 ro,nodev,noatime - erofs /dev/block/loop14 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13525 13487 7:112 / /apex/com.android.rkpd ro,nodev,noatime - erofs /dev/block/loop14 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13526 13487 7:200 / /apex/com.android.crashrecovery@370399999 ro,nodev,noatime - erofs /dev/block/loop25 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13527 13487 7:200 / /apex/com.android.crashrecovery ro,nodev,noatime - erofs /dev/block/loop25 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13528 13487 7:248 / /apex/com.android.conscrypt@370399999 ro,nodev,noatime - erofs /dev/block/loop31 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13529 13487 7:248 / /apex/com.android.conscrypt ro,nodev,noatime - erofs /dev/block/loop31 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13530 13487 7:264 / /apex/com.android.configinfrastructure@370399999 ro,nodev,noatime - erofs /dev/block/loop33 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13531 13487 7:264 / /apex/com.android.configinfrastructure ro,nodev,noatime - erofs /dev/block/loop33 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13532 13487 7:184 / /apex/com.android.i18n@1 ro,nodev,noatime - erofs /dev/block/loop23 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13533 13487 7:184 / /apex/com.android.i18n ro,nodev,noatime - erofs /dev/block/loop23 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13534 13487 7:56 / /apex/com.android.tethering@370399999 ro,nodev,noatime - erofs /dev/block/loop7 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13535 13487 7:312 / /apex/com.android.art@370399999 ro,nodev,noatime - erofs /dev/block/loop39 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13536 13487 7:56 / /apex/com.android.tethering ro,nodev,noatime - erofs /dev/block/loop7 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13537 13487 7:312 / /apex/com.android.art ro,nodev,noatime - erofs /dev/block/loop39 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13538 13487 7:24 / /apex/com.android.wifi@370399999 ro,nodev,noatime - erofs /dev/block/loop3 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13539 13487 7:24 / /apex/com.android.wifi ro,nodev,noatime - erofs /dev/block/loop3 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13540 13487 7:104 / /apex/com.google.android.widevine@190241014 ro,nodev,noatime - ext4 /dev/block/loop13 ro,dirsync,seclabel
+13541 13487 7:104 / /apex/com.google.android.widevine ro,nodev,noatime - ext4 /dev/block/loop13 ro,dirsync,seclabel
+13542 13487 7:320 / /apex/com.android.apex.cts.shim@1 ro,nodev,noatime - ext4 /dev/block/loop40 ro,dirsync,seclabel
+13543 13487 7:176 / /apex/com.android.ipsec@370399999 ro,nodev,noatime - erofs /dev/block/loop22 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13544 13487 7:176 / /apex/com.android.ipsec ro,nodev,noatime - erofs /dev/block/loop22 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13545 13487 7:88 / /apex/com.android.resolv@370399999 ro,nodev,noatime - erofs /dev/block/loop11 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13546 13487 7:88 / /apex/com.android.resolv ro,nodev,noatime - erofs /dev/block/loop11 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13547 13487 7:96 / /apex/com.android.ondevicepersonalization@370399999 ro,nodev,noatime - erofs /dev/block/loop12 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13561 13487 7:96 / /apex/com.android.ondevicepersonalization ro,nodev,noatime - erofs /dev/block/loop12 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13562 13487 7:320 / /apex/com.android.apex.cts.shim ro,nodev,noatime - ext4 /dev/block/loop40 ro,dirsync,seclabel
+13563 13487 7:160 / /apex/com.android.media.swcodec@370399999 ro,nodev,noatime - erofs /dev/block/loop20 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13564 13487 7:160 / /apex/com.android.media.swcodec ro,nodev,noatime - erofs /dev/block/loop20 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13565 13487 7:328 / /apex/com.android.profiling@370399999 ro,nodev,noatime - erofs /dev/block/loop41 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13566 13487 7:280 / /apex/com.android.permission@370399999 ro,nodev,noatime - erofs /dev/block/loop35 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13567 13487 7:328 / /apex/com.android.profiling ro,nodev,noatime - erofs /dev/block/loop41 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13568 13487 7:280 / /apex/com.android.permission ro,nodev,noatime - erofs /dev/block/loop35 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13569 13487 7:224 / /apex/com.android.adservices@370399999 ro,nodev,noatime - erofs /dev/block/loop28 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13570 13487 7:224 / /apex/com.android.adservices ro,nodev,noatime - erofs /dev/block/loop28 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13571 13487 7:72 / /apex/com.android.scheduling@370399999 ro,nodev,noatime - erofs /dev/block/loop9 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13572 13487 7:72 / /apex/com.android.scheduling ro,nodev,noatime - erofs /dev/block/loop9 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13573 13487 7:296 / /apex/com.android.telephonycore@370399999 ro,nodev,noatime - erofs /dev/block/loop37 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13574 13487 7:296 / /apex/com.android.telephonycore ro,nodev,noatime - erofs /dev/block/loop37 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13575 13487 7:144 / /apex/com.android.uprobestats@370399999 ro,nodev,noatime - erofs /dev/block/loop18 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13576 13487 7:144 / /apex/com.android.uprobestats ro,nodev,noatime - erofs /dev/block/loop18 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13577 13487 7:128 / /apex/com.android.os.statsd@370399999 ro,nodev,noatime - erofs /dev/block/loop16 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13578 13487 7:128 / /apex/com.android.os.statsd ro,nodev,noatime - erofs /dev/block/loop16 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13579 13487 7:240 / /apex/com.android.tzdata@370399999 ro,nodev,noatime - erofs /dev/block/loop30 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13580 13487 7:240 / /apex/com.android.tzdata ro,nodev,noatime - erofs /dev/block/loop30 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13581 13487 7:48 / /apex/com.android.virt@370399999 ro,nodev,noatime - erofs /dev/block/loop6 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13582 13487 7:48 / /apex/com.android.virt ro,nodev,noatime - erofs /dev/block/loop6 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13583 13487 7:136 / /apex/com.android.neuralnetworks@370399999 ro,nodev,noatime - erofs /dev/block/loop17 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13584 13487 7:136 / /apex/com.android.neuralnetworks ro,nodev,noatime - erofs /dev/block/loop17 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13585 13487 7:168 / /apex/com.android.mediaprovider@370399999 ro,nodev,noatime - erofs /dev/block/loop21 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13586 13487 7:168 / /apex/com.android.mediaprovider ro,nodev,noatime - erofs /dev/block/loop21 ro,dirsync,seclabel,user_xattr,acl,cache_strategy=readaround
+13587 13390 0:24 / /linkerconfig rw,nosuid,nodev,noexec,relatime - tmpfs tmpfs rw,seclabel,size=7721124k,nr_inodes=1930281,mode=755
+13588 13587 0:24 /bootstrap /linkerconfig rw,nosuid,nodev,noexec,relatime - tmpfs tmpfs rw,seclabel,size=7721124k,nr_inodes=1930281,mode=755
+13589 13390 0:38 / /tmp rw,relatime master:34 - tmpfs tmpfs rw,seclabel,size=7721124k,nr_inodes=1930281
+13590 13390 0:17 / /config rw,nosuid,nodev,noexec,relatime master:35 - configfs none rw
+13591 13390 254:17 / /data rw,nosuid,nodev,noatime master:53 - f2fs /dev/block/dm-17 rw,lazytime,seclabel,background_gc=on,nogc_merge,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,barrier,extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,reserve_node=0,resuid=0,resgid=1065,usrquota,grpquota,prjquota,inlinecrypt,alloc_mode=default,checkpoint_merge,fsync_mode=nobarrier,memory=normal,errors=panic,lookup_mode=perf
+13592 13591 254:17 /data /data/user/0 rw,nosuid,nodev,noatime master:53 - f2fs /dev/block/dm-17 rw,lazytime,seclabel,background_gc=on,nogc_merge,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,barrier,extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,reserve_node=0,resuid=0,resgid=1065,usrquota,grpquota,prjquota,inlinecrypt,alloc_mode=default,checkpoint_merge,fsync_mode=nobarrier,memory=normal,errors=panic,lookup_mode=perf
+13593 13591 8:83 /media/log/shutdown /data/persist_log/oplusreserve/media/log/shutdown rw,nosuid,nodev,noatime master:8 - ext4 /dev/block/sdf3 rw,seclabel
+13594 13591 8:83 /media/log/hang_oplus /data/persist_log/oplusreserve/media/log/hang_oplus rw,nosuid,nodev,noatime master:8 - ext4 /dev/block/sdf3 rw,seclabel
+13595 13591 8:83 /factory /data/persist_log/cache/factory rw,nosuid,nodev,noatime master:8 - ext4 /dev/block/sdf3 rw,seclabel
+13596 13591 8:83 /oplus_fsck_fulldiskscanuserdata /data/persist_log/oplus_fsck_fulldiskscanuserdata rw,nosuid,nodev,noatime master:8 - ext4 /dev/block/sdf3 rw,seclabel
+13597 13591 8:83 /media/log/criticalLog /data/persist_log/criticallog rw,nosuid,nodev,noatime master:8 - ext4 /dev/block/sdf3 rw,seclabel
+13598 13591 8:83 /media/log/minidump /data/persist_log/oplusreserve/media/log/minidumpbackup rw,nosuid,nodev,noatime master:8 - ext4 /dev/block/sdf3 rw,seclabel
+13599 13591 8:83 /media/log/vold /data/persist_log/storage/op2storagelog rw,nosuid,nodev,noatime master:8 - ext4 /dev/block/sdf3 rw,seclabel
+13600 13390 0:130 / /data_mirror rw,nosuid,nodev,noexec,relatime master:72 - tmpfs tmpfs rw,seclabel,size=7721124k,nr_inodes=1930281,mode=700,gid=1000
+13601 13600 254:17 /user /data_mirror/data_ce/null rw,nosuid,nodev,noatime master:53 - f2fs /dev/block/dm-17 rw,lazytime,seclabel,background_gc=on,nogc_merge,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,barrier,extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,reserve_node=0,resuid=0,resgid=1065,usrquota,grpquota,prjquota,inlinecrypt,alloc_mode=default,checkpoint_merge,fsync_mode=nobarrier,memory=normal,errors=panic,lookup_mode=perf
+13602 13601 254:17 /data /data_mirror/data_ce/null/0 rw,nosuid,nodev,noatime master:53 - f2fs /dev/block/dm-17 rw,lazytime,seclabel,background_gc=on,nogc_merge,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,barrier,extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,reserve_node=0,resuid=0,resgid=1065,usrquota,grpquota,prjquota,inlinecrypt,alloc_mode=default,checkpoint_merge,fsync_mode=nobarrier,memory=normal,errors=panic,lookup_mode=perf
+13603 13600 254:17 /user_de /data_mirror/data_de/null rw,nosuid,nodev,noatime master:53 - f2fs /dev/block/dm-17 rw,lazytime,seclabel,background_gc=on,nogc_merge,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,barrier,extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,reserve_node=0,resuid=0,resgid=1065,usrquota,grpquota,prjquota,inlinecrypt,alloc_mode=default,checkpoint_merge,fsync_mode=nobarrier,memory=normal,errors=panic,lookup_mode=perf
+13604 13600 254:17 /misc_ce /data_mirror/misc_ce/null rw,nosuid,nodev,noatime master:53 - f2fs /dev/block/dm-17 rw,lazytime,seclabel,background_gc=on,nogc_merge,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,barrier,extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,reserve_node=0,resuid=0,resgid=1065,usrquota,grpquota,prjquota,inlinecrypt,alloc_mode=default,checkpoint_merge,fsync_mode=nobarrier,memory=normal,errors=panic,lookup_mode=perf
+13605 13600 254:17 /misc_de /data_mirror/misc_de/null rw,nosuid,nodev,noatime master:53 - f2fs /dev/block/dm-17 rw,lazytime,seclabel,background_gc=on,nogc_merge,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,barrier,extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,reserve_node=0,resuid=0,resgid=1065,usrquota,grpquota,prjquota,inlinecrypt,alloc_mode=default,checkpoint_merge,fsync_mode=nobarrier,memory=normal,errors=panic,lookup_mode=perf
+13606 13600 254:17 /storage_area /data_mirror/storage_area rw,nosuid,nodev,noatime master:53 - f2fs /dev/block/dm-17 rw,lazytime,seclabel,background_gc=on,nogc_merge,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,barrier,extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,reserve_node=0,resuid=0,resgid=1065,usrquota,grpquota,prjquota,inlinecrypt,alloc_mode=default,checkpoint_merge,fsync_mode=nobarrier,memory=normal,errors=panic,lookup_mode=perf
+13607 13600 254:17 /misc/profiles/cur /data_mirror/cur_profiles rw,nosuid,nodev,noatime master:53 - f2fs /dev/block/dm-17 rw,lazytime,seclabel,background_gc=on,nogc_merge,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,barrier,extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,reserve_node=0,resuid=0,resgid=1065,usrquota,grpquota,prjquota,inlinecrypt,alloc_mode=default,checkpoint_merge,fsync_mode=nobarrier,memory=normal,errors=panic,lookup_mode=perf
+13608 13600 254:17 /misc/profiles/ref /data_mirror/ref_profiles rw,nosuid,nodev,noatime master:53 - f2fs /dev/block/dm-17 rw,lazytime,seclabel,background_gc=on,nogc_merge,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,barrier,extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,reserve_node=0,resuid=0,resgid=1065,usrquota,grpquota,prjquota,inlinecrypt,alloc_mode=default,checkpoint_merge,fsync_mode=nobarrier,memory=normal,errors=panic,lookup_mode=perf
+13609 13390 0:22 /user/0 /storage rw,nosuid,nodev,noexec,relatime master:7 - tmpfs tmpfs rw,seclabel,size=7680220k,nr_inodes=1920055,mode=755,gid=1000
+13610 13609 0:263 / /storage/emulated rw,nosuid,nodev,noexec,noatime master:81 - fuse /dev/fuse rw,lazytime,user_id=0,group_id=0,allow_other

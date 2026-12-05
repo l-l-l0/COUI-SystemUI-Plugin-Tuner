@@ -1,0 +1,48 @@
+SystemUptimeMs: 196002
+Process: com.follow.clash
+PID: 26843
+UID: 10392
+Frozen: false
+Flags: 0x3089be44
+Package: com.follow.clash v2026093401 (0.8.98)
+PID: 26843
+Foreground: Yes
+Process-Runtime: 8345
+Build: realme/RMX6699/OP64E1L1:17/CP2A.260605.016/C.545fbdf-2d227cf-2d27968:user/release-keys
+DefaultScreen-State: ON
+Keyguard-Locked: false
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+Process name is com.follow.clash, uid is 10392, not key_process
+keyProcess: 0
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'realme/RMX6699/OP64E1L1:17/CP2A.260605.016/C.545fbdf-2d227cf-2d27968:user/release-keys'
+Kernel Release: '6.6.118-android15-8-gb1422e39c313-abogki552867473-4k'
+Revision: '0'
+ABI: 'arm64'
+Timestamp: 2026-12-04 17:43:05.845249615+0800
+Process uptime: 9s
+Executable: /system/bin/app_process64
+Cmdline: com.follow.clash
+pid: 26843, ppid: 2676, tid: 27532, name: om.follow.clash  >>> com.follow.clash <<<
+uid: 10392
+tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+esr: 0000000092000006 (Data Abort Exception 0x24)
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+    x0  0000000000000000  x1  0000000000006b8c  x2  0000000000000006  x3  0000000000000008
+    x4  0000000000000001  x5  0000000000000001  x6  0000000000000001  x7  0000000000000000
+    x8  0000000000000083  x9  0000000000000030  x10 0000000000000059  x11 000000776bc2a5cf
+    x12 0000007724a61508  x13 0000000000506c10  x14 0000000000000018  x15 0000007724b02057
+    x16 00000079036dc4a0  x17 00000079037d3900  x18 000000779fac4000  x19 00000000000068db
+    x20 00000079037d37e0  x21 0000007724a61008  x22 0000007a16f0a398  x23 00000079037d3e00
+    x24 00000079037d4180  x25 0000000000000000  x26 0000000000000000  x27 0000000000000010
+    x28 0000007724eb2780  x29 0000007724b46558
+    lr  000000776cbfaa6c  sp  0000007724b46560  pc  000000776cc216d8  pst 0000000080001000
+    esr 0000000092000006  vg  0000000000000000
+1 total frames
+backtrace:
+      #00 pc 0000000001e0c6d8  /data/app/~~Qu1Wxa_xJDfA9avCzaT_UA==/com.follow.clash-eYziuyeMi5RKRRzNb_6BDg==/lib/arm64/libclash.so (BuildId: 895ec646abcbc49aca9b22cb98da27e079739f55)
+Note: To display stack pointer information, use the pbtombstone tool:
+        pbtombstone --display-sp tombstone_XX.pb

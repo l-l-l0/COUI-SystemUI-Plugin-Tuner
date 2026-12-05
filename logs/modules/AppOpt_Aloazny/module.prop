@@ -1,0 +1,7 @@
+id=AppOpt_Aloazny
+name=线程优化(二改)
+version=实时模式版本-Ebpf[75]
+versionCode=75
+author=Suto&yeg278&Aloazny
+updateJson=https://aloazny.github.io/AppOpt_Aloazny/update/Ebpf_Rtver_update.json
+description=设备: 真我GT8，当前处理器: [ SM8750 ] (6+2)，模块配置情况: [ 始终覆盖配置文件: ✅ ] [ 机械性适配: ✅ ] [ 优化dex2oat: ❎️ ] [ 保留游戏配置: ✅ ] [ 增量更新: ✅ ]，一个支持自定义规则的安卓应用线程优化程序，基于Suto大佬的AppOpt 1.3.5-Ebpf-Prio二改。

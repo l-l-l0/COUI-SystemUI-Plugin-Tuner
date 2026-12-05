@@ -1,0 +1,7 @@
+id=oh_my_keymint
+name=Oh My Keymint
+version=1.4.6 (274-a6afaa5-release)
+versionCode=274
+author=James Clef,ITxiao6666
+description=Custom keystore implementation for Android Keystore Spoofer
+updateJson=https://raw.githubusercontent.com/ITxiao6666/OhMyKeymint/changelog/update.json

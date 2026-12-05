@@ -1,0 +1,6 @@
+id=dpi_protect
+name=DPI Protection (640)
+version=1.0
+versionCode=1
+author=System
+description=守护 DPI 为 640，防止异常脚本修改

@@ -1,0 +1,29 @@
+typeattribute ksu mlstrustedsubject
+typeattribute ksu mlstrustedobject
+typeattribute magisk mlstrustedsubject
+typeattribute magisk mlstrustedobject
+typeattribute su mlstrustedsubject
+typeattribute su mlstrustedobject
+typeattribute kernelsu mlstrustedsubject
+typeattribute kernelsu mlstrustedobject
+
+allow untrusted_app socket_device dir { search getattr open }
+allow untrusted_app socket_device sock_file { open read write getattr ioctl }
+allow untrusted_app ksu unix_stream_socket { connectto read write getattr getopt setopt ioctl }
+allow untrusted_app magisk unix_stream_socket { connectto read write getattr getopt setopt ioctl }
+allow untrusted_app su unix_stream_socket { connectto read write getattr getopt setopt ioctl }
+allow untrusted_app kernelsu unix_stream_socket { connectto read write getattr getopt setopt ioctl }
+
+allow untrusted_app_32 socket_device dir { search getattr open }
+allow untrusted_app_32 socket_device sock_file { open read write getattr ioctl }
+allow untrusted_app_32 ksu unix_stream_socket { connectto read write getattr getopt setopt ioctl }
+allow untrusted_app_32 magisk unix_stream_socket { connectto read write getattr getopt setopt ioctl }
+allow untrusted_app_32 su unix_stream_socket { connectto read write getattr getopt setopt ioctl }
+allow untrusted_app_32 kernelsu unix_stream_socket { connectto read write getattr getopt setopt ioctl }
+
+allow untrusted_app_all socket_device dir { search getattr open }
+allow untrusted_app_all socket_device sock_file { open read write getattr ioctl }
+allow untrusted_app_all ksu unix_stream_socket { connectto read write getattr getopt setopt ioctl }
+allow untrusted_app_all magisk unix_stream_socket { connectto read write getattr getopt setopt ioctl }
+allow untrusted_app_all su unix_stream_socket { connectto read write getattr getopt setopt ioctl }
+allow untrusted_app_all kernelsu unix_stream_socket { connectto read write getattr getopt setopt ioctl }

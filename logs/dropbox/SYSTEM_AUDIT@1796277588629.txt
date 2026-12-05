@@ -1,0 +1,21 @@
+isPrevious: true
+Build: realme/RMX6699/RE6400L1:17/CP2A.260605.016/B.37429f6-1070b72-1070b76:user/release-keys
+Hardware: sun
+Revision: 0
+Bootloader: unknown
+Radio: Q_V1_P14,Q_V1_P14
+Kernel: Linux version 6.6.118-android15-8-gb1422e39c313-abogki552867473-4k (kleaf@build-host) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Fri Sep  4 10:53:44 UTC 2026
+
+[   11.481766][   T78] audit: type=1403 audit(3971594.943:2): auid=4294967295 ses=4294967295 lsm=selinux res=1
+[   11.481859][   T78] audit: type=1404 audit(3971594.943:3): enforcing=1 old_enforcing=0 auid=4294967295 ses=4294967295 enabled=1 old-enabled=1 lsm=selinux res=1
+[   11.507856][   T78] audit: type=1400 audit(3971594.967:4): avc:  denied  { create } for  pid=1 comm="init" name="bootstrap" scontext=u:r:init:s0 tcontext=u:object_r:system_file:s0 tclass=dir permissive=1
+[   11.507865][   T78] audit: type=1400 audit(3971594.967:5): avc:  denied  { write } for  pid=1 comm="init" name="bootstrap" dev="rootfs" ino=4659 scontext=u:r:init:s0 tcontext=u:object_r:system_file:s0 tclass=dir permissive=1
+[   11.507866][   T78] audit: type=1400 audit(3971594.967:6): avc:  denied  { add_name } for  pid=1 comm="init" name="linker64" scontext=u:r:init:s0 tcontext=u:object_r:system_file:s0 tclass=dir permissive=1
+[   11.507868][   T78] audit: type=1400 audit(3971594.967:7): avc:  denied  { create } for  pid=1 comm="init" name="linker64" scontext=u:r:init:s0 tcontext=u:object_r:system_linker_exec:s0 tclass=lnk_file permissive=1
+[   11.507868][   T78] audit: type=1400 audit(3971594.967:8): avc:  denied  { create } for  pid=1 comm="init" name="linker_asan" scontext=u:r:init:s0 tcontext=u:object_r:system_file:s0 tclass=lnk_file permissive=1
+[   11.511099][   T78] audit: type=1400 audit(3871594.971:9(: avc:  denied  { sys_nice } for  pid=540 comm="ueventd" capability=23  scontext=u:r:ueventd:s0 tcontext=u:r:ueventd:s0 tclass=capability permissive=1
+[   11.511941][   T78] audit: type=1400 audit(3971594.971:10): avc:  denied  { write } for  pid=539 comm="init" name="force_sysfs_fallback" dev="proc" ino=20503 scontext=u:r:vendor_init:s0 tcontext=u:object_r:proc:s0 tclass=file permissive=0
+[   11.582525][   T78] audit: type=1400 audit(3971595.043:11): avc:  denied  { relabelfrom } for  pid=548 comm="ueventd" name="loop-control" dev="tmpfs" ino=33 scontext=u:r:ueventd:s0 tcontext=u:object_r:tmpfs:s0 tclass=chr_file permissive=1
+[   36.748399][  T568] audit: backlog limit exceeded
+[   36.748408][  T568] audit: backlog limit exceeded
+[   36.748428][  T568] audit: backlog limit exbeeded

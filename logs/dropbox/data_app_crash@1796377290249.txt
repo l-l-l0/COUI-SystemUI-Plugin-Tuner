@@ -1,0 +1,38 @@
+SystemUptimeMs: 100103
+Process: org.telegram.messenger.web
+PID: 22182
+UID: 10393
+Frozen: false
+Flags: 0x389bbe44
+Package: org.telegram.messenger.web v73469 (13.3.1)
+PID: 22182
+Foreground: Yes
+Process-Runtime: 6988
+Timestamp: 2026-12-04 17:41:30.247+0800
+Build: realme/RMX6699/OP64E1L1:17/CP2A.260605.016/C.545fbdf-2d227cf-2d27968:user/release-keys
+DefaultScreen-State: ON
+Keyguard-Locked: false
+Crash-Handler: com.android.internal.os.RuntimeInit$KillApplicationHandler
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+android.content.ActivityNotFoundException: No Activity found to handle Intent { act=android.intent.action.VIEW dat=content://org.telegram.messenger.web.provider/... typ=text/plain flg=0x1 xflg=0x4 }
+	at android.app.Instrumentation.checkStartActivityResult(Instrumentation.java:2490)
+	at android.app.Instrumentation.execStartActivity(Instrumentation.java:2053)
+	at android.app.Activity.startActivityForResult(Activity.java:6275)
+	at android.app.Activity.startActivityForResult(Activity.java:6232)
+	at org.telegram.messenger.f0.t2(r8-map-id-938b5f4289299deaec179f12dbd9d062ee93d00712d351b0e9d86bb44de00f49:187)
+	at dh.g4.onClick(r8-map-id-938b5f4289299deaec179f12dbd9d062ee93d00712d351b0e9d86bb44de00f49:1105)
+	at android.view.View.performClick(View.java:8386)
+	at android.view.View.performClickInternal(View.java:8345)
+	at android.view.View.-$$Nest$mperformClickInternal(View.java:0)
+	at android.view.View$PerformClick.run(View.java:33246)
+	at android.os.Handler.handleCallback(Handler.java:1101)
+	at android.os.Handler.dispatchMessageImpl(Handler.java:141)
+	at android.os.Handler.dispatchMessage(Handler.java:131)
+	at android.os.Looper.loopOnce(Looper.java:380)
+	at android.os.Looper.loop(Looper.java:504)
+	at android.app.ActivityThread.main(ActivityThread.java:10510)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:595)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1081)

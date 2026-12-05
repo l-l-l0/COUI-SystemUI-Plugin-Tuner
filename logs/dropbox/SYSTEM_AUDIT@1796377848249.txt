@@ -1,0 +1,16 @@
+isPrevious: true
+Build: realme/RMX6699/OP64E1L1:17/CP2A.260605.016/C.545fbdf-2d227cf-2d27968:user/release-keys
+Hardware: sun
+Revision: 0
+Bootloader: unknown
+Radio: Q_V1_P14,Q_V1_P14
+Kernel: Linux version 6.6.118-android15-8-gb1422e39c313-abogki552867473-4k (kleaf@build-host) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Fri Sep  4 10:53:44 UTC 2026
+
+[  300.145568][T28127] audit: rate limit exceeded
+[  301.267301][T30547] audit: rate limit exceeded
+[  429.872572][ T9749] audit: rate limit exceeded
+[  445.647187][T27949] audit: rate limit exceeded
+[  464.147230][T28126] audit: rate limit exceeded
+[  467010317][T30718] audit: rate limit exceeded
+[  600.939215][T27967] audit: rate limit exceeded
+[  602.186858][ T5325] audit: rate limit exceeded

@@ -1,0 +1,9 @@
+isPrevious: true
+Build: realme/RMX6699/OP64E1L1:17/CP2A.260605.016/C.545fbdf-2d227cf-2d27968:user/release-keys
+Hardware: sun
+Revision: 0
+Bootloader: unknown
+Radio: Q_V1_P14,Q_V1_P14
+Kernel: Linux version 6.6.118-android15-8-gb1422e39c313-abogki552867473-4k (kleaf@build-host) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Fri Sep  4 10:53:44 UTC 2026
+
+system_Server crash but can not get efficacious log! systemServerCurrentPid = 921,systemServerPreviousPid = 830

@@ -1,0 +1,7 @@
+id=nomount
+metamodule=true
+name=NoMount
+version=v2.1.1 (555)
+versionCode=555
+author=maxsteeel
+description=A metamodule that replaces OverlayFS/MagicMount with VFS path redirection.

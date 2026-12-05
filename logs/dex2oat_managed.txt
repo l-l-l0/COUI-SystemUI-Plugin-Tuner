@@ -1,0 +1,722 @@
+>>>>> Dumping cursor [pkg, apk_path, odex_path, odex_mtime]
+0 {
+   pkg=com.heytap.market
+   apk_path=/product/priv-app/KeKeMarket/KeKeMarket.apk
+   odex_path=/data/dalvik-cache/arm64/product@priv-app@KeKeMarket@KeKeMarket.apk@classes.dex
+   odex_mtime=1793482785867
+}
+1 {
+   pkg=com.coloros.assistantscreen
+   apk_path=/product/app/AssistantScreen/AssistantScreen.apk
+   odex_path=/data/dalvik-cache/arm64/product@app@AssistantScreen@AssistantScreen.apk@classes.dex
+   odex_mtime=1793482821235
+}
+2 {
+   pkg=com.google.android.webview
+   apk_path=/product/app/WebViewGoogle64CN/WebViewGoogle64CN.apk
+   odex_path=/data/dalvik-cache/arm/product@app@WebViewGoogle64CN@WebViewGoogle64CN.apk@classes.dex
+   odex_mtime=1793482838311
+}
+3 {
+   pkg=com.heytap.browser
+   apk_path=/data/app/~~uSBNStMdbdWkoOBTBhE0uQ==/com.heytap.browser-J1tSg-42_-7rugomzOaU8g==/Browser.apk
+   odex_path=/data/app/~~uSBNStMdbdWkoOBTBhE0uQ==/com.heytap.browser-J1tSg-42_-7rugomzOaU8g==/oat/arm64/Browser.odex
+   odex_mtime=1793482844067
+}
+4 {
+   pkg=com.android.launcher
+   apk_path=/data/app/~~FGyjjBLiv5OLxGtqFFVHiQ==/com.android.launcher-_fqui2HJuV60uHDIPG6AGA==/base.apk
+   odex_path=/data/app/~~FGyjjBLiv5OLxGtqFFVHiQ==/com.android.launcher-_fqui2HJuV60uHDIPG6AGA==/oat/arm64/base.odex
+   odex_mtime=1793517788102
+}
+5 {
+   pkg=com.tencent.mobileqq
+   apk_path=/data/app/~~dSbAJ79i25eOhn26crVaiQ==/com.tencent.mobileqq-1TueY-08gfaH6v_03rYmMA==/base.apk
+   odex_path=/data/app/~~dSbAJ79i25eOhn26crVaiQ==/com.tencent.mobileqq-1TueY-08gfaH6v_03rYmMA==/oat/arm64/base.odex
+   odex_mtime=1793523707471
+}
+6 {
+   pkg=com.android.providers.downloads
+   apk_path=/system_ext/priv-app/DownloadProvider/DownloadProvider.apk
+   odex_path=/data/dalvik-cache/arm64/system_ext@priv-app@DownloadProvider@DownloadProvider.apk@classes.dex
+   odex_mtime=1793523721947
+}
+7 {
+   pkg=com.nearme.instant.platform
+   apk_path=/product/app/Instant/Instant.apk
+   odex_path=/data/dalvik-cache/arm64/product@app@Instant@Instant.apk@classes.dex
+   odex_mtime=1793523879059
+}
+8 {
+   pkg=com.ss.android.ugc.aweme
+   apk_path=/data/app/~~lnfS-UQu4bktPjdl2C5KLA==/com.ss.android.ugc.aweme-qa9ZiG9oJbkbaxYmoi3ToQ==/base.apk
+   odex_path=/data/app/~~lnfS-UQu4bktPjdl2C5KLA==/com.ss.android.ugc.aweme-qa9ZiG9oJbkbaxYmoi3ToQ==/oat/arm64/base.odex
+   odex_mtime=1793524092739
+}
+9 {
+   pkg=tv.danmaku.bili
+   apk_path=/data/app/~~jXra_9nz3H4ap5MlucnTUg==/tv.danmaku.bili-ZYcmIn5D2Y-ecCJ38m8RBQ==/base.apk
+   odex_path=/data/app/~~jXra_9nz3H4ap5MlucnTUg==/tv.danmaku.bili-ZYcmIn5D2Y-ecCJ38m8RBQ==/oat/arm64/base.odex
+   odex_mtime=1793524523115
+}
+10 {
+   pkg=com.oplus.appdetail
+   apk_path=/product/priv-app/KeKeAppDetail/KeKeAppDetail.apk
+   odex_path=/data/dalvik-cache/arm64/product@priv-app@KeKeAppDetail@KeKeAppDetail.apk@classes.dex
+   odex_mtime=1793524528243
+}
+11 {
+   pkg=com.coloros.colordirectservice
+   apk_path=/data/app/~~GOpd_tpU39B_s7IQah8Bew==/com.coloros.colordirectservice-kB7XmpPpDG-YmKxhmyhRtw==/base.apk
+   odex_path=/data/app/~~GOpd_tpU39B_s7IQah8Bew==/com.coloros.colordirectservice-kB7XmpPpDG-YmKxhmyhRtw==/oat/arm64/base.odex
+   odex_mtime=1793524537399
+}
+12 {
+   pkg=com.tencent.mm
+   apk_path=/data/app/~~h2Lmq4xcfxfiRlKrgt6oVg==/com.tencent.mm-8qGIR-aRb84XS4E0meg47g==/base.apk
+   odex_path=/data/app/~~h2Lmq4xcfxfiRlKrgt6oVg==/com.tencent.mm-8qGIR-aRb84XS4E0meg47g==/oat/arm64/base.odex
+   odex_mtime=1793963288859
+}
+13 {
+   pkg=com.oplus.keyboard
+   apk_path=/data/app/~~6yM7jZ6iAwVy6goathsViw==/com.oplus.keyboard-LENOlkKX-78JCRHW5rxuQA==/base.apk
+   odex_path=/data/app/~~6yM7jZ6iAwVy6goathsViw==/com.oplus.keyboard-LENOlkKX-78JCRHW5rxuQA==/oat/arm64/base.odex
+   odex_mtime=1793990794869
+}
+14 {
+   pkg=com.android.systemui
+   apk_path=/system_ext/priv-app/SystemUI/SystemUI.apk
+   odex_path=/data/dalvik-cache/arm64/system_ext@priv-app@SystemUI@SystemUI.apk@classes.dex
+   odex_mtime=1793990817193
+}
+15 {
+   pkg=com.oplus.aimemory
+   apk_path=/product/app/AIMemory/AIMemory.apk
+   odex_path=/data/dalvik-cache/arm64/product@app@AIMemory@AIMemory.apk@classes.dex
+   odex_mtime=1793990901389
+}
+16 {
+   pkg=com.sohu.inputmethod.sogouoem
+   apk_path=/product/app/SogouInput_U_Product/SogouInput_U_Product.apk
+   odex_path=/data/dalvik-cache/arm64/product@app@SogouInput_U_Product@SogouInput_U_Product.apk@classes.dex
+   odex_mtime=1793990958469
+}
+17 {
+   pkg=com.heytap.speechassist
+   apk_path=/data/app/~~vzfwIFD6z36DDUvUMMjmEQ==/com.heytap.speechassist-y7cyHQFtmD-pXh694BuWBg==/base.apk
+   odex_path=/data/app/~~vzfwIFD6z36DDUvUMMjmEQ==/com.heytap.speechassist-y7cyHQFtmD-pXh694BuWBg==/oat/arm64/base.odex
+   odex_mtime=1794077015821
+}
+18 {
+   pkg=com.oplus.pantanal.ums
+   apk_path=/data/app/~~ZxowYNJllEN_WxzX0qgILA==/com.oplus.pantanal.ums-hh3Kp-xsPsfbsNzdnRw9BA==/base.apk
+   odex_path=/data/app/~~ZxowYNJllEN_WxzX0qgILA==/com.oplus.pantanal.ums-hh3Kp-xsPsfbsNzdnRw9BA==/oat/arm64/base.odex
+   odex_mtime=1794594724160
+}
+19 {
+   pkg=com.coloros.gallery3d
+   apk_path=/data/app/~~1LUU5i-bpKepVyy67nx28g==/com.coloros.gallery3d-rahlYkwxyvnyma4P7GoJhw==/base.apk
+   odex_path=/data/app/~~1LUU5i-bpKepVyy67nx28g==/com.coloros.gallery3d-rahlYkwxyvnyma4P7GoJhw==/oat/arm64/base.odex
+   odex_mtime=1794594740832
+}
+20 {
+   pkg=com.android.launcher
+   apk_path=/data/app/~~R6dscMpqMKSFlcdsnaTbrw==/com.android.launcher-z-NTXhr2L_BqhiKJ1SQ3eQ==/base.apk
+   odex_path=/data/app/~~R6dscMpqMKSFlcdsnaTbrw==/com.android.launcher-z-NTXhr2L_BqhiKJ1SQ3eQ==/oat/arm64/base.odex
+   odex_mtime=1794594744820
+}
+21 {
+   pkg=com.unlock.keyboardclip
+   apk_path=/data/app/~~AntUHZLqteUYJLG_bl-9XQ==/com.unlock.keyboardclip-PAH10AgCxM1R4HYvgvHoog==/base.apk
+   odex_path=/data/app/~~AntUHZLqteUYJLG_bl-9XQ==/com.unlock.keyboardclip-PAH10AgCxM1R4HYvgvHoog==/oat/arm64/base.odex
+   odex_mtime=1794647814699
+}
+22 {
+   pkg=org.telegram.messenger.web
+   apk_path=/data/app/~~AjPSZAvvtnziODHMC3k70A==/org.telegram.messenger.web-4OhdJeO2e9kxgKFns-f-4Q==/base.apk
+   odex_path=/data/app/~~AjPSZAvvtnziODHMC3k70A==/org.telegram.messenger.web-4OhdJeO2e9kxgKFns-f-4Q==/oat/arm64/base.odex
+   odex_mtime=1794647856228
+}
+23 {
+   pkg=io.github.proify.lyricon.meizuprovider
+   apk_path=/data/app/~~esGA04KSNw5uKmlJalkVMA==/io.github.proify.lyricon.meizuprovider-dqd1f0dzT9DlyIw3t302ug==/base.apk
+   odex_path=/data/app/~~esGA04KSNw5uKmlJalkVMA==/io.github.proify.lyricon.meizuprovider-dqd1f0dzT9DlyIw3t302ug==/oat/arm64/base.odex
+   odex_mtime=1794648337346
+}
+24 {
+   pkg=com.finshell.wallet
+   apk_path=/my_stock/del-app/FinShellWallet/FinShellWallet.apk
+   odex_path=/data/dalvik-cache/arm64/my_stock@del-app@FinShellWallet@FinShellWallet.apk@classes.dex
+   odex_mtime=1794648415502
+}
+25 {
+   pkg=io.github.proify.lyricon
+   apk_path=/data/app/~~EGOUbGUY7hqvQVCKETKOJQ==/io.github.proify.lyricon-FuMeTbIJTCA2lstBPSf7Kw==/base.apk
+   odex_path=/data/app/~~EGOUbGUY7hqvQVCKETKOJQ==/io.github.proify.lyricon-FuMeTbIJTCA2lstBPSf7Kw==/oat/arm64/base.odex
+   odex_mtime=1794648576118
+}
+26 {
+   pkg=com.ss.android.ugc.aweme
+   apk_path=/data/app/~~UUodFpYSw_0yLlgNF1XO-A==/com.ss.android.ugc.aweme-HfV2V820-Jz_SbvMy4KL-A==/base.apk
+   odex_path=/data/app/~~UUodFpYSw_0yLlgNF1XO-A==/com.ss.android.ugc.aweme-HfV2V820-Jz_SbvMy4KL-A==/oat/arm64/base.odex
+   odex_mtime=1794648780046
+}
+27 {
+   pkg=com.mfcloudcalculate.networkdisk
+   apk_path=/data/app/~~Faw1kaUGehHphM4Fi6Buyg==/com.mfcloudcalculate.networkdisk-LQpq9rVjTRCSP9H2gEf2Ag==/base.apk
+   odex_path=/data/app/~~Faw1kaUGehHphM4Fi6Buyg==/com.mfcloudcalculate.networkdisk-LQpq9rVjTRCSP9H2gEf2Ag==/oat/arm64/base.odex
+   odex_mtime=1794648793410
+}
+28 {
+   pkg=com.heytap.pictorial
+   apk_path=/product/app/Pictorial/Pictorial.apk
+   odex_path=/data/dalvik-cache/arm64/product@app@Pictorial@Pictorial.apk@classes.dex
+   odex_mtime=1794701674804
+}
+29 {
+   pkg=com.heytap.market
+   apk_path=/data/app/~~H0hP9q6pbZ4kQd3jCYfCLw==/com.heytap.market-K1gDX5_pdrraNkIEy912Dg==/base.apk
+   odex_path=/data/app/~~H0hP9q6pbZ4kQd3jCYfCLw==/com.heytap.market-K1gDX5_pdrraNkIEy912Dg==/oat/arm64/base.odex
+   odex_mtime=1794701679832
+}
+30 {
+   pkg=com.google.android.webview
+   apk_path=/data/app/~~whF2M3fv0EUuXLp5_gDtpQ==/com.google.android.webview-CxXc_lbkjEIpwVCANdXl9Q==/base.apk
+   odex_path=/data/app/~~whF2M3fv0EUuXLp5_gDtpQ==/com.google.android.webview-CxXc_lbkjEIpwVCANdXl9Q==/oat/arm/base.odex
+   odex_mtime=1794701692384
+}
+31 {
+   pkg=com.android.packageinstaller
+   apk_path=/system_ext/priv-app/OppoPackageInstaller/OppoPackageInstaller.apk
+   odex_path=/data/dalvik-cache/arm64/system_ext@priv-app@OppoPackageInstaller@OppoPackageInstaller.apk@classes.dex
+   odex_mtime=1794701713864
+}
+32 {
+   pkg=com.heytap.speechassist
+   apk_path=/product/priv-app/HeyTapSpeechAssist/HeyTapSpeechAssist.apk
+   odex_path=/data/dalvik-cache/arm64/product@priv-app@HeyTapSpeechAssist@HeyTapSpeechAssist.apk@classes.dex
+   odex_mtime=1794701716264
+}
+33 {
+   pkg=com.heytap.quicksearchbox
+   apk_path=/data/app/~~P2y27za2_Vda8ffCqvKqdg==/com.heytap.quicksearchbox-MF0zWI3jxUI2pAiAuU_Q8w==/base.apk
+   odex_path=/data/app/~~P2y27za2_Vda8ffCqvKqdg==/com.heytap.quicksearchbox-MF0zWI3jxUI2pAiAuU_Q8w==/oat/arm64/base.odex
+   odex_mtime=1794701717620
+}
+34 {
+   pkg=com.heytap.browser
+   apk_path=/data/app/~~tm_ESJMQYgWXhr3YIu0oug==/com.heytap.browser-BXxKEZFKo__4Vwwn4tzaDQ==/split_live_video_bundle.apk
+   odex_path=/data/app/~~tm_ESJMQYgWXhr3YIu0oug==/com.heytap.browser-BXxKEZFKo__4Vwwn4tzaDQ==/oat/arm64/split_live_video_bundle.odex
+   odex_mtime=1794714668904
+}
+35 {
+   pkg=com.google.android.gms
+   apk_path=/data/app/~~MMKAt1aBjfBHFJjI-5YJCQ==/com.google.android.gms-rIoHq-8ohRJ0ClK6-J13kQ==/split_CronetDynamite_installtime.apk
+   odex_path=/data/app/~~MMKAt1aBjfBHFJjI-5YJCQ==/com.google.android.gms-rIoHq-8ohRJ0ClK6-J13kQ==/oat/arm64/split_CronetDynamite_installtime.odex
+   odex_mtime=1795200564325
+}
+36 {
+   pkg=com.google.android.gms
+   apk_path=/data/app/~~MMKAt1aBjfBHFJjI-5YJCQ==/com.google.android.gms-rIoHq-8ohRJ0ClK6-J13kQ==/split_maps_core_dynamite_ondemand.apk
+   odex_path=/data/app/~~MMKAt1aBjfBHFJjI-5YJCQ==/com.google.android.gms-rIoHq-8ohRJ0ClK6-J13kQ==/oat/arm64/split_maps_core_dynamite_ondemand.odex
+   odex_mtime=1795200564969
+}
+37 {
+   pkg=com.oplus.securitypermission
+   apk_path=/system_ext/app/SecurityPermission/SecurityPermission.apk
+   odex_path=/data/dalvik-cache/arm64/system_ext@app@SecurityPermission@SecurityPermission.apk@classes.dex
+   odex_mtime=1795200565993
+}
+38 {
+   pkg=com.heytap.speechassist
+   apk_path=/data/app/~~z2BLm2bK_Qjp-DpdxfH13w==/com.heytap.speechassist-apOFTPwuYMF1qrHBGUK7Zg==/base.apk
+   odex_path=/data/app/~~z2BLm2bK_Qjp-DpdxfH13w==/com.heytap.speechassist-apOFTPwuYMF1qrHBGUK7Zg==/oat/arm64/base.odex
+   odex_mtime=1795200583061
+}
+39 {
+   pkg=com.android.incallui
+   apk_path=/product/priv-app/InCallUI/InCallUI.apk
+   odex_path=/data/dalvik-cache/arm64/product@priv-app@InCallUI@InCallUI.apk@classes.dex
+   odex_mtime=1795200614849
+}
+40 {
+   pkg=com.google.android.webview
+   apk_path=/data/app/~~7hkhwVcvdo_HDkwhZI3g3A==/com.google.android.webview-y4TKQUCj_3uqbmYyJdbSRw==/base.apk
+   odex_path=/data/app/~~7hkhwVcvdo_HDkwhZI3g3A==/com.google.android.webview-y4TKQUCj_3uqbmYyJdbSRw==/oat/arm/base.odex
+   odex_mtime=1795256937161
+}
+41 {
+   pkg=com.google.android.gms
+   apk_path=/data/app/~~MMKAt1aBjfBHFJjI-5YJCQ==/com.google.android.gms-rIoHq-8ohRJ0ClK6-J13kQ==/base.apk
+   odex_path=/data/app/~~MMKAt1aBjfBHFJjI-5YJCQ==/com.google.android.gms-rIoHq-8ohRJ0ClK6-J13kQ==/oat/arm/base.odex
+   odex_mtime=1795290909915
+}
+42 {
+   pkg=com.oplus.aod
+   apk_path=/product/app/Aod/Aod.apk
+   odex_path=/data/dalvik-cache/arm64/product@app@Aod@Aod.apk@classes.dex
+   odex_mtime=1795291056223
+}
+43 {
+   pkg=com.google.android.googlequicksearchbox
+   apk_path=/data/app/~~N0gqrmHANpMXMfloJue2BA==/com.google.android.googlequicksearchbox-qFYaX3CyIm2aTGwLvaa1fg==/base.apk
+   odex_path=/data/app/~~N0gqrmHANpMXMfloJue2BA==/com.google.android.googlequicksearchbox-qFYaX3CyIm2aTGwLvaa1fg==/oat/arm64/base.odex
+   odex_mtime=1795329849013
+}
+44 {
+   pkg=com.coolapk.market
+   apk_path=/data/app/~~4QOg_qAy5radRb4QWQNVDg==/com.coolapk.market-dtH8msGuB5H4b6aGSpPa_w==/base.apk
+   odex_path=/data/app/~~4QOg_qAy5radRb4QWQNVDg==/com.coolapk.market-dtH8msGuB5H4b6aGSpPa_w==/oat/arm64/base.odex
+   odex_mtime=1795329861669
+}
+45 {
+   pkg=com.larus.nova
+   apk_path=/data/app/~~xZOUwJoWMWyEcawznSxFDQ==/com.larus.nova-fOTrtbrW5cSWDDGPsNuMFg==/base.apk
+   odex_path=/data/app/~~xZOUwJoWMWyEcawznSxFDQ==/com.larus.nova-fOTrtbrW5cSWDDGPsNuMFg==/oat/arm64/base.odex
+   odex_mtime=1795329979740
+}
+46 {
+   pkg=com.ss.android.ugc.aweme
+   apk_path=/data/app/~~2Iad3s4xU0zuDLxRmPvP-Q==/com.ss.android.ugc.aweme-RxGZWByZ0i1j3juOdsyLBQ==/base.apk
+   odex_path=/data/app/~~2Iad3s4xU0zuDLxRmPvP-Q==/com.ss.android.ugc.aweme-RxGZWByZ0i1j3juOdsyLBQ==/oat/arm64/base.odex
+   odex_mtime=1795330091380
+}
+47 {
+   pkg=com.oplus.notificationmanager
+   apk_path=/system_ext/app/NotificationCenter/NotificationCenter.apk
+   odex_path=/data/dalvik-cache/arm64/system_ext@app@NotificationCenter@NotificationCenter.apk@classes.dex
+   odex_mtime=1795802459345
+}
+48 {
+   pkg=com.heytap.mcs
+   apk_path=/product/app/MCS/MCS.apk
+   odex_path=/data/dalvik-cache/arm64/product@app@MCS@MCS.apk@classes.dex
+   odex_mtime=1795802517197
+}
+49 {
+   pkg=com.google.android.googlequicksearchbox
+   apk_path=/data/app/~~xo8UPSd37E7eTxYJA4GFpw==/com.google.android.googlequicksearchbox-DhBgsi_vi8tO3bf0AujhyQ==/base.apk
+   odex_path=/data/app/~~xo8UPSd37E7eTxYJA4GFpw==/com.google.android.googlequicksearchbox-DhBgsi_vi8tO3bf0AujhyQ==/oat/arm64/base.odex
+   odex_mtime=1795840906924
+}
+50 {
+   pkg=com.google.android.gms
+   apk_path=/data/app/~~Jt_KQtIZchMr6m6MvECxsQ==/com.google.android.gms-b20klhRc2rAsOdSM1kG8Jg==/split_CronetDynamite_installtime.apk
+   odex_path=/data/app/~~Jt_KQtIZchMr6m6MvECxsQ==/com.google.android.gms-b20klhRc2rAsOdSM1kG8Jg==/oat/arm64/split_CronetDynamite_installtime.odex
+   odex_mtime=1795891220868
+}
+51 {
+   pkg=com.coloros.assistantscreen
+   apk_path=/data/app/~~DtFgY4q8RICAfe8qrqGqZg==/com.coloros.assistantscreen-WuW3ZqXeygzUF7rFkW0S5Q==/base.apk
+   odex_path=/data/app/~~DtFgY4q8RICAfe8qrqGqZg==/com.coloros.assistantscreen-WuW3ZqXeygzUF7rFkW0S5Q==/oat/arm64/base.odex
+   odex_mtime=1795891228216
+}
+52 {
+   pkg=com.heytap.browser
+   apk_path=/data/app/~~tm_ESJMQYgWXhr3YIu0oug==/com.heytap.browser-BXxKEZFKo__4Vwwn4tzaDQ==/Browser.apk
+   odex_path=/data/app/~~tm_ESJMQYgWXhr3YIu0oug==/com.heytap.browser-BXxKEZFKo__4Vwwn4tzaDQ==/oat/arm64/Browser.odex
+   odex_mtime=1795934824570
+}
+53 {
+   pkg=com.google.android.gms
+   apk_path=/data/app/~~Jt_KQtIZchMr6m6MvECxsQ==/com.google.android.gms-b20klhRc2rAsOdSM1kG8Jg==/base.apk
+   odex_path=/data/app/~~Jt_KQtIZchMr6m6MvECxsQ==/com.google.android.gms-b20klhRc2rAsOdSM1kG8Jg==/oat/arm64/base.odex
+   odex_mtime=1796065096774
+}
+54 {
+   pkg=com.oplus.games
+   apk_path=/product/priv-app/OplusGames/OplusGames.apk
+   odex_path=/data/dalvik-cache/arm64/product@priv-app@OplusGames@OplusGames.apk@classes.dex
+   odex_mtime=1796065147214
+}
+55 {
+   pkg=com.oplus.wallpapers
+   apk_path=/product/priv-app/Wallpapers/Wallpapers.apk
+   odex_path=/data/dalvik-cache/arm64/product@priv-app@Wallpapers@Wallpapers.apk@classes.dex
+   odex_mtime=1796065151050
+}
+56 {
+   pkg=com.oplus.pantanal.ums
+   apk_path=/data/app/~~JaAl0yBJLV0rGjFTYje_CA==/com.oplus.pantanal.ums-SUchv7dyulrmwjgVDdNP5g==/base.apk
+   odex_path=/data/app/~~JaAl0yBJLV0rGjFTYje_CA==/com.oplus.pantanal.ums-SUchv7dyulrmwjgVDdNP5g==/oat/arm64/base.odex
+   odex_mtime=1796127438606
+}
+57 {
+   pkg=com.oplus.aimemory
+   apk_path=/data/app/~~BgDzOZx208_M8BBQAxKpHg==/com.oplus.aimemory-2pZT2OcTmJVUGtI2U48wLQ==/base.apk
+   odex_path=/data/app/~~BgDzOZx208_M8BBQAxKpHg==/com.oplus.aimemory-2pZT2OcTmJVUGtI2U48wLQ==/oat/arm64/base.odex
+   odex_mtime=1796237235736
+}
+58 {
+   pkg=com.oplus.screenshot
+   apk_path=/product/priv-app/Screenshot/Screenshot.apk
+   odex_path=/data/dalvik-cache/arm64/product@priv-app@Screenshot@Screenshot.apk@classes.dex
+   odex_mtime=1796238106008
+}
+59 {
+   pkg=com.android.permissioncontroller
+   apk_path=/apex/com.android.permission/priv-app/PermissionController@CP2A.260605.016/PermissionController.apk
+   odex_path=/data/dalvik-cache/arm64/apex@com.android.permission@priv-app@PermissionController@CP2A.260605.016@PermissionController.apk@classes.dex
+   odex_mtime=1796278165241
+}
+60 {
+   pkg=com.android.photopicker
+   apk_path=/apex/com.android.mediaprovider/priv-app/Photopicker@CP2A.260605.016/Photopicker.apk
+   odex_path=/data/dalvik-cache/arm64/apex@com.android.mediaprovider@priv-app@Photopicker@CP2A.260605.016@Photopicker.apk@classes.dex
+   odex_mtime=1796278165717
+}
+61 {
+   pkg=com.heytap.themestore
+   apk_path=/my_stock/del-app/KeKeThemeSpace/KeKeThemeSpace.apk
+   odex_path=/data/dalvik-cache/arm64/my_stock@del-app@KeKeThemeSpace@KeKeThemeSpace.apk@classes.dex
+   odex_mtime=1796278168789
+}
+62 {
+   pkg=com.android.server.telecom
+   apk_path=/system_ext/priv-app/Telecom/Telecom.apk
+   odex_path=/data/dalvik-cache/arm64/system_ext@priv-app@Telecom@Telecom.apk@classes.dex
+   odex_mtime=1796278170449
+}
+63 {
+   pkg=com.coloros.colordirectservice
+   apk_path=/product/app/ColorDirectService/ColorDirectService.apk
+   odex_path=/data/dalvik-cache/arm64/product@app@ColorDirectService@ColorDirectService.apk@classes.dex
+   odex_mtime=1796278171793
+}
+64 {
+   pkg=com.coloros.translate
+   apk_path=/my_stock/del-app/OppoTranslation/OppoTranslation.apk
+   odex_path=/data/dalvik-cache/arm64/my_stock@del-app@OppoTranslation@OppoTranslation.apk@classes.dex
+   odex_mtime=1796278172097
+}
+65 {
+   pkg=com.heytap.browser
+   apk_path=/data/app/~~h646I0GbJCjT_WT4djRG7g==/com.heytap.browser-0xuDBwIrkuIMkDv_XD8dvQ==/Browser.apk
+   odex_path=/data/app/~~h646I0GbJCjT_WT4djRG7g==/com.heytap.browser-0xuDBwIrkuIMkDv_XD8dvQ==/oat/arm64/Browser.odex
+   odex_mtime=1796303741851
+}
+66 {
+   pkg=com.heytap.browser
+   apk_path=/data/app/~~h646I0GbJCjT_WT4djRG7g==/com.heytap.browser-0xuDBwIrkuIMkDv_XD8dvQ==/split_live_video_bundle.apk
+   odex_path=/data/app/~~h646I0GbJCjT_WT4djRG7g==/com.heytap.browser-0xuDBwIrkuIMkDv_XD8dvQ==/oat/arm64/split_live_video_bundle.odex
+   odex_mtime=1796303742047
+}
+67 {
+   pkg=com.coloros.phonemanager
+   apk_path=/product/priv-app/PhoneManager/PhoneManager.apk
+   odex_path=/data/dalvik-cache/arm64/product@priv-app@PhoneManager@PhoneManager.apk@classes.dex
+   odex_mtime=1796309242115
+}
+68 {
+   pkg=com.google.android.gms
+   apk_path=/data/app/~~-msjAvOOdpTd9kT5et_Ffg==/com.google.android.gms-xPkL6kY1bzYuYSfh0DThHw==/split_CronetDynamite_installtime.apk
+   odex_path=/data/app/~~-msjAvOOdpTd9kT5et_Ffg==/com.google.android.gms-xPkL6kY1bzYuYSfh0DThHw==/oat/arm64/split_CronetDynamite_installtime.odex
+   odex_mtime=1796309261939
+}
+69 {
+   pkg=com.heytap.market
+   apk_path=/data/app/~~30W7oHyEYl9Jo4YzWn0AIw==/com.heytap.market-JLL2zKhIQK4fysrrC0I9UQ==/base.apk
+   odex_path=/data/app/~~30W7oHyEYl9Jo4YzWn0AIw==/com.heytap.market-JLL2zKhIQK4fysrrC0I9UQ==/oat/arm64/base.odex
+   odex_mtime=1796309265419
+}
+70 {
+   pkg=com.google.android.webview
+   apk_path=/data/app/~~UY_M86eAzaMg2xjlkDtdNg==/com.google.android.webview-J6TTB3LKDbyTD4VbUD-R8A==/base.apk
+   odex_path=/data/app/~~UY_M86eAzaMg2xjlkDtdNg==/com.google.android.webview-J6TTB3LKDbyTD4VbUD-R8A==/oat/arm/base.odex
+   odex_mtime=1796309266395
+}
+71 {
+   pkg=com.coloros.gallery3d
+   apk_path=/product/priv-app/OppoGallery2/OppoGallery2.apk
+   odex_path=/data/dalvik-cache/arm64/product@priv-app@OppoGallery2@OppoGallery2.apk@classes.dex
+   odex_mtime=1796309277047
+}
+72 {
+   pkg=com.android.settings
+   apk_path=/system_ext/priv-app/Settings/Settings.apk
+   odex_path=/data/dalvik-cache/arm64/system_ext@priv-app@Settings@Settings.apk@classes.dex
+   odex_mtime=1796309279331
+}
+73 {
+   pkg=com.finshell.wallet
+   apk_path=/data/app/~~I2Gy0y6kNwvCtiXGCvcVNA==/com.finshell.wallet--0y2uEAyCuy4oPzhSoRXMg==/base.apk
+   odex_path=/data/app/~~I2Gy0y6kNwvCtiXGCvcVNA==/com.finshell.wallet--0y2uEAyCuy4oPzhSoRXMg==/oat/arm64/base.odex
+   odex_mtime=1796309284011
+}
+74 {
+   pkg=com.oplus.wirelesssettings
+   apk_path=/system_ext/priv-app/WirelessSettings/WirelessSettings.apk
+   odex_path=/data/dalvik-cache/arm64/system_ext@priv-app@WirelessSettings@WirelessSettings.apk@classes.dex
+   odex_mtime=1796309285975
+}
+75 {
+   pkg=com.nearme.instant.platform
+   apk_path=/data/app/~~gco8Tunc8CcuOyBqablCIQ==/com.nearme.instant.platform-VXID7jpxqiyDl_9LiOJuTQ==/base.apk
+   odex_path=/data/app/~~gco8Tunc8CcuOyBqablCIQ==/com.nearme.instant.platform-VXID7jpxqiyDl_9LiOJuTQ==/oat/arm64/base.odex
+   odex_mtime=1796309294619
+}
+76 {
+   pkg=com.heytap.mydevices
+   apk_path=/product/priv-app/MyDevices/MyDevices.apk
+   odex_path=/data/dalvik-cache/arm64/product@priv-app@MyDevices@MyDevices.apk@classes.dex
+   odex_mtime=1796309302087
+}
+77 {
+   pkg=com.heytap.quicksearchbox
+   apk_path=/data/app/~~LPOIX9yvQy_0P9Ja11S4ZQ==/com.heytap.quicksearchbox-D9M91ydGqTZ7QZOcQNUO5Q==/base.apk
+   odex_path=/data/app/~~LPOIX9yvQy_0P9Ja11S4ZQ==/com.heytap.quicksearchbox-D9M91ydGqTZ7QZOcQNUO5Q==/oat/arm64/base.odex
+   odex_mtime=1796309305327
+}
+78 {
+   pkg=com.coloros.weather2
+   apk_path=/my_stock/del-app/OppoWeather2/OppoWeather2.apk
+   odex_path=/data/dalvik-cache/arm64/my_stock@del-app@OppoWeather2@OppoWeather2.apk@classes.dex
+   odex_mtime=1796309319839
+}
+79 {
+   pkg=com.oplus.uxdesign
+   apk_path=/system_ext/app/UXDesign/UXDesign.apk
+   odex_path=/data/dalvik-cache/arm64/system_ext@app@UXDesign@UXDesign.apk@classes.dex
+   odex_mtime=1796309328735
+}
+80 {
+   pkg=com.larus.nova
+   apk_path=/data/app/~~VJ1th1q7E4Jsgn4od5GFig==/com.larus.nova-4Xy3Phpc1eiHCLsZr1gVVg==/base.apk
+   odex_path=/data/app/~~VJ1th1q7E4Jsgn4od5GFig==/com.larus.nova-4Xy3Phpc1eiHCLsZr1gVVg==/oat/arm64/base.odex
+   odex_mtime=1796309345907
+}
+81 {
+   pkg=com.oplus.stdsp
+   apk_path=/product/app/StdSP/StdSP.apk
+   odex_path=/data/dalvik-cache/arm64/product@app@StdSP@StdSP.apk@classes.dex
+   odex_mtime=1796309420619
+}
+82 {
+   pkg=com.netease.cloudmusic
+   apk_path=/data/app/~~pfWaJuGjqHJWPzirwh0pRQ==/com.netease.cloudmusic-iwh3s3qXKLlKK3fYBnG_sg==/base.apk
+   odex_path=/data/app/~~pfWaJuGjqHJWPzirwh0pRQ==/com.netease.cloudmusic-iwh3s3qXKLlKK3fYBnG_sg==/oat/arm64/base.odex
+   odex_mtime=1796309449683
+}
+83 {
+   pkg=com.oplus.appdetail
+   apk_path=/data/app/~~vctDOeE3Ircs3ESteeK1gQ==/com.oplus.appdetail-b5Djf91m8fFQ7qGYxCHK8A==/base.apk
+   odex_path=/data/app/~~vctDOeE3Ircs3ESteeK1gQ==/com.oplus.appdetail-b5Djf91m8fFQ7qGYxCHK8A==/oat/arm64/base.odex
+   odex_mtime=1796310025899
+}
+84 {
+   pkg=com.oplus.metis
+   apk_path=/product/priv-app/Metis/Metis.apk
+   odex_path=/data/dalvik-cache/arm64/product@priv-app@Metis@Metis.apk@classes.dex
+   odex_mtime=1796321374094
+}
+85 {
+   pkg=com.ss.android.ugc.aweme
+   apk_path=/data/app/~~XZCJjuy2377LYazWEemqEA==/com.ss.android.ugc.aweme-uxnT_WKQww8_hi1V_NG_rQ==/base.apk
+   odex_path=/data/app/~~XZCJjuy2377LYazWEemqEA==/com.ss.android.ugc.aweme-uxnT_WKQww8_hi1V_NG_rQ==/oat/arm64/base.odex
+   odex_mtime=1796321945858
+}
+86 {
+   pkg=com.android.launcher
+   apk_path=/system_ext/priv-app/OplusLauncher/OplusLauncher.apk
+   odex_path=/data/dalvik-cache/arm64/system_ext@priv-app@OplusLauncher@OplusLauncher.apk@classes.dex
+   odex_mtime=1796321954286
+}
+87 {
+   pkg=tv.danmaku.bili
+   apk_path=/data/app/~~uoYL9hzChzNnDQFPHK1-dg==/tv.danmaku.bili-JhNBVkPI6lkb3kt-ydmBGw==/base.apk
+   odex_path=/data/app/~~uoYL9hzChzNnDQFPHK1-dg==/tv.danmaku.bili-JhNBVkPI6lkb3kt-ydmBGw==/oat/arm64/base.odex
+   odex_mtime=1796321964126
+}
+88 {
+   pkg=com.oplus.keyboard
+   apk_path=/data/app/~~gcuwLju7NCCKCZuS8GFQnw==/com.oplus.keyboard-mmXesFgi92uhDGpudSrqVA==/base.apk
+   odex_path=/data/app/~~gcuwLju7NCCKCZuS8GFQnw==/com.oplus.keyboard-mmXesFgi92uhDGpudSrqVA==/oat/arm64/base.odex
+   odex_mtime=1796321971522
+}
+89 {
+   pkg=com.heytap.colorfulengine
+   apk_path=/product/priv-app/ColorfulEngine/ColorfulEngine.apk
+   odex_path=/data/dalvik-cache/arm64/product@priv-app@ColorfulEngine@ColorfulEngine.apk@classes.dex
+   odex_mtime=1796321974518
+}
+90 {
+   pkg=com.coolapk.market
+   apk_path=/data/app/~~j95U5XZMO2BP9SKGAzYYRw==/com.coolapk.market-Dz_PhDm1yMEiB9zsSmDiVQ==/base.apk
+   odex_path=/data/app/~~j95U5XZMO2BP9SKGAzYYRw==/com.coolapk.market-Dz_PhDm1yMEiB9zsSmDiVQ==/oat/arm64/base.odex
+   odex_mtime=1796321986782
+}
+91 {
+   pkg=org.telegram.messenger.web
+   apk_path=/data/app/~~0UPu7xWSXhtKCgy7kaMRxw==/org.telegram.messenger.web-tUkYN973NwyvJOvqQViIeA==/base.apk
+   odex_path=/data/app/~~0UPu7xWSXhtKCgy7kaMRxw==/org.telegram.messenger.web-tUkYN973NwyvJOvqQViIeA==/oat/arm64/base.odex
+   odex_mtime=1796322000386
+}
+92 {
+   pkg=com.omarea.vtools
+   apk_path=/data/app/~~ErgEuarXFvNywbP0VD-PDQ==/com.omarea.vtools-mhvlGacL9vSdTveVSF4Q8A==/base.apk
+   odex_path=/data/app/~~ErgEuarXFvNywbP0VD-PDQ==/com.omarea.vtools-mhvlGacL9vSdTveVSF4Q8A==/oat/arm64/base.odex
+   odex_mtime=1796322014142
+}
+93 {
+   pkg=com.mfcloudcalculate.networkdisk
+   apk_path=/data/app/~~JnmYgoiS6xz3KAA7z-P7xQ==/com.mfcloudcalculate.networkdisk-lFnvUSC7qyESzmrDVZNa5g==/base.apk
+   odex_path=/data/app/~~JnmYgoiS6xz3KAA7z-P7xQ==/com.mfcloudcalculate.networkdisk-lFnvUSC7qyESzmrDVZNa5g==/oat/arm64/base.odex
+   odex_mtime=1796322016942
+}
+94 {
+   pkg=cn.myflv.noactive
+   apk_path=/data/app/~~h1vCle7jjlmMK_k6-ROtDQ==/cn.myflv.noactive-R4gMhxT8VP0lURIRvdwhuA==/base.apk
+   odex_path=/data/app/~~h1vCle7jjlmMK_k6-ROtDQ==/cn.myflv.noactive-R4gMhxT8VP0lURIRvdwhuA==/oat/arm64/base.odex
+   odex_mtime=1796322034622
+}
+95 {
+   pkg=github.tornaco.android.thanos
+   apk_path=/data/app/~~SvxKL6v5iggHN1DRi3IInA==/github.tornaco.android.thanos-1kSvysFE9qBxAWIhSaCuug==/base.apk
+   odex_path=/data/app/~~SvxKL6v5iggHN1DRi3IInA==/github.tornaco.android.thanos-1kSvysFE9qBxAWIhSaCuug==/oat/arm64/base.odex
+   odex_mtime=1796322036854
+}
+96 {
+   pkg=com.android.providers.telephony
+   apk_path=/system_ext/priv-app/TelephonyProvider/TelephonyProvider.apk
+   odex_path=/data/dalvik-cache/arm64/system_ext@priv-app@TelephonyProvider@TelephonyProvider.apk@classes.dex
+   odex_mtime=1796322057346
+}
+97 {
+   pkg=com.android.ons
+   apk_path=/system/priv-app/ONS/ONS.apk
+   odex_path=/data/dalvik-cache/arm64/system@priv-app@ONS@ONS.apk@classes.dex
+   odex_mtime=1796322068018
+}
+98 {
+   pkg=com.android.stk
+   apk_path=/system_ext/app/Stk/Stk.apk
+   odex_path=/data/dalvik-cache/arm64/system_ext@app@Stk@Stk.apk@classes.dex
+   odex_mtime=1796322068778
+}
+99 {
+   pkg=com.oplus.pantanal.ums
+   apk_path=/product/priv-app/UMS/UMS.apk
+   odex_path=/data/dalvik-cache/arm64/product@priv-app@UMS@UMS.apk@classes.dex
+   odex_mtime=1796322077386
+}
+100 {
+   pkg=com.heytap.pictorial
+   apk_path=/data/app/~~yil843sNAsYyUWkLRazIog==/com.heytap.pictorial-pBWEml6jz4bwlwumrdeNyw==/base.apk
+   odex_path=/data/app/~~yil843sNAsYyUWkLRazIog==/com.heytap.pictorial-pBWEml6jz4bwlwumrdeNyw==/oat/arm64/base.odex
+   odex_mtime=1796322080022
+}
+101 {
+   pkg=com.google.android.gms
+   apk_path=/data/app/~~-msjAvOOdpTd9kT5et_Ffg==/com.google.android.gms-xPkL6kY1bzYuYSfh0DThHw==/base.apk
+   odex_path=/data/app/~~-msjAvOOdpTd9kT5et_Ffg==/com.google.android.gms-xPkL6kY1bzYuYSfh0DThHw==/oat/arm64/base.odex
+   odex_mtime=1796322087258
+}
+102 {
+   pkg=com.google.android.googlequicksearchbox
+   apk_path=/data/app/~~7k_Zg4co2l0rUNILepU_rA==/com.google.android.googlequicksearchbox-0ghIK6JxMUcWA7Q6Zoy9DQ==/base.apk
+   odex_path=/data/app/~~7k_Zg4co2l0rUNILepU_rA==/com.google.android.googlequicksearchbox-0ghIK6JxMUcWA7Q6Zoy9DQ==/oat/arm64/base.odex
+   odex_mtime=1796322094478
+}
+103 {
+   pkg=com.coloros.assistantscreen
+   apk_path=/data/app/~~pX1kvrEnupGzwr1Xm71RKw==/com.coloros.assistantscreen-u_y-_p3af0KUwGHLYFUAPQ==/base.apk
+   odex_path=/data/app/~~pX1kvrEnupGzwr1Xm71RKw==/com.coloros.assistantscreen-u_y-_p3af0KUwGHLYFUAPQ==/oat/arm64/base.odex
+   odex_mtime=1796322099926
+}
+104 {
+   pkg=com.coloros.smartsidebar
+   apk_path=/product/app/SmartSideBar/SmartSideBar.apk
+   odex_path=/data/dalvik-cache/arm64/product@app@SmartSideBar@SmartSideBar.apk@classes.dex
+   odex_mtime=1796322105446
+}
+105 {
+   pkg=com.heytap.mcs
+   apk_path=/data/app/~~4iN0JMSJHqTAQULwSl960A==/com.heytap.mcs-_smJFO0kHQCJADUJLFthEQ==/base.apk
+   odex_path=/data/app/~~4iN0JMSJHqTAQULwSl960A==/com.heytap.mcs-_smJFO0kHQCJADUJLFthEQ==/oat/arm64/base.odex
+   odex_mtime=1796322106858
+}
+106 {
+   pkg=com.oplus.games
+   apk_path=/data/app/~~xQZ9Nxyshkj9Mnh8AEqvdA==/com.oplus.games-4uOnkFLghC2KbKSCELGi2A==/base.apk
+   odex_path=/data/app/~~xQZ9Nxyshkj9Mnh8AEqvdA==/com.oplus.games-4uOnkFLghC2KbKSCELGi2A==/oat/arm64/base.odex
+   odex_mtime=1796322110102
+}
+107 {
+   pkg=com.android.phone
+   apk_path=/system_ext/priv-app/TeleService/TeleService.apk
+   odex_path=/data/dalvik-cache/arm64/system_ext@priv-app@TeleService@TeleService.apk@classes.dex
+   odex_mtime=1796322111598
+}
+108 {
+   pkg=com.oplus.athena
+   apk_path=/system_ext/app/Athena/Athena.apk
+   odex_path=/data/dalvik-cache/arm64/system_ext@app@Athena@Athena.apk@classes.dex
+   odex_mtime=1796322115042
+}
+109 {
+   pkg=com.oplus.battery
+   apk_path=/system_ext/app/Battery/Battery.apk
+   odex_path=/data/dalvik-cache/arm64/system_ext@app@Battery@Battery.apk@classes.dex
+   odex_mtime=1796322117566
+}
+110 {
+   pkg=com.oplus.camera
+   apk_path=/product/app/OplusCamera/OplusCamera.apk
+   odex_path=/data/dalvik-cache/arm64/product@app@OplusCamera@OplusCamera.apk@classes.dex
+   odex_mtime=1796322119794
+}
+111 {
+   pkg=com.netease.cloudmusic
+   apk_path=/data/app/~~rA05GiKxhObYN2uHnyfYLA==/com.netease.cloudmusic-n4I9vrgGJqhQJO7wo3kmVQ==/base.apk
+   odex_path=/data/app/~~rA05GiKxhObYN2uHnyfYLA==/com.netease.cloudmusic-n4I9vrgGJqhQJO7wo3kmVQ==/oat/arm64/base.odex
+   odex_mtime=1796322153622
+}
+112 {
+   pkg=com.heytap.browser
+   apk_path=/data/app/~~WxdlkMgu4bb_KBA35MKf8A==/com.heytap.browser-BsJV_Y4kLdXsgLxWaJpKHw==/base.apk
+   odex_path=/data/app/~~WxdlkMgu4bb_KBA35MKf8A==/com.heytap.browser-BsJV_Y4kLdXsgLxWaJpKHw==/oat/arm64/base.odex
+   odex_mtime=1796322268350
+}
+113 {
+   pkg=com.sohu.inputmethod.sogouoem
+   apk_path=/data/app/~~RcmRuvnXtTQgJyTCj0S2Aw==/com.sohu.inputmethod.sogouoem-HV1luhg9bq7iv9UFGRA3kA==/base.apk
+   odex_path=/data/app/~~RcmRuvnXtTQgJyTCj0S2Aw==/com.sohu.inputmethod.sogouoem-HV1luhg9bq7iv9UFGRA3kA==/oat/arm64/base.odex
+   odex_mtime=1796325293770
+}
+114 {
+   pkg=tv.danmaku.bili
+   apk_path=/data/app/~~5GOMF13HX76gF-duB9UPlw==/tv.danmaku.bili-d-ZjKmMEOKuOMw4M5Jwg-A==/base.apk
+   odex_path=/data/app/~~5GOMF13HX76gF-duB9UPlw==/tv.danmaku.bili-d-ZjKmMEOKuOMw4M5Jwg-A==/oat/arm64/base.odex
+   odex_mtime=1796325464138
+}
+115 {
+   pkg=com.heytap.market
+   apk_path=/data/app/~~9-4PwvPCVGKz5HpiQu5ZcA==/com.heytap.market-2wbMRbMBV_ZX-5p6RIwdEg==/base.apk
+   odex_path=/data/app/~~9-4PwvPCVGKz5HpiQu5ZcA==/com.heytap.market-2wbMRbMBV_ZX-5p6RIwdEg==/oat/arm64/base.odex
+   odex_mtime=1796327116438
+}
+116 {
+   pkg=com.heytap.pictorial
+   apk_path=/data/app/~~9CcRZqdXwT0mLgo2xV79nA==/com.heytap.pictorial-cuhrVGeB1ay8ddCPa7zVMg==/base.apk
+   odex_path=/data/app/~~9CcRZqdXwT0mLgo2xV79nA==/com.heytap.pictorial-cuhrVGeB1ay8ddCPa7zVMg==/oat/arm64/base.odex
+   odex_mtime=1796327158978
+}
+117 {
+   pkg=com.larus.nova
+   apk_path=/data/app/~~T9c2MTjV643VpGXt422ciQ==/com.larus.nova-myaQiaAGBMaCgf4qlAdWvQ==/base.apk
+   odex_path=/data/app/~~T9c2MTjV643VpGXt422ciQ==/com.larus.nova-myaQiaAGBMaCgf4qlAdWvQ==/oat/arm64/base.odex
+   odex_mtime=1796327678274
+}
+118 {
+   pkg=com.sohu.inputmethod.sogouoem
+   apk_path=/data/app/~~L_TQpttlwEBps6GM9ohsug==/com.sohu.inputmethod.sogouoem-Fa3k5MJS6JEceW-Zq6FdJg==/base.apk
+   odex_path=/data/app/~~L_TQpttlwEBps6GM9ohsug==/com.sohu.inputmethod.sogouoem-Fa3k5MJS6JEceW-Zq6FdJg==/oat/arm64/base.odex
+   odex_mtime=1796345080858
+}
+119 {
+   pkg=com.coloros.gallery3d
+   apk_path=/data/app/~~Ki1XWWHzfdzawu5mX9YW4g==/com.coloros.gallery3d-ccQn3a3cJVw2qSC9Ft1mXw==/base.apk
+   odex_path=/data/app/~~Ki1XWWHzfdzawu5mX9YW4g==/com.coloros.gallery3d-ccQn3a3cJVw2qSC9Ft1mXw==/oat/arm64/base.odex
+   odex_mtime=1796367561102
+}
+<<<<<

@@ -1,0 +1,230 @@
+>>>>> Dumping cursor [referer, referee]
+0 {
+   referer=com.ss.android.ugc.aweme
+   referee=com.google.android.webview
+}
+1 {
+   referer=tv.danmaku.bili
+   referee=com.google.android.webview
+}
+2 {
+   referer=tv.danmaku.bili
+   referee=com.globaldrag.dragplugin
+}
+3 {
+   referer=com.oplus.metis
+   referee=com.coloros.mapcom.frame
+}
+4 {
+   referer=system
+   referee=com.android.providers.settings
+}
+5 {
+   referer=system
+   referee=com.android.server.telecom
+}
+6 {
+   referer=system
+   referee=com.android.location.fused
+}
+7 {
+   referer=com.android.phone
+   referee=com.android.stk
+}
+8 {
+   referer=com.android.mms.service
+   referee=com.android.stk
+}
+9 {
+   referer=com.oplus.beidouservice
+   referee=com.android.stk
+}
+10 {
+   referer=com.android.ons
+   referee=com.android.stk
+}
+11 {
+   referer=com.android.providers.telephony
+   referee=com.android.stk
+}
+12 {
+   referer=com.qualcomm.atfwd
+   referee=com.android.stk
+}
+13 {
+   referer=com.android.launcher
+   referee=com.oplus.keyguard.personality.clocks
+}
+14 {
+   referer=com.android.phone
+   referee=com.android.providers.telephony
+}
+15 {
+   referer=com.android.mms.service
+   referee=com.android.providers.telephony
+}
+16 {
+   referer=com.oplus.beidouservice
+   referee=com.android.providers.telephony
+}
+17 {
+   referer=com.android.ons
+   referee=com.android.providers.telephony
+}
+18 {
+   referer=com.android.stk
+   referee=com.android.providers.telephony
+}
+19 {
+   referer=com.qualcomm.atfwd
+   referee=com.android.providers.telephony
+}
+20 {
+   referer=com.android.systemui
+   referee=com.oplus.keyguard.clock.base
+}
+21 {
+   referer=com.android.systemui
+   referee=com.oplus.keyguard.personality.clocks
+}
+22 {
+   referer=com.android.phone
+   referee=com.android.ons
+}
+23 {
+   referer=com.android.mms.service
+   referee=com.android.ons
+}
+24 {
+   referer=com.oplus.beidouservice
+   referee=com.android.ons
+}
+25 {
+   referer=com.android.stk
+   referee=com.android.ons
+}
+26 {
+   referer=com.android.providers.telephony
+   referee=com.android.ons
+}
+27 {
+   referer=com.qualcomm.atfwd
+   referee=com.android.ons
+}
+28 {
+   referer=com.android.systemui
+   referee=android
+}
+29 {
+   referer=com.android.ons
+   referee=com.qualcomm.atfwd
+}
+30 {
+   referer=com.oplus.beidouservice
+   referee=com.qualcomm.atfwd
+}
+31 {
+   referer=com.android.stk
+   referee=com.qualcomm.atfwd
+}
+32 {
+   referer=com.android.mms.service
+   referee=com.qualcomm.atfwd
+}
+33 {
+   referer=com.android.phone
+   referee=com.qualcomm.atfwd
+}
+34 {
+   referer=com.android.providers.telephony
+   referee=com.qualcomm.atfwd
+}
+35 {
+   referer=com.android.ons
+   referee=com.oplus.beidouservice
+}
+36 {
+   referer=com.android.mms.service
+   referee=com.oplus.beidouservice
+}
+37 {
+   referer=com.android.phone
+   referee=com.oplus.beidouservice
+}
+38 {
+   referer=com.qualcomm.atfwd
+   referee=com.oplus.beidouservice
+}
+39 {
+   referer=com.android.providers.telephony
+   referee=com.oplus.beidouservice
+}
+40 {
+   referer=com.android.stk
+   referee=com.oplus.beidouservice
+}
+41 {
+   referer=com.oplus.wallpapers
+   referee=com.oplus.keyguard.clock.base
+}
+42 {
+   referer=com.oplus.wallpapers
+   referee=com.oplus.keyguard.personality.clocks
+}
+43 {
+   referer=com.oplus.wallpapers
+   referee=com.oplus.keyguard.style.widgets
+}
+44 {
+   referer=com.tencent.mobileqq
+   referee=com.globaldrag.dragplugin
+}
+45 {
+   referer=com.ss.android.ugc.aweme
+   referee=com.globaldrag.dragplugin
+}
+46 {
+   referer=com.oplus.beidouservice
+   referee=com.android.phone
+}
+47 {
+   referer=com.android.stk
+   referee=com.android.phone
+}
+48 {
+   referer=com.qualcomm.atfwd
+   referee=com.android.phone
+}
+49 {
+   referer=com.android.mms.service
+   referee=com.android.phone
+}
+50 {
+   referer=com.android.ons
+   referee=com.android.phone
+}
+51 {
+   referer=com.android.providers.telephony
+   referee=com.android.phone
+}
+52 {
+   referer=com.oplus.pantanal.ums
+   referee=com.coloros.mapcom.frame
+}
+53 {
+   referer=com.google.android.googlequicksearchbox
+   referee=com.google.android.gms
+}
+54 {
+   referer=com.android.systemui
+   referee=com.oplus.uiengine
+}
+55 {
+   referer=com.android.systemui
+   referee=com.oplus.keyguard.style.widgets
+}
+56 {
+   referer=com.oplus.games
+   referee=com.android.systemui
+}
+<<<<<
