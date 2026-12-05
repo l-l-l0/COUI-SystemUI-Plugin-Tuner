@@ -66,6 +66,8 @@
     <string name="desc_cc_cascade">展开面板时逐行落下的延迟，100% 为标准</string>
     <string name="lbl_about">关于</string>
     <string name="lbl_credits">制作者</string>
+    <string name="lbl_update">在线更新</string>
+    <string name="sub_update">检查 GitHub 上的新版本</string>
     <string name="sub_credits"></string>
     <string name="sub_about">版本与设备信息</string>
     <string name="pop_title">实况照片</string>

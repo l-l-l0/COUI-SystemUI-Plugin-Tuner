@@ -55,6 +55,10 @@
             android:name=".CreditsActivity"
             android:exported="false"
             android:label="制作者" />
+        <activity
+            android:name=".UpdateActivity"
+            android:exported="false"
+            android:label="在线更新" />
     </application>
 
 </manifest>

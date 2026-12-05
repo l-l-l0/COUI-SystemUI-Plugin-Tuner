@@ -691,6 +691,42 @@ fun SettingsScreen() {
         }
 
         item {
+            Spacer(Modifier.height(12.dp))
+            var updateRect by remember { mutableStateOf(Rect.Zero) }
+            val updateDensity = LocalDensity.current
+            Box(
+                Modifier.onGloballyPositioned { coords -> updateRect = coords.boundsInWindow() }
+            ) {
+                PuiGroup(title = null) {
+                    com.panl.pui.PuiListRow(
+                        icon = null,
+                        vector = com.panl.pui.PuiInformation,
+                        title = stringResource(R.string.lbl_update),
+                        subtitle = stringResource(R.string.sub_update),
+                        showChevron = true,
+                        showDivider = false,
+                        onClick = {
+                            val act = ctx as? Activity
+                            if (act != null) {
+                                SharedViewNav.open(
+                                    act,
+                                    com.panl.hook.plugin.tuner.UpdateActivity::class.java,
+                                    android.graphics.Rect(
+                                        updateRect.left.toInt(),
+                                        updateRect.top.toInt(),
+                                        updateRect.right.toInt(),
+                                        updateRect.bottom.toInt()
+                                    ),
+                                    16f * updateDensity.density
+                                )
+                            }
+                        }
+                    )
+                }
+            }
+        }
+
+        item {
             Spacer(Modifier.height(20.dp))
             var confirmReopt by remember { mutableStateOf(false) }
             var confirmReset by remember { mutableStateOf(false) }
