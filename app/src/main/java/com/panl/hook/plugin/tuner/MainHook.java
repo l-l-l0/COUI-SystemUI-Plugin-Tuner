@@ -70,6 +70,16 @@ public class MainHook implements IXposedHookLoadPackage {
         if (lp == null || lp.packageName == null) {
             return;
         }
+        // 微信输入法：自绘键盘跟随系统字体（从 Amalor 移植）
+        if (com.panl.hook.plugin.tuner.amalor.NativeOptions.WETYPE_PKG.equals(lp.packageName)
+                && lp.isFirstApplication) {
+            try {
+                com.panl.hook.plugin.tuner.amalor.WeTypeFontHook.install();
+            } catch (Throwable t) {
+                XposedBridge.log("[FCT] wetype font hook failed: " + t);
+            }
+            return;
+        }
         // POP 实况照片（来自 X10PM-POP）：相机 / 相册两个进程
         if (com.revo.livephoto6s.hook.HookConfig.PKG_CAMERA.equals(lp.packageName)
                 || com.revo.livephoto6s.hook.HookConfig.PKG_GALLERY.equals(lp.packageName)) {
@@ -116,6 +126,14 @@ public class MainHook implements IXposedHookLoadPackage {
             ok += hookMaterialColor(cl) ? 1 : 0;
             // 侧滑返回胶囊：整套从 BackStyleMod 6.5 移植（自带 Oplus / AOSP 两条路）
             BackStyleHook.install(lp);
+            // 原生返回面板 + 原生预测性返回动画（从 Amalor 移植，只装 SystemUI 主进程）
+            if (PKG.equals(lp.packageName)) {
+                try {
+                    com.panl.hook.plugin.tuner.amalor.NativeBackHooks.install(cl);
+                } catch (Throwable t) {
+                    XposedBridge.log("[FCT] native back hooks failed: " + t);
+                }
+            }
             int ccFlag = -1;
             try {
                 android.content.Context c0 = AppCtx.current();

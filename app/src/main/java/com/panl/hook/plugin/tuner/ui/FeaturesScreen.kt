@@ -50,6 +50,7 @@ import com.panl.hook.plugin.tuner.Prefs
 import com.panl.hook.plugin.tuner.R
 import com.panl.hook.plugin.tuner.SharedViewNav
 import com.panl.hook.plugin.tuner.SubPageActivity
+import com.panl.hook.plugin.tuner.amalor.NativeOptions
 import com.panl.pui.PuiBrush4
 import com.panl.pui.PuiDrop
 import com.panl.pui.PuiGroup
@@ -402,6 +403,11 @@ internal fun NavSection() {
             Prefs.getGlobalFloat(ctx, K_SIDEBAR_MS, 5000f).roundToInt().coerceIn(0, 15000)
         )
     }
+    // 从 Amalor 移植：原生返回面板 / 原生预测性返回动画
+    var nativePanel by remember { mutableStateOf(Prefs.getBool(ctx, NativeOptions.K_BACK_PANEL, false)) }
+    var nativePredictive by remember {
+        mutableStateOf(Prefs.getBool(ctx, NativeOptions.K_BACK_PREDICTIVE, false))
+    }
 
     Column {
         PuiGroup(title = null) {
@@ -534,6 +540,34 @@ internal fun NavSection() {
                 Haptics.edgeIf(it, 0, 15000)
                 Prefs.putGlobalFloatAsync(ctx, K_SIDEBAR_MS, it.toFloat())
             }
+        }
+
+        Spacer(Modifier.height(20.dp))
+        PuiGroup(title = "原生返回") {
+            PuiSwitchRow(
+                icon = null,
+                vector = com.panl.pui.PuiRowVertical,
+                title = "原生返回面板",
+                subtitle = "侧滑返回改用 AOSP 返回面板与原生触感（改完需重启系统界面）",
+                checked = nativePanel,
+                onChange = {
+                    nativePanel = it
+                    Prefs.putGlobalAsync(ctx, NativeOptions.K_BACK_PANEL, if (it) 1 else 0)
+                },
+                showDivider = true
+            )
+            PuiSwitchRow(
+                icon = null,
+                vector = com.panl.pui.PuiKanban,
+                title = "原生预测性返回动画",
+                subtitle = "跨 Activity / 跨任务返回走 AOSP 预测性动画（改完需重启系统界面）",
+                checked = nativePredictive,
+                onChange = {
+                    nativePredictive = it
+                    Prefs.putGlobalAsync(ctx, NativeOptions.K_BACK_PREDICTIVE, if (it) 1 else 0)
+                },
+                showDivider = false
+            )
         }
     }
 }
@@ -1060,6 +1094,8 @@ internal fun MiscSection() {
     val curDp = (widthPx * 160f / dm.densityDpi).toInt()
     var showDpi by remember { mutableStateOf(false) }
     var dpiText by remember { mutableStateOf(curDp.toString()) }
+    // 从 Amalor 移植：微信输入法跟随系统字体
+    var wetypeFont by remember { mutableStateOf(Prefs.getBool(ctx, NativeOptions.K_WETYPE_FONT, false)) }
 
     Column {
         PuiGroup(title = null) {
@@ -1088,6 +1124,22 @@ internal fun MiscSection() {
                     dpiText = curDp.toString()
                     showDpi = true
                 }
+            )
+        }
+
+        Spacer(Modifier.height(20.dp))
+        PuiGroup(title = "微信输入法") {
+            PuiSwitchRow(
+                icon = null,
+                vector = com.panl.pui.PuiBrush4,
+                title = "跟随系统字体",
+                subtitle = "微信输入法自绘键盘改用系统默认字体（改完需重启输入法）",
+                checked = wetypeFont,
+                onChange = {
+                    wetypeFont = it
+                    Prefs.putGlobalAsync(ctx, NativeOptions.K_WETYPE_FONT, if (it) 1 else 0)
+                },
+                showDivider = false
             )
         }
     }

@@ -14,5 +14,7 @@
         <item>com.coloros.gallery3d</item>
         <item>android</item>
         <item>com.oplus.pscanvas</item>
+        <!-- 微信输入法：跟随系统字体 -->
+        <item>com.tencent.wetype</item>
     </string-array>
 </resources>
