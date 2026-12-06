@@ -551,8 +551,7 @@ internal fun NavSection() {
                 subtitle = "侧滑返回改用 AOSP 返回面板与原生触感（改完需重启系统界面）",
                 checked = nativePanel,
                 onChange = {
-                    nativePanel = it
-                    Prefs.putGlobalAsync(ctx, NativeOptions.K_BACK_PANEL, if (it) 1 else 0)
+                    if (writeFlag(ctx, NativeOptions.K_BACK_PANEL, it)) nativePanel = it
                 },
                 showDivider = true
             )
@@ -563,8 +562,7 @@ internal fun NavSection() {
                 subtitle = "跨 Activity / 跨任务返回走 AOSP 预测性动画（改完需重启系统界面）",
                 checked = nativePredictive,
                 onChange = {
-                    nativePredictive = it
-                    Prefs.putGlobalAsync(ctx, NativeOptions.K_BACK_PREDICTIVE, if (it) 1 else 0)
+                    if (writeFlag(ctx, NativeOptions.K_BACK_PREDICTIVE, it)) nativePredictive = it
                 },
                 showDivider = false
             )
@@ -1136,8 +1134,7 @@ internal fun MiscSection() {
                 subtitle = "微信输入法自绘键盘改用系统默认字体（改完需重启输入法）",
                 checked = wetypeFont,
                 onChange = {
-                    wetypeFont = it
-                    Prefs.putGlobalAsync(ctx, NativeOptions.K_WETYPE_FONT, if (it) 1 else 0)
+                    if (writeFlag(ctx, NativeOptions.K_WETYPE_FONT, it)) wetypeFont = it
                 },
                 showDivider = false
             )
@@ -1291,4 +1288,22 @@ internal fun DesktopSection() {
         }
 
     }
+}
+
+
+/**
+ * 写 Settings.Global 并回读校验。
+ * 没有 WRITE_SECURE_SETTINGS 时写入会静默失败（表现为「点了没反应」），
+ * 这里把失败明确提示出来，而不是让开关假装打开。
+ */
+private fun writeFlag(ctx: android.content.Context, key: String, value: Boolean): Boolean {
+    val ok = Prefs.putGlobal(ctx, key, if (value) 1 else 0)
+    if (!ok) {
+        Toast.makeText(
+            ctx,
+            "写入失败：缺少 WRITE_SECURE_SETTINGS 权限（请用 root 授权后重试）",
+            Toast.LENGTH_SHORT
+        ).show()
+    }
+    return ok
 }

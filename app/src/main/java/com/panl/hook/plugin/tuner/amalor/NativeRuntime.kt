@@ -70,6 +70,17 @@ internal class NativeRuntime(val loader: ClassLoader) {
 
     fun install(key: String, action: () -> Unit) = install(key, enabled(key), action)
 
+    /** 不看开关、装上再说；用于安装时机读不到开关的钩子，生效与否交给钩子内部判断。 */
+    fun installAlways(key: String, action: () -> Unit) {
+        if (key in installed) return
+        runCatching(action)
+            .onSuccess {
+                installed += key
+                info("Installed $key")
+            }
+            .onFailure { error("Native feature unavailable: $key", it) }
+    }
+
     fun install(key: String, active: Boolean, action: () -> Unit) {
         if (!active || key in installed) return
         runCatching(action)
