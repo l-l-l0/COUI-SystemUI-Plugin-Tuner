@@ -156,54 +156,27 @@ public final class Prefs {
 
     public static void putGlobalFloatAsync(final Context ctx, final String key, final float v) {
         final Context app = ctx.getApplicationContext();
-        PENDING_F.put(key, v);
-        if (!SCHEDULED_F.compareAndSet(false, true)) {
-            return;
-        }
+        // 不做合并去抖：之前用 PENDING 合并 + 定时刷新，快速拖动后
+        // 最后一次值常常留在 map 里没落盘，表现为"退出页面就丢"。
         IO.execute(() -> {
             try {
-                Thread.sleep(70);
-            } catch (InterruptedException ignored) {
-            }
-            SCHEDULED_F.set(false);
-            for (String k : new java.util.ArrayList<>(PENDING_F.keySet())) {
-                Float val = PENDING_F.remove(k);
-                if (val == null) {
-                    continue;
-                }
-                try {
-                    Settings.Global.putFloat(app.getContentResolver(), k, val);
-                    Settings.Global.putInt(app.getContentResolver(), Const.K_VER,
-                            getInt(app, Const.K_VER, 0) + 1);
-                } catch (Throwable ignored) {
-                }
+                Settings.Global.putFloat(app.getContentResolver(), key, v);
+                Settings.Global.putInt(app.getContentResolver(), Const.K_VER,
+                        getInt(app, Const.K_VER, 0) + 1);
+            } catch (Throwable ignored) {
             }
         });
     }
 
     public static void putGlobalAsync(final Context ctx, final String key, final int v) {
         final Context app = ctx.getApplicationContext();
-        PENDING_I.put(key, v);
-        if (!SCHEDULED_I.compareAndSet(false, true)) {
-            return;
-        }
+        // 同 putGlobalFloatAsync：不合并、不去抖，直接写，避免最后一次改动丢失
         IO.execute(() -> {
             try {
-                Thread.sleep(70);
-            } catch (InterruptedException ignored) {
-            }
-            SCHEDULED_I.set(false);
-            for (String k : new java.util.ArrayList<>(PENDING_I.keySet())) {
-                Integer val = PENDING_I.remove(k);
-                if (val == null) {
-                    continue;
-                }
-                try {
-                    Settings.Global.putInt(app.getContentResolver(), k, val);
-                    Settings.Global.putInt(app.getContentResolver(), Const.K_VER,
-                            getInt(app, Const.K_VER, 0) + 1);
-                } catch (Throwable ignored) {
-                }
+                Settings.Global.putInt(app.getContentResolver(), key, v);
+                Settings.Global.putInt(app.getContentResolver(), Const.K_VER,
+                        getInt(app, Const.K_VER, 0) + 1);
+            } catch (Throwable ignored) {
             }
         });
     }
@@ -235,6 +208,14 @@ public final class Prefs {
     }
 
     /** 返回胶囊那套设置是 float，单独走一条。 */
+    public static long getGlobalLong(Context c, String key, long def) {
+        try {
+            return Settings.Global.getLong(c.getContentResolver(), key, def);
+        } catch (Throwable t) {
+            return def;
+        }
+    }
+
     public static float getGlobalFloat(Context c, String key, float def) {
         try {
             return Settings.Global.getFloat(c.getContentResolver(), key, def);

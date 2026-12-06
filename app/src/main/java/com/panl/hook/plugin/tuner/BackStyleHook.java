@@ -263,12 +263,12 @@ public final class BackStyleHook {
                     0f, 600f);
             sFadeDp = clamp(android.provider.Settings.Global.getFloat(cr, KEY_FADE, FADE_DP),
                     2f, 200f);
-            sBlurOn = android.provider.Settings.Global.getFloat(cr, KEY_BLUR_ON, 1f) > 0.5f;
+            sBlurOn = android.provider.Settings.Global.getFloat(cr, KEY_BLUR_ON, 0f) > 0.5f;
             // 老版本把开关写在这个键里（0/1），会被 clamp 到 30，行为正确
             sBlurPx = clamp(android.provider.Settings.Global.getFloat(cr, KEY_BLUR, BLUR_MIN),
                     BLUR_MIN, BLUR_MAX);
             // 总开关：关掉时全部回落默认值，等于本页所有选项不生效
-            if (android.provider.Settings.Global.getFloat(cr, KEY_NAV_ON, 1f) <= 0.5f) {
+            if (android.provider.Settings.Global.getFloat(cr, KEY_NAV_ON, 0f) <= 0.5f) {
                 sScale = 1f;
                 sWidthRatio = PILL_W;
                 sInsetDp = INSET_DP;
@@ -279,7 +279,7 @@ public final class BackStyleHook {
                 sSidebarOn = false;
             }
             sInvert = clamp(android.provider.Settings.Global.getFloat(cr, KEY_INVERT, 1f), 0f, 1f);
-            sSidebarOn = android.provider.Settings.Global.getFloat(cr, KEY_SIDEBAR, 1f) > 0.5f;
+            sSidebarOn = android.provider.Settings.Global.getFloat(cr, KEY_SIDEBAR, 0f) > 0.5f;
             float holdMs = android.provider.Settings.Global.getFloat(cr, KEY_SIDEBAR_MS, -1f);
             if (holdMs < 0f) {
                 // 没写过新键（老版本或没打开过设置页），按秒换算
@@ -308,7 +308,45 @@ public final class BackStyleHook {
     }
 
     /** 由 MainHook 在系统界面进程里调用。 */
+    private static void writeHeartbeat() {
+        for (int i = 0; i < 20; i++) {
+            try {
+                android.content.Context c = null;
+                try {
+                    Class<?> at = Class.forName("android.app.ActivityThread");
+                    Object th = at.getMethod("currentActivityThread").invoke(null);
+                    if (th != null) {
+                        c = (android.content.Context) at.getMethod("getSystemContext").invoke(th);
+                    }
+                } catch (Throwable ignored) {
+                }
+                if (c == null) {
+                    try {
+                        Object app = Class.forName("android.app.AndroidAppHelper")
+                                .getMethod("currentApplication").invoke(null);
+                        c = (android.content.Context) app;
+                    } catch (Throwable ignored) {
+                    }
+                }
+                if (c != null) {
+                    android.provider.Settings.Global.putLong(c.getContentResolver(),
+                            "fct_hb_sui", System.currentTimeMillis() / 1000L);
+                    return;
+                }
+            } catch (Throwable ignored) {
+            }
+            try {
+                Thread.sleep(500L);
+            } catch (InterruptedException e) {
+                return;
+            }
+        }
+    }
+
     public static void install(XC_LoadPackage.LoadPackageParam lpp) {
+        // 心跳：让设置页知道 SystemUI 里 hook 真的装上了（用于置灰判断）。
+        // install 时 Application 往往还没建好，所以 getSystemContext 优先 + 延迟重试。
+        writeHeartbeat();
         if (!"com.android.systemui".equals(lpp.packageName)) return;
 
         boolean oplus = hookOplus(lpp);

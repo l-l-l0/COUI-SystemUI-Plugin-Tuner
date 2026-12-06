@@ -159,4 +159,13 @@
     <string name="lang_follow">跟随系统语言</string>
     <string name="lang_title">多语言</string>
     <string name="lang_hint">選好之後應用會重新整理一次</string>
+    <string name="btn_soft_reboot">软重启</string>
+    <string name="btn_reboot">重启系统</string>
+    <string name="soft_reboot_title">软重启运行时？</string>
+    <string name="soft_reboot_msg">适用于临时Root/越狱设备。</string>
+    <string name="reboot_title">重启系统？</string>
+    <string name="reboot_msg">适用于正常Root途径的设备。
+温馨提醒：临时Root/越狱模式请选择软重启。</string>
+    <string name="entry_misc">杂项</string>
+    <string name="sub_entry_misc">DPI 等其它调整</string>
 </resources>

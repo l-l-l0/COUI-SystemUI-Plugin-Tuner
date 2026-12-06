@@ -38,6 +38,7 @@ import com.panl.pui.PuiIcon
 import com.panl.pui.PuiListRow
 import com.panl.pui.PuiNavContentPadding
 import com.panl.pui.PuiTheme
+import com.panl.hook.plugin.tuner.ui.MiscSection
 import com.panl.pui.rememberStatusBarHeight
 
 /**
@@ -98,6 +99,7 @@ class SubPageActivity : ComponentActivity() {
         const val PAGE_CAMERA = "camera"
         const val PAGE_GALLERY = "gallery"
         const val PAGE_DESKTOP = "desktop"
+        const val PAGE_MISC = "misc"
         const val PAGE_LANG = "lang"
     }
 }
@@ -116,6 +118,7 @@ private fun SubPageBody(
         SubPageActivity.PAGE_CAMERA -> stringResource(R.string.entry_camera)
         SubPageActivity.PAGE_GALLERY -> stringResource(R.string.entry_gallery)
         SubPageActivity.PAGE_DESKTOP -> stringResource(R.string.entry_desktop)
+        SubPageActivity.PAGE_MISC -> stringResource(R.string.entry_misc)
         SubPageActivity.PAGE_LANG -> stringResource(R.string.entry_lang)
         else -> stringResource(R.string.entry_sysui)
     }
@@ -131,6 +134,12 @@ private fun SubPageBody(
         )
     ) {
         item { SubPageHeader(title, onBack) }
+
+        // 状态提示放在标题下方，跟着内容一起滚。
+        // 多语言这类页面跟 hook 无关，不显示。
+        if (page != SubPageActivity.PAGE_LANG) {
+            item { com.panl.hook.plugin.tuner.ui.ScopeBanner(page, inline = true) }
+        }
         when (page) {
             SubPageActivity.PAGE_SYSUI -> item {
                 Spacer(Modifier.height(6.dp))
@@ -151,6 +160,10 @@ private fun SubPageBody(
             SubPageActivity.PAGE_DESKTOP -> item {
                 Spacer(Modifier.height(6.dp))
                 DesktopSection()
+            }
+            SubPageActivity.PAGE_MISC -> item {
+                Spacer(Modifier.height(6.dp))
+                MiscSection()
             }
             SubPageActivity.PAGE_GALLERY -> item {
                 Spacer(Modifier.height(6.dp))

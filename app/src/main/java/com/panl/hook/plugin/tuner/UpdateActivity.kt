@@ -92,6 +92,12 @@ private fun OtaScreen(onBack: () -> Unit) {
     val statusH = rememberStatusBarHeight()
     BackHandler { onBack() }
 
+    // 用 App 自己的名字，不做任何翻译
+    val appName = remember {
+        runCatching {
+            ctx.applicationInfo.loadLabel(ctx.packageManager).toString()
+        }.getOrDefault("COUI")
+    }
     val local = remember {
         runCatching { ctx.packageManager.getPackageInfo(ctx.packageName, 0).versionName ?: "-" }
             .getOrDefault("-")
@@ -159,7 +165,7 @@ private fun OtaScreen(onBack: () -> Unit) {
                 )
         ) {
             Text(
-                "COUI 调谐器",
+                appName,
                 style = MaterialTheme.typography.headlineSmall,
                 fontWeight = FontWeight.Bold,
                 color = Color.White,

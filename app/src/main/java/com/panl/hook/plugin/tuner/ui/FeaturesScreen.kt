@@ -16,10 +16,15 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.foundation.layout.Row
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.LaunchedEffect
@@ -137,6 +142,7 @@ private fun FeatureLanding(onOpen: (String, android.graphics.Rect?) -> Unit) {
     var cameraRect by remember { mutableStateOf<android.graphics.Rect?>(null) }
     var galleryRect by remember { mutableStateOf<android.graphics.Rect?>(null) }
     var desktopRect by remember { mutableStateOf<android.graphics.Rect?>(null) }
+    var miscRect by remember { mutableStateOf<android.graphics.Rect?>(null) }
     val sysuiLabel = stringResource(R.string.entry_sysui)
     val cameraLabel = stringResource(R.string.entry_camera)
     val galleryLabel = stringResource(R.string.entry_gallery)
@@ -235,10 +241,20 @@ private fun FeatureLanding(onOpen: (String, android.graphics.Rect?) -> Unit) {
                         vector = com.panl.pui.PuiHouse,
                         title = desktopLabel,
                         subtitle = stringResource(R.string.sub_entry_desktop),
-                        showDivider = false,
+                        showDivider = true,
                         showChevron = true,
                         modifier = Modifier.captureBounds { desktopRect = it },
                         onClick = { onOpen("desktop", desktopRect) }
+                    )
+                    com.panl.pui.PuiListRow(
+                        icon = null,
+                        vector = com.panl.hook.plugin.tuner.ui.BoxIcon,
+                        title = stringResource(R.string.entry_misc),
+                        subtitle = stringResource(R.string.sub_entry_misc),
+                        showDivider = false,
+                        showChevron = true,
+                        modifier = Modifier.captureBounds { miscRect = it },
+                        onClick = { onOpen("misc", miscRect) }
                     )
                 }
             }
@@ -285,7 +301,8 @@ internal fun SubPageHeader(title: String, onBack: () -> Unit) {
 @Composable
 internal fun HomeSection() {
     val ctx = LocalContext.current
-    var enabled by remember { mutableStateOf(Prefs.getBool(ctx, Const.K_ENABLED, true)) }
+    var enabled by remember { mutableStateOf(Prefs.getBool(ctx, Const.K_ENABLED, false)) }
+    val gate = remember { com.panl.hook.plugin.tuner.ScopeGate.systemUi(ctx) }
     var transparency by remember {
         mutableIntStateOf(
             (100 - Prefs.getInt(ctx, Const.K_OPACITY, Const.DEF_OPACITY)).coerceIn(0, 100)
@@ -315,7 +332,7 @@ internal fun HomeSection() {
                 vector = com.panl.pui.PuiLampOn,
                 title = stringResource(R.string.lbl_transparent),
                 subtitle = stringResource(R.string.sub_transparent),
-                checked = enabled,
+                checked = enabled && gate,
                 onChange = { enabled = it; persist() },
                 showDivider = true
             )
@@ -360,7 +377,8 @@ internal fun HomeSection() {
 @Composable
 internal fun NavSection() {
     val ctx = LocalContext.current
-    var master by remember { mutableStateOf(Prefs.getGlobalFloat(ctx, "fct_nav_on", 1f) > 0.5f) }
+    var master by remember { mutableStateOf(Prefs.getGlobalFloat(ctx, "fct_nav_on", 0f) > 0.5f) }
+    val gate = remember { com.panl.hook.plugin.tuner.ScopeGate.systemUi(ctx) }
     var alpha by remember {
         mutableIntStateOf(Prefs.getGlobalFloat(ctx, K_ALPHA, 100f).roundToInt().coerceIn(0, 100))
     }
@@ -374,11 +392,11 @@ internal fun NavSection() {
             (Prefs.getGlobalFloat(ctx, K_WIDTH, 0.68f) * 100).roundToInt().coerceIn(30, 120)
         )
     }
-    var blurOn by remember { mutableStateOf(Prefs.getGlobalFloat(ctx, K_BLUR_ON, 1f) > 0.5f) }
+    var blurOn by remember { mutableStateOf(Prefs.getGlobalFloat(ctx, K_BLUR_ON, 0f) > 0.5f) }
     var blur by remember {
         mutableIntStateOf(Prefs.getGlobalFloat(ctx, K_BLUR, 30f).roundToInt().coerceIn(30, 80))
     }
-    var sidebarOn by remember { mutableStateOf(Prefs.getGlobalFloat(ctx, K_SIDEBAR, 1f) > 0.5f) }
+    var sidebarOn by remember { mutableStateOf(Prefs.getGlobalFloat(ctx, K_SIDEBAR, 0f) > 0.5f) }
     var sidebarMs by remember {
         mutableIntStateOf(
             Prefs.getGlobalFloat(ctx, K_SIDEBAR_MS, 5000f).roundToInt().coerceIn(0, 15000)
@@ -388,10 +406,11 @@ internal fun NavSection() {
     Column {
         PuiGroup(title = null) {
             PuiSwitchRow(
+                enabled = gate,
                 icon = null,
                 title = stringResource(R.string.lbl_nav_master),
                 subtitle = stringResource(R.string.sub_nav_master),
-                checked = master,
+                checked = master && gate,
                 onChange = {
                     master = it
                     Prefs.putGlobalAsync(ctx, "fct_nav_on", if (it) 1 else 0)
@@ -524,7 +543,8 @@ internal fun NavSection() {
 @Composable
 internal fun PopSection() {
     val ctx = LocalContext.current
-    var camera by remember { mutableStateOf(Prefs.getBool(ctx, K_POP_CAMERA, true)) }
+    var camera by remember { mutableStateOf(Prefs.getBool(ctx, K_POP_CAMERA, false)) }
+    val gate = remember { com.panl.hook.plugin.tuner.ScopeGate.pkg(ctx, "com.oplus.camera") }
     // 滑块用 0.1 秒为单位（5 = 0.5s，300 = 30s）
     var tenths by remember {
         // 旧值可能不是 0.5 的整数倍（比如 17.9），进页面时先吸附一次
@@ -535,11 +555,12 @@ internal fun PopSection() {
         // 应用范围 + 时长合并成一张卡（和「系统桌面」一致）
         PuiGroup(title = null) {
             PuiSwitchRow(
+                enabled = gate,
                 icon = null,
                 vector = com.panl.pui.PuiCameraMini,
                 title = stringResource(R.string.lbl_pop_camera),
                 subtitle = stringResource(R.string.sub_pop_camera),
-                checked = camera,
+                checked = camera && gate,
                 onChange = {
                     camera = it
                     Prefs.putGlobalAsync(ctx, K_POP_CAMERA, if (it) 1 else 0)
@@ -732,6 +753,28 @@ fun SettingsScreen() {
             Spacer(Modifier.height(20.dp))
             var confirmReopt by remember { mutableStateOf(false) }
             var confirmReset by remember { mutableStateOf(false) }
+            var confirmSoft by remember { mutableStateOf(false) }
+            var confirmReboot by remember { mutableStateOf(false) }
+            if (confirmSoft) {
+                com.panl.pui.PuiDialog(
+                    title = stringResource(R.string.soft_reboot_title),
+                    text = stringResource(R.string.soft_reboot_msg),
+                    onDismiss = { confirmSoft = false },
+                    confirmText = stringResource(R.string.confirm),
+                    dismissText = stringResource(R.string.cancel),
+                    onConfirm = { suExec("stop; sleep 1; start") }
+                )
+            }
+            if (confirmReboot) {
+                com.panl.pui.PuiDialog(
+                    title = stringResource(R.string.reboot_title),
+                    text = stringResource(R.string.reboot_msg),
+                    onDismiss = { confirmReboot = false },
+                    confirmText = stringResource(R.string.confirm),
+                    dismissText = stringResource(R.string.cancel),
+                    onConfirm = { suExec("svc power reboot") }
+                )
+            }
             if (confirmReopt) {
                 com.panl.pui.PuiDialog(
                     title = stringResource(R.string.reoptimize_confirm_title),
@@ -778,6 +821,32 @@ fun SettingsScreen() {
                 ) {
                     Text(stringResource(R.string.btn_reoptimize))
                 }
+                Spacer(Modifier.height(4.dp))
+                androidx.compose.material3.FilledTonalButton(
+                    onClick = { confirmSoft = true },
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 16.dp, vertical = 4.dp),
+                    colors = androidx.compose.material3.ButtonDefaults.filledTonalButtonColors(
+                        containerColor = androidx.compose.ui.graphics.Color(0xFF5C4416),
+                        contentColor = androidx.compose.ui.graphics.Color(0xFFFFC46B)
+                    )
+                ) {
+                    Text(stringResource(R.string.btn_soft_reboot))
+                }
+                Spacer(Modifier.height(4.dp))
+                androidx.compose.material3.FilledTonalButton(
+                    onClick = { confirmReboot = true },
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 16.dp, vertical = 4.dp),
+                    colors = androidx.compose.material3.ButtonDefaults.filledTonalButtonColors(
+                        containerColor = androidx.compose.ui.graphics.Color(0xFF5A1F22),
+                        contentColor = androidx.compose.ui.graphics.Color(0xFFFF9B9B)
+                    )
+                ) {
+                    Text(stringResource(R.string.btn_reboot))
+                }
                 Spacer(Modifier.height(8.dp))
             }
         }
@@ -789,6 +858,13 @@ fun SettingsScreen() {
  * 先 force-stop，再用 speed 模式重编译（LSPosed 会在 dexopt 时把模块重新织入），
  * 最后让进程自然重启。
  */
+/** 用 root 执行一条命令（软重启 / 整机重启）。 */
+internal fun suExec(cmd: String) {
+    Thread {
+        runCatching { Runtime.getRuntime().exec(arrayOf("su", "-c", cmd)) }
+    }.start()
+}
+
 internal fun reoptimizeScopes(ctx: android.content.Context) {
     android.widget.Toast.makeText(ctx, R.string.reoptimizing, android.widget.Toast.LENGTH_SHORT).show()
     Thread {
@@ -925,18 +1001,20 @@ internal fun ControlCentreSection() {
 @Composable
 internal fun GallerySection() {
     val ctx = LocalContext.current
-    var master by remember { mutableStateOf(Prefs.getBool(ctx, K_POP_GALLERY, true)) }
+    var master by remember { mutableStateOf(Prefs.getBool(ctx, K_POP_GALLERY, false)) }
+    val gate = remember { com.panl.hook.plugin.tuner.ScopeGate.pkg(ctx, "com.coloros.gallery3d") }
     var sec by remember {
         mutableIntStateOf(Prefs.getInt(ctx, K_GAL_SEC, 60).coerceIn(3, 60))
     }
     Column {
         PuiGroup(title = stringResource(R.string.grp_scope)) {
             PuiSwitchRow(
+                enabled = gate,
                 icon = null,
                 vector = com.panl.pui.PuiGallery,
                 title = stringResource(R.string.lbl_gallery_master),
                 subtitle = stringResource(R.string.sub_gallery_master),
-                checked = master,
+                checked = master && gate,
                 onChange = {
                     master = it
                     Prefs.putGlobalAsync(ctx, K_POP_GALLERY, if (it) 1 else 0)
@@ -968,22 +1046,175 @@ internal fun GallerySection() {
 }
 
 
+/* ---------------- 杂项 ---------------- */
+
+@Composable
+internal fun MiscSection() {
+    val ctx = LocalContext.current
+    val gate = remember { com.panl.hook.plugin.tuner.ScopeGate.systemServer(ctx) }
+    var keepDpi by remember {
+        mutableStateOf(Prefs.getGlobalFloat(ctx, "fct_keep_density", 0f) > 0.5f)
+    }
+    val dm = ctx.resources.displayMetrics
+    val widthPx = dm.widthPixels
+    val curDp = (widthPx * 160f / dm.densityDpi).toInt()
+    var showDpi by remember { mutableStateOf(false) }
+    var dpiText by remember { mutableStateOf(curDp.toString()) }
+
+    Column {
+        PuiGroup(title = null) {
+            PuiSwitchRow(
+                enabled = gate,
+                icon = null,
+                vector = com.panl.hook.plugin.tuner.ui.LockWidthIcon,
+                title = "锁定最小宽度",
+                subtitle = "关闭选项后即可恢复系统默认最小宽度",
+                checked = keepDpi && gate,
+                onChange = {
+                    keepDpi = it
+                    Prefs.putGlobalAsync(ctx, "fct_keep_density", if (it) 1 else 0)
+                    com.panl.hook.plugin.tuner.DensityScript.sync(ctx, it)
+                },
+                showDivider = true
+            )
+            com.panl.pui.PuiListRow(
+                icon = null,
+                vector = com.panl.hook.plugin.tuner.ui.DpiEditIcon,
+                title = "DPI 大小调节",
+                subtitle = "$curDp dp",
+                showChevron = true,
+                showDivider = false,
+                onClick = {
+                    dpiText = curDp.toString()
+                    showDpi = true
+                }
+            )
+        }
+    }
+
+    if (showDpi) {
+        androidx.compose.ui.window.Dialog(
+            onDismissRequest = { showDpi = false },
+            properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false)
+        ) {
+          androidx.compose.foundation.layout.Box(
+              Modifier.fillMaxSize().imePadding().padding(horizontal = 12.dp, vertical = 30.dp),
+              contentAlignment = Alignment.BottomCenter
+          ) {
+           Column(
+                Modifier
+                    .fillMaxWidth()
+                    .clip(androidx.compose.foundation.shape.RoundedCornerShape(32.dp))
+                    .background(MaterialTheme.colorScheme.surfaceContainerHigh)
+                    .padding(horizontal = 20.dp, vertical = 24.dp)
+            ) {
+                Text(
+                    "最小宽度",
+                    style = MaterialTheme.typography.titleLarge,
+                    fontWeight = FontWeight.Bold,
+                    color = MaterialTheme.colorScheme.onSurface,
+                    modifier = Modifier.fillMaxWidth(),
+                    textAlign = androidx.compose.ui.text.style.TextAlign.Center
+                )
+                Spacer(Modifier.height(26.dp))
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    androidx.compose.foundation.text.BasicTextField(
+                        value = dpiText,
+                        onValueChange = { v -> if (v.length <= 4 && v.all { it.isDigit() }) dpiText = v },
+                        singleLine = true,
+                        textStyle = MaterialTheme.typography.headlineSmall.copy(
+                            color = MaterialTheme.colorScheme.onSurface,
+                            fontWeight = FontWeight.Bold
+                        ),
+                        cursorBrush = androidx.compose.ui.graphics.SolidColor(
+                            MaterialTheme.colorScheme.primary
+                        ),
+                        keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(
+                            keyboardType = androidx.compose.ui.text.input.KeyboardType.Number
+                        ),
+                        modifier = Modifier.weight(1f)
+                    )
+                    Box(
+                        Modifier
+                            .size(24.dp)
+                            .clip(androidx.compose.foundation.shape.CircleShape)
+                            .background(MaterialTheme.colorScheme.surfaceVariant)
+                            .clickable { dpiText = "" },
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Text("✕", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                }
+                Spacer(Modifier.height(10.dp))
+                Box(
+                    Modifier
+                        .fillMaxWidth()
+                        .height(1.5.dp)
+                        .background(androidx.compose.ui.graphics.Color(0xFF8FA85F))
+                )
+                Spacer(Modifier.height(18.dp))
+                Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    DpiDialogButton("取消", Modifier.weight(1f)) { showDpi = false }
+                    DpiDialogButton("保存", Modifier.weight(1f)) {
+                        val n = dpiText.toIntOrNull()
+                        if (n != null && n in 200..1200) {
+                            val dpi = (widthPx * 160f / n).toInt()
+                            // 先释放旧的 override，再设新值；顺手更新备份，开机脚本才对得上
+                            suExec(
+                                "/system/bin/cmd window density reset; " +
+                                    "/system/bin/cmd window density $dpi; " +
+                                    "settings put secure fct_dpi_saved $dpi"
+                            )
+                        }
+                        showDpi = false
+                    }
+                }
+            }
+           }
+        }
+    }
+}
+
+@Composable
+private fun DpiDialogButton(text: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
+    Box(
+        modifier
+            .height(44.dp)
+            .clip(androidx.compose.foundation.shape.RoundedCornerShape(50))
+            .background(MaterialTheme.colorScheme.surfaceVariant)
+            .clickable(onClick = onClick),
+        contentAlignment = Alignment.Center
+    ) {
+        Text(
+            text,
+            style = MaterialTheme.typography.titleMedium,
+            fontWeight = FontWeight.Medium,
+            color = MaterialTheme.colorScheme.onSurface
+        )
+    }
+}
+
 /* ---------------- 系统桌面（全景虚拟屏） ---------------- */
 
 @Composable
 internal fun DesktopSection() {
     val ctx = LocalContext.current
     var on by remember { mutableStateOf(Prefs.getBool(ctx, "fct_desktop_on", false)) }
+    val gate = remember { com.panl.hook.plugin.tuner.ScopeGate.systemServer(ctx) }
     var num by remember { mutableIntStateOf(Prefs.getInt(ctx, "fct_desktop_num", 3)) }
+    var keepDpi by remember {
+        mutableStateOf(Prefs.getGlobalFloat(ctx, "fct_keep_density", 0f) > 0.5f)
+    }
 
     Column {
         PuiGroup(title = null) {
             PuiSwitchRow(
+                enabled = gate,
                 icon = null,
                 vector = com.panl.pui.PuiThreeSquares,
                 title = stringResource(R.string.desktop_enable),
                 subtitle = stringResource(R.string.desktop_enable_sub),
-                checked = on,
+                checked = on && gate,
                 onChange = {
                     on = it
                     Prefs.putGlobal(ctx, "fct_desktop_on", if (it) 1 else 0)
@@ -995,7 +1226,7 @@ internal fun DesktopSection() {
                 vector = com.panl.pui.PuiEqual,
                 label = stringResource(R.string.desktop_windows),
                 value = num,
-                enabled = on,
+                enabled = on && gate,
                 min = 2,
                 max = 5,
                 suffix = " 个",
@@ -1006,5 +1237,6 @@ internal fun DesktopSection() {
                 Prefs.putGlobal(ctx, "fct_desktop_num", it)
             }
         }
+
     }
 }

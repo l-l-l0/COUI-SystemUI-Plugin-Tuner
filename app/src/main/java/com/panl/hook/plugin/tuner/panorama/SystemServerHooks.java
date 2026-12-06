@@ -29,6 +29,31 @@ public final class SystemServerHooks {
     }
 
     public static void install(ClassLoader cl) {
+        // 保住开发者选项里的最小宽度（重启不被还原）
+        try {
+            Class<?> at2 = Class.forName("android.app.ActivityThread");
+            Object th2 = at2.getMethod("currentActivityThread").invoke(null);
+            android.content.Context c2 = th2 == null ? null
+                    : (android.content.Context) at2.getMethod("getSystemContext").invoke(th2);
+            if (c2 != null) {
+                DensityKeeper.bind(c2);
+                DensityKeeper.apply(c2);
+            }
+        } catch (Throwable ignored) {
+        }
+
+        // 心跳：system_server 本身就是设置提供者，直接写
+        try {
+            Class<?> at = Class.forName("android.app.ActivityThread");
+            Object th = at.getMethod("currentActivityThread").invoke(null);
+            android.content.Context c = th == null ? null
+                    : (android.content.Context) at.getMethod("getSystemContext").invoke(th);
+            if (c != null) {
+                android.provider.Settings.Global.putLong(c.getContentResolver(),
+                        "fct_hb_sys", System.currentTimeMillis() / 1000L);
+            }
+        } catch (Throwable ignored) {
+        }
         Class<?> util = Reflect.findClass(cl, UTIL);
         if (util == null) {
             Log.e("OplusPanoramaWorkBranchUtil not found", new Throwable("missing"));
@@ -67,6 +92,37 @@ public final class SystemServerHooks {
         Log.i("panorama branch hooks=" + n + " (tablet branch forced)");
 
         hookWindowLimit(cl);
+        hookDensity(cl);
+    }
+
+    /**
+     * 密度固化：DisplayManagerService 取强制密度时，若已被系统清成 0，
+     * 就返回用户备份过的值。比 App 执行 wm 命令可靠——不依赖 App 被拉起、也不依赖 root 命令。
+     */
+    private static void hookDensity(ClassLoader cl) {
+        int n = 0;
+        try {
+            Class<?> c = Class.forName("com.android.server.display.DisplayManagerService", false, cl);
+            for (java.lang.reflect.Method m : Reflect.methodsNamed(c, "getForcedDisplayDensityForUserLocked")) {
+                if (m.getReturnType() != int.class) continue;
+                try {
+                    XposedBridge.hookMethod(m, new XC_MethodHook() {
+                        @Override
+                        protected void afterHookedMethod(MethodHookParam param) {
+                            int v = (int) param.getResult();
+                            int fixed = DensityKeeper.hookDensity(v);
+                            if (fixed != v) param.setResult(fixed);
+                        }
+                    });
+                    n++;
+                } catch (Throwable t) {
+                    Log.e("hook density failed", t);
+                }
+            }
+        } catch (Throwable t) {
+            Log.e("hookDensity: class not found", t);
+        }
+        Log.i("density hooks=" + n);
     }
 
     /** Lift the hard two-task ceiling so WindowManager keeps three flexible tasks alive. */

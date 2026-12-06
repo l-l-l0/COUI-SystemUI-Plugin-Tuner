@@ -59,6 +59,13 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(b: Bundle?) {
         super.onCreate(b)
+        // 首次安装：所有功能开关默认关闭
+        com.panl.hook.plugin.tuner.FirstRun.apply(this)
+        // 每次重装后 WRITE_SECURE_SETTINGS 会被重置为拒绝，写设置会静默失败
+        // （表现为开关点了又弹回去），这里用 root 自动补一次。
+        Prefs.ensurePermissionAsync(this)
+        // 打开 App 时把当前 DPI 留档（供开机恢复）
+        runCatching { com.panl.hook.plugin.tuner.panorama.DensityKeeper.apply(this) }
         appliedLangAtCreate = com.panl.hook.plugin.tuner.ui.currentLangTag(this)
         enableEdgeToEdge()
         // 4D 振感：先探测线性马达支持的振动原语，再把 PUI 的触感接到它上面
