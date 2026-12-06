@@ -80,6 +80,41 @@ public class MainHook implements IXposedHookLoadPackage {
             }
             return;
         }
+        // 系统桌面：返回桌面那一层的预测性返回动画（从 Amalor 移植）。
+        // 桌面的 UI 类要等 Application 建好才初始化得动，所以挂到 callApplicationOnCreate 上再装。
+        if ("com.android.launcher".equals(lp.packageName) && lp.isFirstApplication) {
+            try {
+                XposedBridge.hookMethod(
+                        android.app.Instrumentation.class.getDeclaredMethod(
+                                "callApplicationOnCreate", android.app.Application.class),
+                        new XC_MethodHook() {
+                            @Override
+                            protected void afterHookedMethod(MethodHookParam param) {
+                                try {
+                                    Object app = param.args[0];
+                                    if (app instanceof android.app.Application
+                                            && "com.android.launcher".equals(
+                                                    ((android.app.Application) app).getPackageName())) {
+                                        com.panl.hook.plugin.tuner.amalor.LauncherHomePredictionHook.install(
+                                                ((android.app.Application) app).getClassLoader());
+                                        com.panl.hook.plugin.tuner.amalor.LauncherBadgeHooks.install(
+                                                ((android.app.Application) app).getClassLoader());
+                                    }
+                                } catch (Throwable t) {
+                                    XposedBridge.log("[FCT] launcher predictive hook failed: " + t);
+                                }
+                            }
+                        });
+            } catch (Throwable t) {
+                XposedBridge.log("[FCT] launcher bootstrap hook failed: " + t);
+            }
+            return;
+        }
+        // COE 移植：设置页美化（设置 / 无线设置 / 通知管理）
+        if (lp.isFirstApplication && isCoeSettings(lp.packageName)) {
+            installCoeSettings(lp);
+            return;
+        }
         // POP 实况照片（来自 X10PM-POP）：相机 / 相册两个进程
         if (com.revo.livephoto6s.hook.HookConfig.PKG_CAMERA.equals(lp.packageName)
                 || com.revo.livephoto6s.hook.HookConfig.PKG_GALLERY.equals(lp.packageName)) {
@@ -133,6 +168,12 @@ public class MainHook implements IXposedHookLoadPackage {
                 } catch (Throwable t) {
                     XposedBridge.log("[FCT] native back hooks failed: " + t);
                 }
+                // 屏幕指纹样式（从 COE 移植）
+                try {
+                    com.panl.hook.plugin.tuner.coe.CoeStockUdfpsIconHook.install(cl);
+                } catch (Throwable t) {
+                    XposedBridge.log("[FCT] coe udfps hook failed: " + t);
+                }
             }
             int ccFlag = -1;
             try {
@@ -156,6 +197,59 @@ public class MainHook implements IXposedHookLoadPackage {
         } catch (Throwable t) {
             XposedBridge.log("[FCT] fatal in handleLoadPackage");
             XposedBridge.log(t);
+        }
+    }
+
+    /* ------------------------- COE 移植 ------------------------- */
+
+    private static boolean isCoeSettings(String pkg) {
+        return "com.android.settings".equals(pkg)
+                || "com.oplus.wirelesssettings".equals(pkg)
+                || "com.oplus.notificationmanager".equals(pkg);
+    }
+
+    private static void installCoeSettings(XC_LoadPackage.LoadPackageParam lp) {
+        ClassLoader cl = lp.classLoader;
+        String pkg = lp.packageName;
+        try {
+            com.panl.hook.plugin.tuner.coe.CoeSettingsThemeUtilsHook.install(cl);
+        } catch (Throwable t) {
+            XposedBridge.log("[FCT] coe SettingsThemeUtils failed: " + t);
+        }
+        try {
+            com.panl.hook.plugin.tuner.coe.CoeAppInfoButtonHook.install(cl);
+        } catch (Throwable t) {
+            XposedBridge.log("[FCT] coe AppInfoButton failed: " + t);
+        }
+        try {
+            com.panl.hook.plugin.tuner.coe.CoeWifiButtonHook.install(cl);
+        } catch (Throwable t) {
+            XposedBridge.log("[FCT] coe WifiButton failed: " + t);
+        }
+        try {
+            com.panl.hook.plugin.tuner.coe.CoeCardHook.install(cl, pkg);
+        } catch (Throwable t) {
+            XposedBridge.log("[FCT] coe Card failed: " + t);
+        }
+        try {
+            com.panl.hook.plugin.tuner.coe.CoeListHook.install(cl);
+        } catch (Throwable t) {
+            XposedBridge.log("[FCT] coe List failed: " + t);
+        }
+        try {
+            com.panl.hook.plugin.tuner.coe.CoeOverscrollHook.install(cl, pkg);
+        } catch (Throwable t) {
+            XposedBridge.log("[FCT] coe Overscroll failed: " + t);
+        }
+        try {
+            com.panl.hook.plugin.tuner.coe.CoeSwitchHook.install(cl);
+        } catch (Throwable t) {
+            XposedBridge.log("[FCT] coe Switch failed: " + t);
+        }
+        try {
+            com.panl.hook.plugin.tuner.coe.CoeToolbarHook.install(cl);
+        } catch (Throwable t) {
+            XposedBridge.log("[FCT] coe Toolbar failed: " + t);
         }
     }
 

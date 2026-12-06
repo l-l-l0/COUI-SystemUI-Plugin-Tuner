@@ -1094,6 +1094,21 @@ internal fun MiscSection() {
     var dpiText by remember { mutableStateOf(curDp.toString()) }
     // 从 Amalor 移植：微信输入法跟随系统字体
     var wetypeFont by remember { mutableStateOf(Prefs.getBool(ctx, NativeOptions.K_WETYPE_FONT, false)) }
+    // 从 Amalor 移植：桌面角标跟随图标取色
+    var launcherDot by remember { mutableStateOf(Prefs.getBool(ctx, NativeOptions.K_LAUNCHER_DOT, false)) }
+    // 从 COE 移植：设置页美化 + 屏幕指纹样式
+    var coeCard by remember { mutableStateOf(coeFlag(ctx, "widget.enable_card_hook")) }
+    var coeList by remember { mutableStateOf(coeFlag(ctx, "widget.enable_list_title_color")) }
+    var coeSwitch by remember { mutableStateOf(coeFlag(ctx, "widget.enable_switch_hook")) }
+    var coeToolbar by remember { mutableStateOf(coeFlag(ctx, "widget.enable_toolbar_hook")) }
+    var coeOverscroll by remember { mutableStateOf(coeFlag(ctx, "widget.enable_overscroll_hook")) }
+    var coeButton by remember { mutableStateOf(coeFlag(ctx, "widget.enable_button_hook")) }
+    var coeThemeFix by remember {
+        mutableStateOf(coeFlag(ctx, "widget.enable_settings_static_wallpaper_icon_color_fix"))
+    }
+    var coeUdfps by remember { mutableStateOf(coeFlag(ctx, "systemui.enable_stock_udfps_icon")) }
+    var coeUdfpsRipple by remember { mutableStateOf(coeFlag(ctx, "systemui.enable_udfps_success_ripple")) }
+    var coeUdfpsHdr by remember { mutableStateOf(coeFlag(ctx, "systemui.use_hdr_udfps_press_effect")) }
 
     Column {
         PuiGroup(title = null) {
@@ -1135,6 +1150,127 @@ internal fun MiscSection() {
                 checked = wetypeFont,
                 onChange = {
                     if (writeFlag(ctx, NativeOptions.K_WETYPE_FONT, it)) wetypeFont = it
+                },
+                showDivider = false
+            )
+        }
+
+        Spacer(Modifier.height(20.dp))
+        PuiGroup(title = "系统桌面") {
+            PuiSwitchRow(
+                icon = null,
+                vector = com.panl.pui.PuiBrush4,
+                title = "角标跟随图标取色",
+                subtitle = "桌面小红点 / 数字角标改用图标主色的 Monet 配色（改完需重启桌面）",
+                checked = launcherDot,
+                onChange = {
+                    if (writeFlag(ctx, NativeOptions.K_LAUNCHER_DOT, it)) launcherDot = it
+                },
+                showDivider = false
+            )
+        }
+
+        Spacer(Modifier.height(20.dp))
+        PuiGroup(title = "设置页") {
+            PuiSwitchRow(
+                icon = null,
+                vector = com.panl.pui.PuiBrush4,
+                title = "卡片样式",
+                subtitle = "设置页卡片圆角 / 间距 / 目标项高亮（改完需重启设置）",
+                checked = coeCard,
+                onChange = { if (writeCoeFlag(ctx, "widget.enable_card_hook", it)) coeCard = it },
+                showDivider = true
+            )
+            PuiSwitchRow(
+                icon = null,
+                vector = com.panl.pui.PuiBrush4,
+                title = "列表标题取色",
+                subtitle = "列表项标题跟随系统强调色",
+                checked = coeList,
+                onChange = { if (writeCoeFlag(ctx, "widget.enable_list_title_color", it)) coeList = it },
+                showDivider = true
+            )
+            PuiSwitchRow(
+                icon = null,
+                vector = com.panl.pui.PuiBrush4,
+                title = "Material 开关",
+                subtitle = "设置页开关换成 Material 样式",
+                checked = coeSwitch,
+                onChange = { if (writeCoeFlag(ctx, "widget.enable_switch_hook", it)) coeSwitch = it },
+                showDivider = true
+            )
+            PuiSwitchRow(
+                icon = null,
+                vector = com.panl.pui.PuiBrush4,
+                title = "工具栏动效",
+                subtitle = "设置页大标题折叠 / 淡出 / 模糊",
+                checked = coeToolbar,
+                onChange = { if (writeCoeFlag(ctx, "widget.enable_toolbar_hook", it)) coeToolbar = it },
+                showDivider = true
+            )
+            PuiSwitchRow(
+                icon = null,
+                vector = com.panl.pui.PuiBrush4,
+                title = "关闭列表过度滚动",
+                subtitle = "设置页列表去掉拉伸回弹",
+                checked = coeOverscroll,
+                onChange = { if (writeCoeFlag(ctx, "widget.enable_overscroll_hook", it)) coeOverscroll = it },
+                showDivider = true
+            )
+            PuiSwitchRow(
+                icon = null,
+                vector = com.panl.pui.PuiBrush4,
+                title = "按钮胶囊化",
+                subtitle = "应用信息 / Wi-Fi 按钮改成胶囊样式",
+                checked = coeButton,
+                onChange = { if (writeCoeFlag(ctx, "widget.enable_button_hook", it)) coeButton = it },
+                showDivider = true
+            )
+            PuiSwitchRow(
+                icon = null,
+                vector = com.panl.pui.PuiBrush4,
+                title = "静态壁纸图标配色修复",
+                subtitle = "设置页在静态壁纸下强制跟随主题色",
+                checked = coeThemeFix,
+                onChange = {
+                    if (writeCoeFlag(ctx, "widget.enable_settings_static_wallpaper_icon_color_fix", it)) {
+                        coeThemeFix = it
+                    }
+                },
+                showDivider = false
+            )
+        }
+
+        Spacer(Modifier.height(20.dp))
+        PuiGroup(title = "屏幕指纹") {
+            PuiSwitchRow(
+                icon = null,
+                vector = com.panl.pui.PuiBrush4,
+                title = "原生指纹图标样式",
+                subtitle = "屏下指纹图标换成自绘样式（改完需重启系统界面）",
+                checked = coeUdfps,
+                onChange = { if (writeCoeFlag(ctx, "systemui.enable_stock_udfps_icon", it)) coeUdfps = it },
+                showDivider = true
+            )
+            PuiSwitchRow(
+                icon = null,
+                vector = com.panl.pui.PuiBrush4,
+                title = "解锁成功光晕",
+                subtitle = "指纹识别成功时放一圈光晕",
+                checked = coeUdfpsRipple,
+                onChange = {
+                    if (writeCoeFlag(ctx, "systemui.enable_udfps_success_ripple", it)) coeUdfpsRipple = it
+                },
+                showDivider = true
+            )
+            PuiSwitchRow(
+                icon = null,
+                vector = com.panl.pui.PuiBrush4,
+                title = "HDR 按压效果",
+                subtitle = "按下指纹区域时的高亮动画",
+                checked = coeUdfpsHdr,
+                onChange = {
+                    if (writeCoeFlag(ctx, "systemui.use_hdr_udfps_press_effect", it)) coeUdfpsHdr = it
                 },
                 showDivider = false
             )
@@ -1298,6 +1434,32 @@ internal fun DesktopSection() {
  */
 private fun writeFlag(ctx: android.content.Context, key: String, value: Boolean): Boolean {
     val ok = Prefs.putGlobal(ctx, key, if (value) 1 else 0)
+    if (!ok) {
+        Toast.makeText(
+            ctx,
+            "写入失败：缺少 WRITE_SECURE_SETTINGS 权限（请用 root 授权后重试）",
+            Toast.LENGTH_SHORT
+        ).show()
+    }
+    return ok
+}
+
+
+/**
+ * COE 移植功能的开关读写。
+ *
+ * COE 的配置键在 SharedPreferences 里带前缀（`widget.` / `systemui.`）并注册了无前缀别名，
+ * 各个 hook 读法不完全一样，所以这里同时写带前缀和不带前缀两个键。
+ */
+private fun coeFlag(ctx: android.content.Context, key: String): Boolean {
+    val alias = key.substringAfter('.', key)
+    return Prefs.getBool(ctx, "fct_coe_$key", false) || Prefs.getBool(ctx, "fct_coe_$alias", false)
+}
+
+private fun writeCoeFlag(ctx: android.content.Context, key: String, value: Boolean): Boolean {
+    val alias = key.substringAfter('.', key)
+    val v = if (value) 1 else 0
+    val ok = Prefs.putGlobal(ctx, "fct_coe_$key", v) && Prefs.putGlobal(ctx, "fct_coe_$alias", v)
     if (!ok) {
         Toast.makeText(
             ctx,

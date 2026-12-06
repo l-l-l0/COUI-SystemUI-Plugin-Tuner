@@ -16,13 +16,15 @@ public final class NativeOptions {
     public static final String K_BACK_PREDICTIVE = "fct_native_back_predictive";
     public static final String K_BACK_HAPTICS = "fct_native_back_haptics";
     public static final String K_WETYPE_FONT = "fct_wetype_system_font";
+    /** 桌面角标跟随图标取色（Amalor 的 launcher_colorful_notification_dot） */
+    public static final String K_LAUNCHER_DOT = "fct_launcher_colorful_dot";
 
     public static final String WETYPE_PKG = "com.tencent.wetype";
     /** 微信输入法自绘键盘加载的字体资源 */
     public static final String WETYPE_FONT_ASSET = "fonts/WE-Regular.ttf";
 
     public static final String[] ALL_KEYS = {
-            K_BACK_PANEL, K_BACK_PREDICTIVE, K_BACK_HAPTICS, K_WETYPE_FONT
+            K_BACK_PANEL, K_BACK_PREDICTIVE, K_BACK_HAPTICS, K_WETYPE_FONT, K_LAUNCHER_DOT
     };
 
     private NativeOptions() {

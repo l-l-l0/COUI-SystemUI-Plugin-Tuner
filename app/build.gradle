@@ -10,8 +10,8 @@ android {
         applicationId "com.panl.hook.plugin.tuner"
         minSdk 35
         targetSdk 37
-        versionCode 422
-        versionName "34.2"
+        versionCode 430
+        versionName "34.10"
     }
 
     compileOptions {
@@ -56,6 +56,11 @@ android {
     }
 }
 
+configurations.all {
+    // MCU 5.0.0-alpha07 声明的是 kotlin-stdlib 2.3.10，锁回本项目用的 2.2.20
+    resolutionStrategy.force 'org.jetbrains.kotlin:kotlin-stdlib:2.2.20'
+}
+
 dependencies {
     compileOnly files('libs/xposed-api-stubs.jar')
 
@@ -68,6 +73,9 @@ dependencies {
     implementation 'androidx.core:core-ktx:1.9.0'
     implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.9.4'
     implementation 'org.luckypray:dexkit:2.0.2'
+    // 桌面角标取色：Monet / MCU（Amalor 用的同一个库的 core 版）
+    // 用 5.0.0-alpha07：它的 minCompileSdk=1，不会把 compileSdk / AGP 版本要求顶上去
+    implementation 'com.materialkolor:material-color-utilities-android:5.0.0-alpha07'
     // 一镜到底无缝动画：源码不开源，用示例仓附带的 aar
     implementation files('libs/sharedview-kit-1.0.0.6.aar')
 }

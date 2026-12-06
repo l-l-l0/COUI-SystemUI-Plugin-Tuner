@@ -16,5 +16,11 @@
         <item>com.oplus.pscanvas</item>
         <!-- 微信输入法：跟随系统字体 -->
         <item>com.tencent.wetype</item>
+        <!-- 系统桌面：返回桌面那一层的预测性返回动画 + 角标取色 -->
+        <item>com.android.launcher</item>
+        <!-- 设置：COE 的设置页美化（Wi-Fi 按钮在无线设置里，通知管理同理） -->
+        <item>com.android.settings</item>
+        <item>com.oplus.wirelesssettings</item>
+        <item>com.oplus.notificationmanager</item>
     </string-array>
 </resources>

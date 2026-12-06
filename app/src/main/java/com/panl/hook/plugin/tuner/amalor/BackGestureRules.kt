@@ -20,6 +20,26 @@ internal object BackGestureRules {
 
     fun closingAlpha(progress: Float): Float =
         if (progress.isFinite()) (1f - 5f * progress.coerceIn(0f, 1f)).coerceIn(0f, 1f) else 1f
+
+    data class HomeFrame(val left: Float, val top: Float, val width: Float, val height: Float, val progress: Float)
+
+    /** 返回桌面那一层的预览窗口几何（Amalor / ONextBox，GPL-3.0）。 */
+    fun homePreview(width: Float, height: Float, progress: Float, edge: Int, deltaY: Float, margin: Float): HomeFrame? {
+        if (!width.isFinite() || !height.isFinite() || width <= 0f || height <= 0f ||
+            !progress.isFinite() || !deltaY.isFinite() || !margin.isFinite() || edge !in 0..1
+        ) return null
+        val bounded = progress.coerceIn(0f, 1f)
+        val eased = 1f - (1f - bounded) * (1f - bounded)
+        val scale = 1f - 0.15f * eased
+        val w = width * scale
+        val h = height * scale
+        val inset = margin.coerceIn(0f, minOf(width, height) * 0.075f)
+        val y = (kotlin.math.abs(deltaY) / (height * 0.5f)).coerceIn(0f, 1f)
+        val yEase = 1f - (1f - y) * (1f - y)
+        val shift = maxOf(0f, (height - h) * 0.5f - inset) * yEase * kotlin.math.sign(deltaY)
+        val left = if (edge == 1) eased * inset else width - w - eased * inset
+        return HomeFrame(left, (height - h) * 0.5f + shift, w, h, eased)
+    }
 }
 
 /** 按对象身份限定作用域的标准圆角写入，不能影响别的 transaction 的厂商行为。 */
