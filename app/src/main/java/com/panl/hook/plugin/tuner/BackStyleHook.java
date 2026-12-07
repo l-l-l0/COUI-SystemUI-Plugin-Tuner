@@ -309,38 +309,50 @@ public final class BackStyleHook {
 
     /** 由 MainHook 在系统界面进程里调用。 */
     private static void writeHeartbeat() {
-        for (int i = 0; i < 20; i++) {
-            try {
-                android.content.Context c = null;
-                try {
-                    Class<?> at = Class.forName("android.app.ActivityThread");
-                    Object th = at.getMethod("currentActivityThread").invoke(null);
-                    if (th != null) {
-                        c = (android.content.Context) at.getMethod("getSystemContext").invoke(th);
-                    }
-                } catch (Throwable ignored) {
-                }
-                if (c == null) {
+        // 绝对不能在主线程上等：install 跑在 handleLoadPackage（主线程）里，
+        // 这时 Application 还没建好、拿不到可写 Context，原来的同步重试是
+        // 20 × Thread.sleep(500) = 整整 10 秒卡死系统界面启动 —— 表现就是
+        // 「勾了模块作用域后，杀掉系统界面要等很久才回来」。
+        // 改成后台守护线程重试，主线程零等待。
+        Thread t = new Thread(new Runnable() {
+            @Override
+            public void run() {
+                for (int i = 0; i < 20; i++) {
                     try {
-                        Object app = Class.forName("android.app.AndroidAppHelper")
-                                .getMethod("currentApplication").invoke(null);
-                        c = (android.content.Context) app;
+                        android.content.Context c = null;
+                        try {
+                            Class<?> at = Class.forName("android.app.ActivityThread");
+                            Object th = at.getMethod("currentActivityThread").invoke(null);
+                            if (th != null) {
+                                c = (android.content.Context) at.getMethod("getSystemContext").invoke(th);
+                            }
+                        } catch (Throwable ignored) {
+                        }
+                        if (c == null) {
+                            try {
+                                Object app = Class.forName("android.app.AndroidAppHelper")
+                                        .getMethod("currentApplication").invoke(null);
+                                c = (android.content.Context) app;
+                            } catch (Throwable ignored) {
+                            }
+                        }
+                        if (c != null) {
+                            android.provider.Settings.Global.putLong(c.getContentResolver(),
+                                    "fct_hb_sui", System.currentTimeMillis() / 1000L);
+                            return;
+                        }
                     } catch (Throwable ignored) {
                     }
+                    try {
+                        Thread.sleep(500L);
+                    } catch (InterruptedException e) {
+                        return;
+                    }
                 }
-                if (c != null) {
-                    android.provider.Settings.Global.putLong(c.getContentResolver(),
-                            "fct_hb_sui", System.currentTimeMillis() / 1000L);
-                    return;
-                }
-            } catch (Throwable ignored) {
             }
-            try {
-                Thread.sleep(500L);
-            } catch (InterruptedException e) {
-                return;
-            }
-        }
+        }, "fct-hb-sui");
+        t.setDaemon(true);
+        t.start();
     }
 
     public static void install(XC_LoadPackage.LoadPackageParam lpp) {

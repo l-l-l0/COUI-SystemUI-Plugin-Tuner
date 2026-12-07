@@ -65,6 +65,15 @@ public class MainHook implements IXposedHookLoadPackage {
     private static Object sMixCache;
     private static int sMixKey = Integer.MIN_VALUE;
 
+    /** 启动各阶段耗时（排查「杀掉系统界面后重启很慢」用）。 */
+    private static long sT;
+
+    private static void mark(String what) {
+        long now = android.os.SystemClock.elapsedRealtime();
+        XposedBridge.log("[FCT-T] " + what + " +" + (now - sT) + "ms");
+        sT = now;
+    }
+
     @Override
     public void handleLoadPackage(XC_LoadPackage.LoadPackageParam lp) {
         if (lp == null || lp.packageName == null) {
@@ -162,22 +171,37 @@ public class MainHook implements IXposedHookLoadPackage {
         try {
             ClassLoader cl = lp.classLoader;
             sCl = cl;
+            sT = android.os.SystemClock.elapsedRealtime();
             int ok = 0;
             ok += hookAppCtx() ? 1 : 0;
+            mark("hookAppCtx");
             ok += hookCtor(cl) ? 1 : 0;
+            mark("hookCtor");
             ok += hookScrim(cl) ? 1 : 0;
+            mark("hookScrim");
             ok += hookBlurProxy(cl) ? 1 : 0;
+            mark("hookBlurProxy");
             ok += hookBlurRadius(cl) ? 1 : 0;
+            mark("hookBlurRadius");
             ok += hookScrimView(cl) ? 1 : 0;
+            mark("hookScrimView");
             ok += hookFallbackColor(cl) ? 1 : 0;
+            mark("hookFallbackColor");
             ok += hookDimEffect(cl) ? 1 : 0;
+            mark("hookDimEffect");
             ok += hookDraw(cl) ? 1 : 0;
+            mark("hookDraw");
             ok += hookMix(cl) ? 1 : 0;
+            mark("hookMix");
             ok += hookCustomRowView(cl) ? 1 : 0;
+            mark("hookCustomRowView");
             ok += hookMetaBall(cl) ? 1 : 0;
+            mark("hookMetaBall");
             ok += hookMaterialColor(cl) ? 1 : 0;
+            mark("hookMaterialColor");
             // 侧滑返回胶囊：整套从 BackStyleMod 6.5 移植（自带 Oplus / AOSP 两条路）
             BackStyleHook.install(lp);
+            mark("BackStyleHook");
             // 原生返回面板 + 原生预测性返回动画（从 Amalor 移植，只装 SystemUI 主进程）
             if (PKG.equals(lp.packageName)) {
                 try {
@@ -185,12 +209,14 @@ public class MainHook implements IXposedHookLoadPackage {
                 } catch (Throwable t) {
                     XposedBridge.log("[FCT] native back hooks failed: " + t);
                 }
+                mark("NativeBackHooks");
                 // 屏幕指纹样式（从 COE 移植）
                 try {
                     com.panl.hook.plugin.tuner.coe.CoeStockUdfpsIconHook.install(cl);
                 } catch (Throwable t) {
                     XposedBridge.log("[FCT] coe udfps hook failed: " + t);
                 }
+                mark("CoeStockUdfps");
             }
             int ccFlag = -1;
             try {
@@ -202,6 +228,7 @@ public class MainHook implements IXposedHookLoadPackage {
             } catch (Throwable ignore) {
             }
             XposedBridge.log("[FCT] v15 installed " + ok + "/13 + build8.3 cc=" + ccFlag);
+            mark("ccFlagRead");
             // 控制中心磁贴拖拽/缩放（从 Yamada 合并过来），挂在同一个 SystemUI 进程里
             XposedBridge.log("[FCT] cc begin build8.3");
             try {
@@ -211,6 +238,7 @@ public class MainHook implements IXposedHookLoadPackage {
             } catch (Throwable t) {
                 XposedBridge.log("[FCT] cc failed: " + android.util.Log.getStackTraceString(t));
             }
+            mark("ControlCentre");
         } catch (Throwable t) {
             XposedBridge.log("[FCT] fatal in handleLoadPackage");
             XposedBridge.log(t);
