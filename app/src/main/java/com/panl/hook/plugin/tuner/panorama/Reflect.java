@@ -71,6 +71,49 @@ final class Reflect {
         return count;
     }
 
+    /**
+     * 同 hookByName，但结果只在总开关打开时生效（运行时判断，1 秒缓存）。
+     * 全景虚拟屏那批分支判定方法在 system_server 里被高频调用，不能装 hook 时读设置，
+     * 只能每次回调时再读——这就是上游 38.5「部分设备全景虚拟屏不生效」的修法。
+     */
+    static int hookByNameGated(Class<?> clazz, String name, Class<?> firstParam, final Object result) {
+        if (clazz == null) {
+            return 0;
+        }
+        int count = 0;
+        for (Method m : clazz.getDeclaredMethods()) {
+            if (!m.getName().equals(name) || Modifier.isAbstract(m.getModifiers())) {
+                continue;
+            }
+            Class<?>[] ps = m.getParameterTypes();
+            if (firstParam != null) {
+                if (ps.length < 1 || !firstParam.isAssignableFrom(ps[0])) {
+                    continue;
+                }
+            } else if (ps.length != 0) {
+                continue;
+            }
+            if (m.getReturnType() != boolean.class) {
+                continue;
+            }
+            try {
+                XposedBridge.hookMethod(m, new XC_MethodHook() {
+                    @Override
+                    protected void afterHookedMethod(MethodHookParam param) {
+                        if (!Prefs.enabledCached()) {
+                            return;
+                        }
+                        param.setResult(result);
+                    }
+                });
+                count++;
+            } catch (Throwable t) {
+                Log.e("hook " + name + " failed", t);
+            }
+        }
+        return count;
+    }
+
     /** Hook by exact name + parameter list, forcing a boolean result. */
     static boolean hookBool(Class<?> clazz, String name, Object result, Class<?>... params) {
         if (clazz == null) {

@@ -38,6 +38,27 @@ public final class Prefs {
         }
     }
 
+    /**
+     * 带 1 秒缓存的开关读取，给「装 hook 时无条件、运行时再判断」的钩子用。
+     * 这些钩子在系统里调用极其频繁，每次都走 Settings.Global 会拖慢 WM。
+     * 读失败时按「开」处理，避免把功能锁死。
+     */
+    private static long sLastCheck = -1000L;
+    private static boolean sCached = true;
+
+    public static boolean enabledCached() {
+        long now = android.os.SystemClock.elapsedRealtime();
+        if (now - sLastCheck > 1000L) {
+            sLastCheck = now;
+            try {
+                sCached = enabled();
+            } catch (Throwable t) {
+                sCached = true;
+            }
+        }
+        return sCached;
+    }
+
     static boolean getBool(String key, boolean def) {
         ContentResolver cr = resolver();
         if (cr == null) return def;

@@ -29,31 +29,9 @@ public final class SystemServerHooks {
     }
 
     public static void install(ClassLoader cl) {
-        // 保住开发者选项里的最小宽度（重启不被还原）
-        try {
-            Class<?> at2 = Class.forName("android.app.ActivityThread");
-            Object th2 = at2.getMethod("currentActivityThread").invoke(null);
-            android.content.Context c2 = th2 == null ? null
-                    : (android.content.Context) at2.getMethod("getSystemContext").invoke(th2);
-            if (c2 != null) {
-                DensityKeeper.bind(c2);
-                DensityKeeper.apply(c2);
-            }
-        } catch (Throwable ignored) {
-        }
-
-        // 心跳：system_server 本身就是设置提供者，直接写
-        try {
-            Class<?> at = Class.forName("android.app.ActivityThread");
-            Object th = at.getMethod("currentActivityThread").invoke(null);
-            android.content.Context c = th == null ? null
-                    : (android.content.Context) at.getMethod("getSystemContext").invoke(th);
-            if (c != null) {
-                android.provider.Settings.Global.putLong(c.getContentResolver(),
-                        "fct_hb_sys", System.currentTimeMillis() / 1000L);
-            }
-        } catch (Throwable ignored) {
-        }
+        // 上游 38.5：不再在装 hook 时读开关（部分设备这时读不到 Settings.Global，
+        // 开关明明开着 hook 却没装，表现为「全景虚拟屏完全不生效」）。
+        // 改为无条件安装，开关在每个回调里运行时判断（Prefs.enabledCached，1 秒缓存）。
         Class<?> util = Reflect.findClass(cl, UTIL);
         if (util == null) {
             Log.e("OplusPanoramaWorkBranchUtil not found", new Throwable("missing"));
@@ -63,15 +41,15 @@ public final class SystemServerHooks {
         int n = 0;
 
         // Pretend the tablet panorama branch is available ...
-        n += Reflect.hookByName(util, "hasTabletPanoramaWorkFeature", null, Boolean.TRUE);
-        n += Reflect.hookByName(util, "hasPanoramaWorkFeature", null, Boolean.TRUE);
-        n += Reflect.hookByName(util, "isPanoramaWorkBranchEnable", null, Boolean.TRUE);
-        n += Reflect.hookByName(util, "isPanoramaWorkBranchExcludeSmallDevice", null, Boolean.TRUE);
+        n += Reflect.hookByNameGated(util, "hasTabletPanoramaWorkFeature", null, Boolean.TRUE);
+        n += Reflect.hookByNameGated(util, "hasPanoramaWorkFeature", null, Boolean.TRUE);
+        n += Reflect.hookByNameGated(util, "isPanoramaWorkBranchEnable", null, Boolean.TRUE);
+        n += Reflect.hookByNameGated(util, "isPanoramaWorkBranchExcludeSmallDevice", null, Boolean.TRUE);
 
         // ... and keep the phone/foldable branch off, otherwise the 2-window cap kicks in.
-        n += Reflect.hookByName(util, "hasFoldPanoramaWorkFeature", null, Boolean.FALSE);
-        n += Reflect.hookByName(util, "isFoldPanoramaWorkEnable", null, Boolean.FALSE);
-        n += Reflect.hookByName(util, "isPanoramaWorkBranchForSmallDevice", null, Boolean.FALSE);
+        n += Reflect.hookByNameGated(util, "hasFoldPanoramaWorkFeature", null, Boolean.FALSE);
+        n += Reflect.hookByNameGated(util, "isFoldPanoramaWorkEnable", null, Boolean.FALSE);
+        n += Reflect.hookByNameGated(util, "isPanoramaWorkBranchForSmallDevice", null, Boolean.FALSE);
 
         for (Method m : Reflect.methodsNamed(util, "isPanoramaForcedDisable")) {
             if (m.getReturnType() == boolean.class) {
@@ -92,37 +70,6 @@ public final class SystemServerHooks {
         Log.i("panorama branch hooks=" + n + " (tablet branch forced)");
 
         hookWindowLimit(cl);
-        hookDensity(cl);
-    }
-
-    /**
-     * 密度固化：DisplayManagerService 取强制密度时，若已被系统清成 0，
-     * 就返回用户备份过的值。比 App 执行 wm 命令可靠——不依赖 App 被拉起、也不依赖 root 命令。
-     */
-    private static void hookDensity(ClassLoader cl) {
-        int n = 0;
-        try {
-            Class<?> c = Class.forName("com.android.server.display.DisplayManagerService", false, cl);
-            for (java.lang.reflect.Method m : Reflect.methodsNamed(c, "getForcedDisplayDensityForUserLocked")) {
-                if (m.getReturnType() != int.class) continue;
-                try {
-                    XposedBridge.hookMethod(m, new XC_MethodHook() {
-                        @Override
-                        protected void afterHookedMethod(MethodHookParam param) {
-                            int v = (int) param.getResult();
-                            int fixed = DensityKeeper.hookDensity(v);
-                            if (fixed != v) param.setResult(fixed);
-                        }
-                    });
-                    n++;
-                } catch (Throwable t) {
-                    Log.e("hook density failed", t);
-                }
-            }
-        } catch (Throwable t) {
-            Log.e("hookDensity: class not found", t);
-        }
-        Log.i("density hooks=" + n);
     }
 
     /** Lift the hard two-task ceiling so WindowManager keeps three flexible tasks alive. */
@@ -340,6 +287,8 @@ public final class SystemServerHooks {
      * The real cap for how many small windows can coexist is getMaxWinNum(scenario), not
      * getMaxFlexibleTaskNum (that one governs canvas panes). LuckyTool hooks exactly this.
      */
+    private static int sLastMaxWinNum = Integer.MIN_VALUE;
+
     private static void hookMaxWinNum(ClassLoader cl) {
         Class<?> fwms = Reflect.findClass(cl, "com.android.server.wm.FlexibleWindowManagerService");
         if (fwms == null) {
@@ -355,7 +304,7 @@ public final class SystemServerHooks {
                     @Override
                     protected void afterHookedMethod(MethodHookParam param) {
                         // 总开关在运行时判断：装 hook 时可能读不到设置，这里一定读得到
-                        if (!Prefs.enabled()) {
+                        if (!Prefs.enabledCached()) {
                             return;
                         }
                         if (!Prefs.getBool("float", true)) {
@@ -364,8 +313,12 @@ public final class SystemServerHooks {
                         int want = Prefs.getInt("num", 3);
                         Object r = param.getResult();
                         param.setResult(want);
-                        Log.i("getMaxWinNum scenario=" + param.args[0]
-                                + " " + r + " -> " + want);
+                        // 这个方法每帧都会被调，只有值变了才写日志，否则刷爆日志
+                        if (want != sLastMaxWinNum) {
+                            sLastMaxWinNum = want;
+                            Log.i("getMaxWinNum scenario=" + param.args[0]
+                                    + " " + r + " -> " + want);
+                        }
                     }
                 });
                 n++;

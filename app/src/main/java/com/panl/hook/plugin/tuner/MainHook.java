@@ -70,6 +70,8 @@ public class MainHook implements IXposedHookLoadPackage {
         if (lp == null || lp.packageName == null) {
             return;
         }
+        // 上游 38.5：第一行就留痕，排查「模块到底有没有被注入」时不用猜。
+        XposedBridge.log("[FCT] MainHook entered: " + lp.packageName);
         // 微信输入法：自绘键盘跟随系统字体（从 Amalor 移植）
         if (com.panl.hook.plugin.tuner.amalor.NativeOptions.WETYPE_PKG.equals(lp.packageName)
                 && lp.isFirstApplication) {
@@ -122,16 +124,31 @@ public class MainHook implements IXposedHookLoadPackage {
             return;
         }
         // 系统桌面（全景虚拟屏）：system_server 与多窗口进程
+        // 上游 38.5：不再按开关决定装不装 hook——部分设备在 handleLoadPackage 时读不到
+        // Settings.Global，开关开着也装不上，表现为「全景虚拟屏不生效」。改为无条件安装，
+        // 开关由 panorama 包里的回调运行时判断。
         if ("android".equals(lp.packageName) || "system".equals(lp.packageName)) {
-            if (com.panl.hook.plugin.tuner.panorama.Prefs.enabled()) {
-                com.panl.hook.plugin.tuner.panorama.SystemServerHooks.install(lp.classLoader);
+            boolean on;
+            try {
+                on = com.panl.hook.plugin.tuner.panorama.Prefs.enabled();
+            } catch (Throwable t) {
+                on = false;
             }
+            XposedBridge.log("[FCT] MainHook: system branch, prefs.enabled=" + on
+                    + " -> install hooks anyway");
+            com.panl.hook.plugin.tuner.panorama.SystemServerHooks.install(lp.classLoader);
             return;
         }
         if ("com.oplus.pscanvas".equals(lp.packageName)) {
-            if (com.panl.hook.plugin.tuner.panorama.Prefs.enabled()) {
-                com.panl.hook.plugin.tuner.panorama.ContainerHooks.install(lp.classLoader);
+            boolean on;
+            try {
+                on = com.panl.hook.plugin.tuner.panorama.Prefs.enabled();
+            } catch (Throwable t) {
+                on = false;
             }
+            XposedBridge.log("[FCT] MainHook: psc anvas, prefs.enabled=" + on
+                    + " -> install container hooks");
+            com.panl.hook.plugin.tuner.panorama.ContainerHooks.install(lp.classLoader);
             return;
         }
         if (!PKG.equals(lp.packageName) && !PKG_PLUGINS.equals(lp.packageName)) {

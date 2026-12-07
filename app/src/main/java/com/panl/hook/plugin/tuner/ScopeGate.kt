@@ -11,7 +11,6 @@ import android.content.Context
 object ScopeGate {
 
     const val HB_SUI = "fct_hb_sui"
-    const val HB_SYS = "fct_hb_sys"
 
     private const val FRESH_MS = 15 * 60 * 1000L
 
@@ -55,8 +54,7 @@ object ScopeGate {
     fun pkg(ctx: Context, name: String): Boolean = true
 
     /** 相机/相册没有自己的心跳，用全局任一心跳当"模块在跑"的代理。 */
-    private fun anyAlive(ctx: Context): Boolean =
-        fresh(ctx, HB_SUI) || fresh(ctx, HB_SYS)
+    private fun anyAlive(ctx: Context): Boolean = fresh(ctx, HB_SUI)
 
     enum class State { READY, NOT_ENABLED, NOT_SCOPED, NOT_OPTIMIZED, NEED_REBOOT }
 
