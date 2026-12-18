@@ -21,7 +21,7 @@
     <string name="about_anim_no">Không được hỗ trợ trên thiết bị này, dùng chuyển cảnh hệ thống</string>
     <string name="about_repo">Trang dự án</string>
     <string name="about_repo_copied">Đã sao chép liên kết</string>
-    <string name="about_repo_sub">github.com/sakurakingfifth-debug/COUI-SystemUI-Plugin-Tuner</string>
+    <string name="about_repo_sub">github.com/l-l-l0/COUI-SystemUI-Plugin-Tuner</string>
     <string name="about_scope">Phạm vi</string>
     <string name="about_scope_text" formatted="false">Bốn tiến trình: System UI / plugin System UI / Camera / Thư viện. Hãy tích chọn tất cả trong LSPosed, nếu không tính năng sẽ không áp dụng.</string>
     <string name="about_back">Quay lại</string>

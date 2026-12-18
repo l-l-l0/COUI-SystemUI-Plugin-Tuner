@@ -21,7 +21,7 @@
     <string name="about_anim_no">Na tomto zařízení není podporováno, použije se systémový přechod</string>
     <string name="about_repo">Stránka projektu</string>
     <string name="about_repo_copied">Odkaz zkopírován</string>
-    <string name="about_repo_sub">github.com/sakurakingfifth-debug/COUI-SystemUI-Plugin-Tuner</string>
+    <string name="about_repo_sub">github.com/l-l-l0/COUI-SystemUI-Plugin-Tuner</string>
     <string name="about_scope">Rozsah</string>
     <string name="about_scope_text" formatted="false">Čtyři procesy: System UI / plugin System UI / Fotoaparát / Galerie. Zaškrtněte všechny v LSPosed, jinak se funkce neprojeví.</string>
     <string name="about_back">Zpět</string>

@@ -21,7 +21,7 @@
     <string name="about_anim_no">इस डिवाइस पर समर्थित नहीं, सिस्टम ट्रांज़िशन इस्तेमाल होता है</string>
     <string name="about_repo">प्रोजेक्ट पेज</string>
     <string name="about_repo_copied">लिंक कॉपी हो गया</string>
-    <string name="about_repo_sub">github.com/sakurakingfifth-debug/COUI-SystemUI-Plugin-Tuner</string>
+    <string name="about_repo_sub">github.com/l-l-l0/COUI-SystemUI-Plugin-Tuner</string>
     <string name="about_scope">दायरा</string>
     <string name="about_scope_text" formatted="false">चार प्रोसेस: System UI / System UI प्लगिन / कैमरा / गैलरी। LSPosed में सभी को चुनें, वरना सुविधाएँ लागू नहीं होंगी।</string>
     <string name="about_back">वापस</string>

@@ -21,7 +21,7 @@
     <string name="about_anim_no">Stöds inte på den här enheten, systemets övergång används</string>
     <string name="about_repo">Projektsida</string>
     <string name="about_repo_copied">Länk kopierad</string>
-    <string name="about_repo_sub">github.com/sakurakingfifth-debug/COUI-SystemUI-Plugin-Tuner</string>
+    <string name="about_repo_sub">github.com/l-l-l0/COUI-SystemUI-Plugin-Tuner</string>
     <string name="about_scope">Omfattning</string>
     <string name="about_scope_text" formatted="false">Fyra processer: System-UI / System-UI-plugin / Kamera / Galleri. Markera alla i LSPosed, annars fungerar inte funktionerna.</string>
     <string name="about_back">Tillbaka</string>

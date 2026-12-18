@@ -21,7 +21,7 @@
     <string name="about_anim_no">Не підтримується на цьому пристрої, використовується системний перехід</string>
     <string name="about_repo">Сторінка проєкту</string>
     <string name="about_repo_copied">Посилання скопійовано</string>
-    <string name="about_repo_sub">github.com/sakurakingfifth-debug/COUI-SystemUI-Plugin-Tuner</string>
+    <string name="about_repo_sub">github.com/l-l-l0/COUI-SystemUI-Plugin-Tuner</string>
     <string name="about_scope">Область дії</string>
     <string name="about_scope_text" formatted="false">Чотири процеси: System UI / плагін System UI / Камера / Галерея. Позначте всі в LSPosed, інакше функції не застосуються.</string>
     <string name="about_back">Назад</string>

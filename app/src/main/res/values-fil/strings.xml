@@ -21,7 +21,7 @@
     <string name="about_anim_no">Hindi suportado sa device na ito, transition ng system ang gagamitin</string>
     <string name="about_repo">Pahina ng proyekto</string>
     <string name="about_repo_copied">Nakopya ang link</string>
-    <string name="about_repo_sub">github.com/sakurakingfifth-debug/COUI-SystemUI-Plugin-Tuner</string>
+    <string name="about_repo_sub">github.com/l-l-l0/COUI-SystemUI-Plugin-Tuner</string>
     <string name="about_scope">Saklaw</string>
     <string name="about_scope_text" formatted="false">Apat na proseso: System UI / plugin ng System UI / Camera / Gallery. I-check lahat sa LSPosed, kung hindi ay hindi gagana ang mga feature.</string>
     <string name="about_back">Bumalik</string>

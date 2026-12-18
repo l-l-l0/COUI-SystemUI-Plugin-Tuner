@@ -21,7 +21,7 @@
     <string name="about_anim_no">อุปกรณ์นี้ไม่รองรับ จะใช้ทรานซิชันของระบบ</string>
     <string name="about_repo">หน้าโปรเจกต์</string>
     <string name="about_repo_copied">คัดลอกลิงก์แล้ว</string>
-    <string name="about_repo_sub">github.com/sakurakingfifth-debug/COUI-SystemUI-Plugin-Tuner</string>
+    <string name="about_repo_sub">github.com/l-l-l0/COUI-SystemUI-Plugin-Tuner</string>
     <string name="about_scope">ขอบเขต</string>
     <string name="about_scope_text" formatted="false">สี่โปรเซส: System UI / ปลั๊กอิน System UI / กล้อง / แกลเลอรี โปรดติ๊กทั้งหมดใน LSPosed ไม่เช่นนั้นฟีเจอร์จะไม่ทำงาน</string>
     <string name="about_back">ย้อนกลับ</string>

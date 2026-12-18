@@ -21,7 +21,7 @@
     <string name="about_anim_no">Not supported on this device, falls back to the system transition</string>
     <string name="about_repo">Project page</string>
     <string name="about_repo_copied">Link copied</string>
-    <string name="about_repo_sub">github.com/sakurakingfifth-debug/COUI-SystemUI-Plugin-Tuner</string>
+    <string name="about_repo_sub">github.com/l-l-l0/COUI-SystemUI-Plugin-Tuner</string>
     <string name="about_scope">Scope</string>
     <string name="about_scope_text" formatted="false">Four processes: System UI / System UI plugin / Camera / Gallery. Make sure all of them are checked in LSPosed, otherwise the matching features will not work.</string>
     <string name="about_back">Back</string>
@@ -127,4 +127,16 @@
     <string name="lang_follow">Follow system language</string>
     <string name="lang_title">Language</string>
     <string name="lang_hint">The app will refresh once after you pick a language</string>
+    <string name="entry_haptic">Vibration</string>
+    <string name="sub_entry_haptic">Touch, notification and ringtone strength</string>
+    <string name="grp_haptic">Vibration strength</string>
+    <string name="grp_stack">Recents</string>
+    <string name="haptic_touch_ms">Touch vibration duration</string>
+    <string name="haptic_stack_ms">Swipe vibration duration</string>
+    <string name="haptic_stack_on">Vibrate when swiping in stacked Recents</string>
+    <string name="haptic_master">Enable haptics boost</string>
+    <string name="haptic_master_sub">Tip from Asan: stronger vibration is not always better — the right amount is best</string>
+    <string name="haptic_touch">Touch strength</string>
+    <string name="haptic_notify">Notification strength</string>
+    <string name="haptic_ring">Ringtone strength</string>
 </resources>

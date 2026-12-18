@@ -21,7 +21,7 @@
     <string name="about_anim_no">Tidak didukung di perangkat ini, memakai transisi sistem</string>
     <string name="about_repo">Halaman proyek</string>
     <string name="about_repo_copied">Tautan disalin</string>
-    <string name="about_repo_sub">github.com/sakurakingfifth-debug/COUI-SystemUI-Plugin-Tuner</string>
+    <string name="about_repo_sub">github.com/l-l-l0/COUI-SystemUI-Plugin-Tuner</string>
     <string name="about_scope">Cakupan</string>
     <string name="about_scope_text" formatted="false">Empat proses: System UI / plugin System UI / Kamera / Galeri. Centang semuanya di LSPosed, jika tidak fitur tidak akan berlaku.</string>
     <string name="about_back">Kembali</string>

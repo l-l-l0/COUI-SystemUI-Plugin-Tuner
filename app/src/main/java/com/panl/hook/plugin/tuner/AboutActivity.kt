@@ -59,7 +59,7 @@ class AboutActivity : ComponentActivity() {
     }
 }
 
-private const val REPO_URL = "https://github.com/sakurakingfifth-debug/COUI-SystemUI-Plugin-Tuner"
+private const val REPO_URL = "https://github.com/l-l-l0/COUI-SystemUI-Plugin-Tuner"
 
 @Composable
 private fun AboutScreen(onBack: () -> Unit) {

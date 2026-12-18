@@ -21,7 +21,7 @@
     <string name="about_anim_no">Nieobsługiwana na tym urządzeniu, używane jest przejście systemowe</string>
     <string name="about_repo">Strona projektu</string>
     <string name="about_repo_copied">Link skopiowany</string>
-    <string name="about_repo_sub">github.com/sakurakingfifth-debug/COUI-SystemUI-Plugin-Tuner</string>
+    <string name="about_repo_sub">github.com/l-l-l0/COUI-SystemUI-Plugin-Tuner</string>
     <string name="about_scope">Zakres</string>
     <string name="about_scope_text" formatted="false">Cztery procesy: System UI / wtyczka System UI / Aparat / Galeria. Zaznacz wszystkie w LSPosed, inaczej funkcje nie zadziałają.</string>
     <string name="about_back">Wstecz</string>

@@ -21,7 +21,7 @@
     <string name="about_anim_no">មិនគាំទ្រនៅលើឧបករណ៍នេះ, ប្រើការផ្លាស់ប្តូរប្រព័ន្ធ</string>
     <string name="about_repo">ទំព័រគម្រោង</string>
     <string name="about_repo_copied">បានចម្លងតំណ</string>
-    <string name="about_repo_sub">github.com/sakurakingfifth-debug/COUI-SystemUI-Plugin-Tuner</string>
+    <string name="about_repo_sub">github.com/l-l-l0/COUI-SystemUI-Plugin-Tuner</string>
     <string name="about_scope">វិសាលភាព</string>
     <string name="about_scope_text" formatted="false">ដំណើរការបួន: System UI / កម្មវិធីបន្ថែម System UI / កាមេរ៉ា / វិចិត្រសាល។ សូមធីកទាំងអស់ក្នុង LSPosed បើមិនដូច្នេះមុខងារនឹងមិនដំណើរការ។</string>
     <string name="about_back">ត្រឡប់</string>

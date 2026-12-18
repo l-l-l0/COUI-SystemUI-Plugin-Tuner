@@ -21,7 +21,7 @@
     <string name="about_anim_no">ဤစက်တွင် မပံ့ပိုးပါ၊ စနစ် transition ကို သုံးမည်</string>
     <string name="about_repo">ပရောဂျက်စာမျက်နှာ</string>
     <string name="about_repo_copied">လင့်ကို ကူးယူပြီး</string>
-    <string name="about_repo_sub">github.com/sakurakingfifth-debug/COUI-SystemUI-Plugin-Tuner</string>
+    <string name="about_repo_sub">github.com/l-l-l0/COUI-SystemUI-Plugin-Tuner</string>
     <string name="about_scope">သက်ရောက်မှုအပိုင်းအခြား</string>
     <string name="about_scope_text" formatted="false">ပရိုစက်လေးခု: System UI / System UI ပလပ်ဂင် / ကင်မရာ / ဓာတ်ပုံပြခန်း။ LSPosed တွင် အားလုံးကို အမှတ်ခြစ်ပါ၊ မဟုတ်ပါက လုပ်ဆောင်ချက်များ အလုပ်မလုပ်ပါ။</string>
     <string name="about_back">နောက်သို့</string>

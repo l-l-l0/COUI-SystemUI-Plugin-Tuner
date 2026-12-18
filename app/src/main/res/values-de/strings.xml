@@ -21,7 +21,7 @@
     <string name="about_anim_no">Auf diesem Gerät nicht unterstützt, es greift der Systemübergang</string>
     <string name="about_repo">Projektseite</string>
     <string name="about_repo_copied">Link kopiert</string>
-    <string name="about_repo_sub">github.com/sakurakingfifth-debug/COUI-SystemUI-Plugin-Tuner</string>
+    <string name="about_repo_sub">github.com/l-l-l0/COUI-SystemUI-Plugin-Tuner</string>
     <string name="about_scope">Bereich</string>
     <string name="about_scope_text" formatted="false">Vier Prozesse: System-UI / System-UI-Plugin / Kamera / Galerie. In LSPosed müssen alle angehakt sein, sonst greifen die Funktionen nicht.</string>
     <string name="about_back">Zurück</string>

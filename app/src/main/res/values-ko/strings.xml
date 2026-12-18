@@ -21,7 +21,7 @@
     <string name="about_anim_no">이 기기는 지원하지 않아 시스템 기본 전환으로 동작합니다</string>
     <string name="about_repo">프로젝트 주소</string>
     <string name="about_repo_copied">링크를 복사했습니다</string>
-    <string name="about_repo_sub">github.com/sakurakingfifth-debug/COUI-SystemUI-Plugin-Tuner</string>
+    <string name="about_repo_sub">github.com/l-l-l0/COUI-SystemUI-Plugin-Tuner</string>
     <string name="about_scope">적용 범위</string>
     <string name="about_scope_text" formatted="false">시스템 UI / 시스템 UI 플러그인 / 카메라 / 갤러리 4개 프로세스입니다. LSPosed에서 모두 체크되어 있는지 확인하세요. 체크가 없으면 해당 기능은 동작하지 않습니다.</string>
     <string name="about_back">뒤로</string>

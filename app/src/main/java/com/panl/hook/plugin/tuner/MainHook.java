@@ -119,6 +119,13 @@ public class MainHook implements IXposedHookLoadPackage {
             } catch (Throwable t) {
                 XposedBridge.log("[FCT] launcher bootstrap hook failed: " + t);
             }
+            // 上游 41.1：最近任务堆叠模式左右滑补振动（本分支的桌面分支会提前 return，
+            // 上游单独的 launcher 分支走不到，所以在这里一并安装）
+            try {
+                com.panl.hook.plugin.tuner.launcher.LauncherStackHaptic.install(lp.classLoader);
+            } catch (Throwable t) {
+                XposedBridge.log("[FCT] LauncherStackHaptic failed: " + t);
+            }
             return;
         }
         // COE 移植：设置页美化（设置 / 无线设置 / 通知管理）
@@ -146,6 +153,12 @@ public class MainHook implements IXposedHookLoadPackage {
             XposedBridge.log("[FCT] MainHook: system branch, prefs.enabled=" + on
                     + " -> install hooks anyway");
             com.panl.hook.plugin.tuner.panorama.SystemServerHooks.install(lp.classLoader);
+            // 上游 41.1：振感增强（触摸/通知/铃声独立强度）在 system_server 侧安装
+            try {
+                com.panl.hook.plugin.tuner.haptic.HapticHooks.install(lp.classLoader);
+            } catch (Throwable t) {
+                XposedBridge.log("[FCT] HapticHooks install failed: " + t);
+            }
             return;
         }
         if ("com.oplus.pscanvas".equals(lp.packageName)) {

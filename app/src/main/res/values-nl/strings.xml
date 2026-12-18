@@ -21,7 +21,7 @@
     <string name="about_anim_no">Niet ondersteund op dit toestel, de systeemovergang wordt gebruikt</string>
     <string name="about_repo">Projectpagina</string>
     <string name="about_repo_copied">Link gekopieerd</string>
-    <string name="about_repo_sub">github.com/sakurakingfifth-debug/COUI-SystemUI-Plugin-Tuner</string>
+    <string name="about_repo_sub">github.com/l-l-l0/COUI-SystemUI-Plugin-Tuner</string>
     <string name="about_scope">Bereik</string>
     <string name="about_scope_text" formatted="false">Vier processen: Systeem-UI / Systeem-UI-plugin / Camera / Galerij. Vink ze allemaal aan in LSPosed, anders werken de functies niet.</string>
     <string name="about_back">Terug</string>

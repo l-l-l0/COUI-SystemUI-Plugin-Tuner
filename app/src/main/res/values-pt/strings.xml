@@ -21,7 +21,7 @@
     <string name="about_anim_no">Não suportada neste dispositivo, usa a transição do sistema</string>
     <string name="about_repo">Página do projeto</string>
     <string name="about_repo_copied">Link copiado</string>
-    <string name="about_repo_sub">github.com/sakurakingfifth-debug/COUI-SystemUI-Plugin-Tuner</string>
+    <string name="about_repo_sub">github.com/l-l-l0/COUI-SystemUI-Plugin-Tuner</string>
     <string name="about_scope">Escopo</string>
     <string name="about_scope_text" formatted="false">Quatro processos: System UI / plugin do System UI / Câmera / Galeria. Marque todos no LSPosed, caso contrário os recursos não se aplicam.</string>
     <string name="about_back">Voltar</string>
